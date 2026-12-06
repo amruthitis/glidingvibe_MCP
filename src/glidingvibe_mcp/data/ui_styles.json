@@ -1,0 +1,1052 @@
+{
+  "version": "1.0",
+  "styles": [
+    {
+      "id": "swiss_brutalist",
+      "name": "Swiss Brutalist",
+      "summary": "Raw, high-contrast mathematical grid layouts that expose structural honesty without decorative fluff.",
+      "mood_keywords": [
+        "bold",
+        "raw",
+        "anti-corporate",
+        "structural"
+      ],
+      "best_for": [
+        "portfolios",
+        "art sites",
+        "indie products",
+        "editorial posters"
+      ],
+      "avoid_for": [
+        "banking",
+        "healthcare",
+        "enterprise CRM"
+      ],
+      "typography": {
+        "heading_fonts": [
+          "Helvetica Neue",
+          "Neue Haas Grotesk",
+          "Archivo Black"
+        ],
+        "body_fonts": [
+          "Inter",
+          "IBM Plex Mono"
+        ],
+        "scale": "oversized display headings, tight leading (0.95–1.05)",
+        "case": "uppercase headings and metadata labels"
+      },
+      "color": {
+        "approach": "black and off-white plus one loud primary signal accent",
+        "contrast": "high",
+        "palette_size": 3,
+        "wada_filter": {
+          "combo_size": [
+            2,
+            3
+          ],
+          "prefer": "high contrast",
+          "traits": {
+            "contrast": {
+              "value": 0.9,
+              "weight": 2
+            },
+            "accent": {
+              "value": 0.8,
+              "weight": 1
+            },
+            "saturation": {
+              "value": 0.6,
+              "weight": 0.5
+            }
+          }
+        }
+      },
+      "layout": {
+        "grid": "visible 12-column asymmetric grid with structural divider lines",
+        "spacing": "dense modular blocks",
+        "radius": "0px",
+        "shadows": "hard offset, no blur",
+        "borders": "2px solid black"
+      },
+      "motion": "none or 0ms instant color inversion, no easing",
+      "components": {
+        "button": "square, thick black border, hard offset shadow, shifts on active press",
+        "card": "flat rectangular cell, heavy border, zero rounding",
+        "nav": "exposed grid cells with uppercase underlined text links"
+      },
+      "do": [
+        "expose the structural grid",
+        "use oversized flush-left typography",
+        "invert colors sharply on hover"
+      ],
+      "dont": [
+        "soft gradients",
+        "pill buttons",
+        "glassmorphism",
+        "purple-blue hero gradients",
+        "rounded corners"
+      ],
+      "css_tokens": {
+        "--bg": "#F4F4F0",
+        "--surface": "#FFFFFF",
+        "--text": "#000000",
+        "--accent": "#FF2A00",
+        "--radius": "0px",
+        "--border": "2px solid #000000",
+        "--shadow": "4px 4px 0 #000000",
+        "--font-heading": "'Helvetica Neue', 'Archivo Black', sans-serif",
+        "--font-body": "'Inter', sans-serif"
+      },
+      "example_snippet": "<button class=\"border-2 border-black bg-[#FF2A00] text-black font-bold uppercase px-4 py-2 shadow-[4px_4px_0_#000] active:translate-x-[2px] active:translate-y-[2px]\">Index 01</button>",
+      "references": [
+        "https://brutalistwebsites.com",
+        "https://www.swissted.com"
+      ]
+    },
+    {
+      "id": "warm_editorial",
+      "name": "Warm Editorial",
+      "summary": "Tactile print journalism and literary essays translated to the screen with warm organic paper tones.",
+      "mood_keywords": [
+        "literary",
+        "warm",
+        "authoritative",
+        "unhurried"
+      ],
+      "best_for": [
+        "publications",
+        "essays",
+        "hospitality",
+        "artisanal brands",
+        "blogs"
+      ],
+      "avoid_for": [
+        "real-time trading dashboards",
+        "developer CLI tools",
+        "gaming platforms"
+      ],
+      "typography": {
+        "heading_fonts": [
+          "Newsreader",
+          "Instrument Serif",
+          "Playfair Display"
+        ],
+        "body_fonts": [
+          "Source Sans 3",
+          "Plus Jakarta Sans"
+        ],
+        "scale": "high-contrast display serif paired with 65ch reading measure",
+        "case": "sentence case with italic serif emphasis"
+      },
+      "color": {
+        "approach": "warm unbleached cream canvas, deep charcoal ink, muted earth accents",
+        "contrast": "medium-high, low glare",
+        "palette_size": 3,
+        "wada_filter": {
+          "combo_size": [
+            3,
+            4
+          ],
+          "prefer": "warm muted earth tones",
+          "traits": {
+            "lightness": {
+              "value": 0.65,
+              "weight": 1
+            },
+            "contrast": {
+              "value": 0.6,
+              "weight": 1
+            },
+            "saturation": {
+              "value": 0.3,
+              "weight": 1
+            },
+            "temperature": {
+              "value": 0.75,
+              "weight": 2
+            },
+            "hue_spread": {
+              "value": 0.2,
+              "weight": 1
+            }
+          }
+        }
+      },
+      "layout": {
+        "grid": "asymmetric print column flow (8-col main prose + 4-col marginalia)",
+        "spacing": "breathable, generous vertical rhythm",
+        "radius": "2px",
+        "shadows": "none, flat hairline separation",
+        "borders": "1px solid warm taupe (#D6CFC2)"
+      },
+      "motion": "slow ease-out fades (350ms), gentle image scale on hover",
+      "components": {
+        "button": "underlined serif text link or thin-bordered rectangular button",
+        "card": "borderless or hairline-separated article block on paper surface",
+        "nav": "minimal top masthead with centered title and rule divider"
+      },
+      "do": [
+        "use italic serif words inside headlines",
+        "constrain body width to 60–68ch",
+        "include pull quotes and bylines"
+      ],
+      "dont": [
+        "pure #FFFFFF backgrounds",
+        "neon accents",
+        "heavy drop shadows",
+        "floating SaaS glass cards"
+      ],
+      "css_tokens": {
+        "--bg": "#FAF7F2",
+        "--surface": "#F2ECE1",
+        "--text": "#1C1917",
+        "--accent": "#9A3412",
+        "--radius": "2px",
+        "--border": "1px solid #D6CFC2",
+        "--shadow": "none",
+        "--font-heading": "'Newsreader', Georgia, serif",
+        "--font-body": "'Source Sans 3', sans-serif"
+      },
+      "example_snippet": "<article class=\"bg-[#FAF7F2] text-[#1C1917] border-t border-[#D6CFC2] pt-6 max-w-[65ch]\"><h2 class=\"font-serif text-4xl\">The Architecture of <em>Quiet</em> Software</h2></article>",
+      "references": [
+        "https://aeon.co",
+        "https://www.theparisreview.org"
+      ]
+    },
+    {
+      "id": "retro_terminal",
+      "name": "Retro Terminal",
+      "summary": "1980s CRT phosphor monitors and Unix TUI power tools built on a strict character-cell grid.",
+      "mood_keywords": [
+        "hacker",
+        "nostalgic",
+        "keyboard-first",
+        "utilitarian"
+      ],
+      "best_for": [
+        "developer tools",
+        "CLI documentation",
+        "cybersecurity",
+        "personal hacker portfolios"
+      ],
+      "avoid_for": [
+        "luxury retail",
+        "healthcare",
+        "consumer lifestyle apps"
+      ],
+      "typography": {
+        "heading_fonts": [
+          "JetBrains Mono",
+          "IBM Plex Mono",
+          "VT323"
+        ],
+        "body_fonts": [
+          "JetBrains Mono",
+          "IBM Plex Mono"
+        ],
+        "scale": "uniform monospace character grid with ASCII box-drawing headers",
+        "case": "uppercase section headers, lowercase CLI commands"
+      },
+      "color": {
+        "approach": "pitch black CRT canvas with monochrome phosphor green or amber",
+        "contrast": "high luminous contrast",
+        "palette_size": 2,
+        "wada_filter": {
+          "combo_size": [
+            2
+          ],
+          "prefer": "dark phosphor monochrome",
+          "traits": {
+            "lightness": {
+              "value": 0.25,
+              "weight": 2
+            },
+            "contrast": {
+              "value": 0.8,
+              "weight": 1
+            },
+            "hue_spread": {
+              "value": 0,
+              "weight": 2
+            },
+            "saturation": {
+              "value": 0.6,
+              "weight": 1
+            }
+          }
+        }
+      },
+      "layout": {
+        "grid": "tiled TUI pane layout (tmux/btop style) or single-column CLI stream",
+        "spacing": "compact character-aligned padding",
+        "radius": "0px",
+        "shadows": "subtle phosphor text/border glow",
+        "borders": "1px solid phosphor green (#1F9D40)"
+      },
+      "motion": "stepped 0ms frame flips, blinking block cursor, no smooth easing",
+      "components": {
+        "button": "bracketed text command ([ EXECUTE ]) with full-block inverse hover",
+        "card": "ASCII-titled TUI pane with 1px phosphor border",
+        "nav": "hotkey-indexed horizontal status bar ([1] SYS  [2] LOGS  [Q] QUIT)"
+      },
+      "do": [
+        "use 100% monospace typography",
+        "include keyboard shortcut hints",
+        "use inverse block selection on hover"
+      ],
+      "dont": [
+        "proportional sans-serif or serif fonts",
+        "rounded corners",
+        "light mode backgrounds",
+        "soft blurred shadows"
+      ],
+      "css_tokens": {
+        "--bg": "#090B0A",
+        "--surface": "#0F1411",
+        "--text": "#33FF66",
+        "--accent": "#FFB000",
+        "--radius": "0px",
+        "--border": "1px solid #1F9D40",
+        "--shadow": "0 0 8px rgba(51, 255, 102, 0.25)",
+        "--font-heading": "'JetBrains Mono', monospace",
+        "--font-body": "'JetBrains Mono', monospace"
+      },
+      "example_snippet": "<button class=\"font-mono bg-[#090B0A] text-[#33FF66] border border-[#1F9D40] px-3 py-1 hover:bg-[#33FF66] hover:text-[#090B0A]\">[ RUN_DIAGNOSTICS ]</button>",
+      "references": [
+        "https://poolsuite.net",
+        "https://github.com/aristocratos/btop"
+      ]
+    },
+    {
+      "id": "bento_minimal",
+      "name": "Bento Minimal",
+      "summary": "Modular compartmentalization where heterogeneous metrics, controls, and visuals sit in tightly aligned rounded tiles.",
+      "mood_keywords": [
+        "modular",
+        "clean",
+        "product-focused",
+        "scannable"
+      ],
+      "best_for": [
+        "SaaS product showcases",
+        "personal dashboards",
+        "analytics",
+        "hardware specs"
+      ],
+      "avoid_for": [
+        "long-form essays",
+        "punk zines",
+        "legal contracts"
+      ],
+      "typography": {
+        "heading_fonts": [
+          "Inter",
+          "SF Pro Display",
+          "Plus Jakarta Sans"
+        ],
+        "body_fonts": [
+          "Inter",
+          "SF Pro Text"
+        ],
+        "scale": "compact eyebrow labels paired with tabular-numeral KPI displays",
+        "case": "sentence case"
+      },
+      "color": {
+        "approach": "soft cool off-white canvas with pure white cards and crisp brand accents",
+        "contrast": "balanced medium-high",
+        "palette_size": 3,
+        "wada_filter": {
+          "combo_size": [
+            2,
+            3
+          ],
+          "prefer": "neutral canvas with single vibrant accent",
+          "traits": {
+            "lightness": {
+              "value": 0.75,
+              "weight": 1
+            },
+            "saturation": {
+              "value": 0.35,
+              "weight": 1
+            },
+            "accent": {
+              "value": 0.8,
+              "weight": 2
+            },
+            "temperature": {
+              "value": 0.4,
+              "weight": 1
+            }
+          }
+        }
+      },
+      "layout": {
+        "grid": "dense CSS Grid (1x1, 2x1, 1x2, 2x2 tiles) with uniform 16px–20px gutters",
+        "spacing": "consistent internal tile padding (20px–24px)",
+        "radius": "20px",
+        "shadows": "whisper-soft ambient shadow",
+        "borders": "1px solid rgba(0, 0, 0, 0.06)"
+      },
+      "motion": "spring-physics micro-lift (-2px) and interactive tile widgets (280ms)",
+      "components": {
+        "button": "pill or soft-rounded button with subtle border and crisp hover fill",
+        "card": "uniformly rounded white tile with hairline border and micro-widget anchor",
+        "nav": "floating compact top pill bar with clean section links"
+      },
+      "do": [
+        "use tabular-nums for all metrics",
+        "ensure tile spans sum cleanly with zero orphan gaps",
+        "keep corner radii identical across sibling tiles"
+      ],
+      "dont": [
+        "inconsistent border radii",
+        "heavy dark drop shadows",
+        "cluttered text walls inside small tiles"
+      ],
+      "css_tokens": {
+        "--bg": "#F5F5F7",
+        "--surface": "#FFFFFF",
+        "--text": "#111827",
+        "--accent": "#0071E3",
+        "--radius": "20px",
+        "--border": "1px solid rgba(0, 0, 0, 0.06)",
+        "--shadow": "0 2px 10px rgba(0, 0, 0, 0.03)",
+        "--font-heading": "'Inter', sans-serif",
+        "--font-body": "'Inter', sans-serif"
+      },
+      "example_snippet": "<div class=\"bg-white rounded-[20px] border border-black/5 p-6 shadow-[0_2px_10px_rgba(0,0,0,0.03)]\"><span class=\"text-xs text-gray-500\">Latency</span><p class=\"text-3xl font-semibold tabular-nums\">14ms</p></div>",
+      "references": [
+        "https://www.apple.com",
+        "https://linear.app"
+      ]
+    },
+    {
+      "id": "japanese_stationery",
+      "name": "Japanese Stationery",
+      "summary": "Muji and Hobonichi-inspired layouts celebrating Ma (negative space), fine ruling lines, and unbleached paper warmth.",
+      "mood_keywords": [
+        "calm",
+        "tactile",
+        "restrained",
+        "organized"
+      ],
+      "best_for": [
+        "note-taking apps",
+        "journaling tools",
+        "craft e-commerce",
+        "minimal portfolios"
+      ],
+      "avoid_for": [
+        "high-energy gaming",
+        "loud promotional landing pages",
+        "ad-heavy portals"
+      ],
+      "typography": {
+        "heading_fonts": [
+          "Zen Kaku Gothic New",
+          "Plus Jakarta Sans",
+          "Inter"
+        ],
+        "body_fonts": [
+          "Inter",
+          "Noto Sans JP"
+        ],
+        "scale": "restrained weights (400–500) with wide-tracked small index labels",
+        "case": "sentence case with uppercase wide-tracked metadata"
+      },
+      "color": {
+        "approach": "unbleached washi cream, sumi charcoal ink, vermilion Hanko seal accent",
+        "contrast": "soft, low-fatigue contrast",
+        "palette_size": 3,
+        "wada_filter": {
+          "combo_size": [
+            3
+          ],
+          "prefer": "natural paper neutral with vermilion accent",
+          "traits": {
+            "lightness": {
+              "value": 0.65,
+              "weight": 1
+            },
+            "contrast": {
+              "value": 0.65,
+              "weight": 1
+            },
+            "temperature": {
+              "value": 0.7,
+              "weight": 1
+            },
+            "saturation": {
+              "value": 0.35,
+              "weight": 1
+            },
+            "accent": {
+              "value": 0.7,
+              "weight": 1
+            }
+          }
+        }
+      },
+      "layout": {
+        "grid": "notebook grid with index-tab navigation and >=40% open canvas",
+        "spacing": "airy, baseline-aligned to subtle ruling or dot-grid",
+        "radius": "3px",
+        "shadows": "none",
+        "borders": "1px solid warm stone (#DCD7CC)"
+      },
+      "motion": "crisp 180ms ease-out state transitions",
+      "components": {
+        "button": "flat rectangular stamp button or fine-bordered index tab",
+        "card": "ruled or dot-grid paper sheet with 1px border and zero shadow",
+        "nav": "folder index tabs along top or side edge with vermilion active marker"
+      },
+      "do": [
+        "preserve at least 40% open whitespace",
+        "use subtle dot-grid or ruled lines",
+        "add small vermilion Hanko-style status stamps"
+      ],
+      "dont": [
+        "heavy bold display weights (>=700)",
+        "drop shadows or 3D floating cards",
+        "overcrowded multi-widget dashboards"
+      ],
+      "css_tokens": {
+        "--bg": "#F7F5F0",
+        "--surface": "#FAF9F5",
+        "--text": "#2B2B2B",
+        "--accent": "#C83E37",
+        "--radius": "3px",
+        "--border": "1px solid #DCD7CC",
+        "--shadow": "none",
+        "--font-heading": "'Zen Kaku Gothic New', 'Inter', sans-serif",
+        "--font-body": "'Inter', sans-serif"
+      },
+      "example_snippet": "<div class=\"bg-[#FAF9F5] border border-[#DCD7CC] rounded-[3px] p-5\"><span class=\"inline-block border border-[#C83E37] text-[#C83E37] text-[10px] tracking-[0.12em] px-1.5 py-0.5\">LOG 04</span></div>",
+      "references": [
+        "https://www.muji.com",
+        "https://www.1101.com/store/techo/"
+      ]
+    },
+    {
+      "id": "neo_grotesque_docs",
+      "name": "Neo-Grotesque Docs",
+      "summary": "High-clarity developer documentation and technical knowledge bases engineered for rapid scanning and zero friction.",
+      "mood_keywords": [
+        "objective",
+        "technical",
+        "crisp",
+        "functional"
+      ],
+      "best_for": [
+        "API documentation",
+        "SDK guides",
+        "developer portals",
+        "technical wikis"
+      ],
+      "avoid_for": [
+        "fashion lookbooks",
+        "art exhibitions",
+        "storytelling landing pages"
+      ],
+      "typography": {
+        "heading_fonts": [
+          "Inter",
+          "Geist",
+          "Aktiv Grotesk"
+        ],
+        "body_fonts": [
+          "Inter",
+          "Geist"
+        ],
+        "scale": "clear H1–H4 anchor hierarchy with monospace inline code pills",
+        "case": "sentence case"
+      },
+      "color": {
+        "approach": "crisp white canvas, cool slate surfaces, single semantic cobalt accent",
+        "contrast": "high readability contrast",
+        "palette_size": 3,
+        "wada_filter": {
+          "combo_size": [
+            2,
+            3
+          ],
+          "prefer": "neutral slate with semantic blue",
+          "traits": {
+            "lightness": {
+              "value": 0.7,
+              "weight": 1
+            },
+            "contrast": {
+              "value": 0.75,
+              "weight": 1
+            },
+            "temperature": {
+              "value": 0.25,
+              "weight": 2
+            },
+            "accent": {
+              "value": 0.7,
+              "weight": 1
+            },
+            "hue_spread": {
+              "value": 0.1,
+              "weight": 1
+            }
+          }
+        }
+      },
+      "layout": {
+        "grid": "sticky 3-column layout: 260px left tree sidebar + 65ch prose + 220px right TOC",
+        "spacing": "structured technical rhythm",
+        "radius": "6px",
+        "shadows": "minimal overlay shadow only (command palette)",
+        "borders": "1px solid cool slate (#E2E8F0)"
+      },
+      "motion": "fast 120ms ease hover highlights and instant anchor jumps",
+      "components": {
+        "button": "compact 6px-rounded action button or Cmd+K search bar pill",
+        "card": "callout admonition box or syntax-highlighted code container with copy button",
+        "nav": "persistent collapsible left tree sidebar + sticky right on-this-page TOC"
+      },
+      "do": [
+        "include a Cmd+K search trigger",
+        "style inline code with subtle gray pill and 1px border",
+        "keep prose width near 65ch"
+      ],
+      "dont": [
+        "decorative marketing hero banners",
+        "serif fonts",
+        "hiding desktop navigation behind hamburger menus"
+      ],
+      "css_tokens": {
+        "--bg": "#FFFFFF",
+        "--surface": "#F8FAFC",
+        "--text": "#0F172A",
+        "--accent": "#2563EB",
+        "--radius": "6px",
+        "--border": "1px solid #E2E8F0",
+        "--shadow": "0 1px 2px rgba(15, 23, 42, 0.04)",
+        "--font-heading": "'Inter', sans-serif",
+        "--font-body": "'Inter', sans-serif"
+      },
+      "example_snippet": "<aside class=\"bg-[#F8FAFC] border border-[#E2E8F0] rounded-[6px] p-4 text-sm text-[#0F172A]\"><strong class=\"text-[#2563EB]\">Note:</strong> Tokens expire after 3600s.</aside>",
+      "references": [
+        "https://docs.stripe.com",
+        "https://nextjs.org/docs"
+      ]
+    },
+    {
+      "id": "architectural_blueprint",
+      "name": "Architectural Blueprint",
+      "summary": "CAD drafting sheets and cyanotype schematics treating UI containers as measured technical assemblies.",
+      "mood_keywords": [
+        "engineered",
+        "measured",
+        "schematic",
+        "precise"
+      ],
+      "best_for": [
+        "system architecture diagrams",
+        "hardware/CAD tools",
+        "engineering portfolios",
+        "infrastructure monitors"
+      ],
+      "avoid_for": [
+        "food delivery",
+        "children's apps",
+        "wellness/meditation apps"
+      ],
+      "typography": {
+        "heading_fonts": [
+          "Space Grotesk",
+          "Barlow Condensed",
+          "DIN Alternate"
+        ],
+        "body_fonts": [
+          "IBM Plex Mono",
+          "Space Mono"
+        ],
+        "scale": "condensed uppercase technical headers with monospace coordinate readouts",
+        "case": "uppercase headers and schematic labels (FIG 01, SCALE 1:100)"
+      },
+      "color": {
+        "approach": "Prussian blueprint navy canvas with cyan/ice-white linework and drafting yellow highlights",
+        "contrast": "high technical line contrast",
+        "palette_size": 3,
+        "wada_filter": {
+          "combo_size": [
+            2,
+            3
+          ],
+          "prefer": "Prussian blue and cyan linework",
+          "traits": {
+            "lightness": {
+              "value": 0.35,
+              "weight": 1
+            },
+            "contrast": {
+              "value": 0.7,
+              "weight": 1
+            },
+            "temperature": {
+              "value": 0.15,
+              "weight": 2
+            },
+            "hue_spread": {
+              "value": 0.3,
+              "weight": 1
+            }
+          }
+        }
+      },
+      "layout": {
+        "grid": "coordinate drafting grid with major (100px) and minor (20px) background grid lines",
+        "spacing": "precision crosshair-snapped modules",
+        "radius": "0px",
+        "shadows": "none",
+        "borders": "1px solid cyan-tinted hairline (rgba(139, 184, 232, 0.55))"
+      },
+      "motion": "200ms linear transitions and SVG stroke-dashoffset line drawing",
+      "components": {
+        "button": "0px sharp wireframe button with corner crosshair ticks",
+        "card": "drafting panel with dashed construction lines and figure index label",
+        "nav": "engineering title-block header with revision and coordinate metadata"
+      },
+      "do": [
+        "render subtle major/minor background grid lines",
+        "include figure numbers and coordinate metadata",
+        "use 0px sharp corners"
+      ],
+      "dont": [
+        "rounded corners",
+        "soft drop shadows",
+        "organic paper textures",
+        "unbordered floating cards"
+      ],
+      "css_tokens": {
+        "--bg": "#0C2340",
+        "--surface": "#102E52",
+        "--text": "#F0F7FF",
+        "--accent": "#38BDF8",
+        "--radius": "0px",
+        "--border": "1px solid rgba(139, 184, 232, 0.55)",
+        "--shadow": "none",
+        "--font-heading": "'Space Grotesk', sans-serif",
+        "--font-body": "'IBM Plex Mono', monospace"
+      },
+      "example_snippet": "<section class=\"bg-[#0C2340] text-[#F0F7FF] border border-[#8BB8E8]/50 p-5 font-mono\"><div class=\"text-xs text-[#38BDF8] mb-2\">FIG 01 // SYSTEM TOPOLOGY</div></section>",
+      "references": [
+        "https://www.are.na",
+        "https://diagram.com"
+      ]
+    },
+    {
+      "id": "tactile_clay",
+      "name": "Tactile Clay",
+      "summary": "Playful, friendly 3D claymorphism with puffy sculpted surfaces, inner highlights, and soft outer shadows.",
+      "mood_keywords": [
+        "playful",
+        "tactile",
+        "friendly",
+        "dimensional"
+      ],
+      "best_for": [
+        "consumer mobile apps",
+        "edtech",
+        "creative tools",
+        "onboarding flows"
+      ],
+      "avoid_for": [
+        "legal software",
+        "terminal tools",
+        "enterprise financial terminals"
+      ],
+      "typography": {
+        "heading_fonts": [
+          "Fredoka",
+          "Nunito",
+          "Quicksand"
+        ],
+        "body_fonts": [
+          "Nunito",
+          "Plus Jakarta Sans"
+        ],
+        "scale": "rounded terminal letterforms with medium-bold friendly weights",
+        "case": "sentence case"
+      },
+      "color": {
+        "approach": "soft cool-gray canvas with pastel clay surfaces and vibrant violet/mint accents",
+        "contrast": "soft, approachable contrast",
+        "palette_size": 4,
+        "wada_filter": {
+          "combo_size": [
+            3,
+            4
+          ],
+          "prefer": "soft pastel surfaces",
+          "traits": {
+            "lightness": {
+              "value": 0.75,
+              "weight": 2
+            },
+            "contrast": {
+              "value": 0.3,
+              "weight": 1
+            },
+            "saturation": {
+              "value": 0.4,
+              "weight": 1
+            },
+            "hue_spread": {
+              "value": 0.6,
+              "weight": 1
+            }
+          }
+        }
+      },
+      "layout": {
+        "grid": "spacious floating card clusters with 24px–32px gaps so 3D shadows never collide",
+        "spacing": "generous internal and external breathing room",
+        "radius": "28px",
+        "shadows": "dual inner highlight/shade + soft outer drop shadow",
+        "borders": "0px"
+      },
+      "motion": "300ms bouncy spring (cubic-bezier(0.34, 1.56, 0.64, 1)) with squishy active press",
+      "components": {
+        "button": "inflated pastel pill button that compresses inward on :active",
+        "card": "28px-rounded sculpted clay container with top-left inner highlight",
+        "nav": "floating rounded dock with puffy active pill indicator"
+      },
+      "do": [
+        "combine outer drop shadow with top-left white inset highlight",
+        "use generous gaps between cards",
+        "use rounded typefaces"
+      ],
+      "dont": [
+        "sharp 0px corners",
+        "1px flat wireframe borders",
+        "harsh pure-black shadows"
+      ],
+      "css_tokens": {
+        "--bg": "#EEF2F6",
+        "--surface": "#FFFFFF",
+        "--text": "#1E293B",
+        "--accent": "#8B5CF6",
+        "--radius": "28px",
+        "--border": "none",
+        "--shadow": "8px 8px 16px rgba(163,177,198,0.45), inset 4px 4px 8px rgba(255,255,255,0.9), inset -4px -4px 8px rgba(163,177,198,0.25)",
+        "--font-heading": "'Fredoka', 'Nunito', sans-serif",
+        "--font-body": "'Nunito', sans-serif"
+      },
+      "example_snippet": "<button class=\"bg-[#8B5CF6] text-white font-bold rounded-[28px] px-6 py-3 shadow-[6px_6px_12px_rgba(139,92,246,0.35),inset_3px_3px_6px_rgba(255,255,255,0.4)] active:scale-95 transition-transform\">Get Started</button>",
+      "references": [
+        "https://dribbble.com/tags/claymorphism"
+      ]
+    },
+    {
+      "id": "gallery_exhibition",
+      "name": "Gallery Exhibition",
+      "summary": "Contemporary art museum white-cube curation that subordinates UI chrome to elevate photography and visual work.",
+      "mood_keywords": [
+        "curated",
+        "austere",
+        "museum-grade",
+        "silent"
+      ],
+      "best_for": [
+        "photography portfolios",
+        "architecture firms",
+        "luxury fashion",
+        "art galleries"
+      ],
+      "avoid_for": [
+        "dense SaaS dashboards",
+        "e-commerce discount stores",
+        "news portals"
+      ],
+      "typography": {
+        "heading_fonts": [
+          "Cormorant Garamond",
+          "Instrument Serif",
+          "Helvetica Neue"
+        ],
+        "body_fonts": [
+          "Inter",
+          "Helvetica Neue"
+        ],
+        "scale": "delicate display titles paired with tiny 11px–12px museum-placard captions",
+        "case": "sentence case"
+      },
+      "color": {
+        "approach": "pure white cube canvas, obsidian ink, muted stone metadata, zero competing accents",
+        "contrast": "stark monochrome",
+        "palette_size": 2,
+        "wada_filter": {
+          "combo_size": [
+            2
+          ],
+          "prefer": "monochrome white-cube",
+          "traits": {
+            "saturation": {
+              "value": 0.05,
+              "weight": 2
+            },
+            "contrast": {
+              "value": 0.85,
+              "weight": 1
+            },
+            "hue_spread": {
+              "value": 0,
+              "weight": 1
+            }
+          }
+        }
+      },
+      "layout": {
+        "grid": "asymmetric single-focal-point layout with 30%–40% viewport negative space",
+        "spacing": "expansive architectural margins",
+        "radius": "0px",
+        "shadows": "none",
+        "borders": "0px"
+      },
+      "motion": "slow 600ms museum-pace crossfades and sibling dim on hover",
+      "components": {
+        "button": "plain text link with subtle underline transition",
+        "card": "frameless artwork plate with bottom-left museum placard (Title, Year, Medium)",
+        "nav": "whisper-quiet top bar with 2–3 text links and generous margin"
+      },
+      "do": [
+        "leave 30%–40% open white space around focal pieces",
+        "include museum wall-placard metadata",
+        "suppress all decorative UI chrome"
+      ],
+      "dont": [
+        "card borders or drop shadows",
+        "rounded corners",
+        "colorful badges or gradients",
+        "crowded multi-column grids"
+      ],
+      "css_tokens": {
+        "--bg": "#FFFFFF",
+        "--surface": "#F9F9F8",
+        "--text": "#111111",
+        "--accent": "#111111",
+        "--radius": "0px",
+        "--border": "none",
+        "--shadow": "none",
+        "--font-heading": "'Cormorant Garamond', serif",
+        "--font-body": "'Inter', sans-serif"
+      },
+      "example_snippet": "<figure class=\"bg-white p-12\"><div class=\"aspect-[4/3] bg-[#F9F9F8]\"></div><figcaption class=\"mt-4 text-xs text-[#71717A]\"><strong class=\"text-[#111111] font-normal\">Untitled IV</strong>, 2026 — Archival pigment print</figcaption></figure>",
+      "references": [
+        "https://www.davidzwirner.com",
+        "https://www.gagosian.com"
+      ]
+    },
+    {
+      "id": "kinetic_zine",
+      "name": "Kinetic Zine",
+      "summary": "DIY punk photocopy zines and risograph posters featuring overlapping collage layers, tilted badges, and acid accents.",
+      "mood_keywords": [
+        "rebellious",
+        "energetic",
+        "collage",
+        "diy"
+      ],
+      "best_for": [
+        "music festivals",
+        "streetwear drops",
+        "creative hackathons",
+        "indie magazines"
+      ],
+      "avoid_for": [
+        "enterprise banking",
+        "medical portals",
+        "government forms"
+      ],
+      "typography": {
+        "heading_fonts": [
+          "Syne",
+          "Anton",
+          "Space Grotesk"
+        ],
+        "body_fonts": [
+          "Space Mono",
+          "IBM Plex Mono"
+        ],
+        "scale": "mixed ransom-style display weights with inverted highlight strips",
+        "case": "uppercase headlines with tilted sticker callouts"
+      },
+      "color": {
+        "approach": "photocopy newsprint off-white and charcoal ink electrified by acid magenta and lime",
+        "contrast": "extreme high-energy contrast",
+        "palette_size": 4,
+        "wada_filter": {
+          "combo_size": [
+            3,
+            4
+          ],
+          "prefer": "xerox monochrome plus neon acid",
+          "traits": {
+            "contrast": {
+              "value": 0.85,
+              "weight": 1
+            },
+            "saturation": {
+              "value": 0.85,
+              "weight": 2
+            },
+            "hue_spread": {
+              "value": 0.7,
+              "weight": 1
+            },
+            "accent": {
+              "value": 0.6,
+              "weight": 1
+            }
+          }
+        }
+      },
+      "layout": {
+        "grid": "broken collage grid with overlapping z-index layers and slight CSS rotations (-3deg to +3deg)",
+        "spacing": "tight, overlapping negative margins",
+        "radius": "0px",
+        "shadows": "hard 6px cutout drop shadow",
+        "borders": "3px solid charcoal (#141414)"
+      },
+      "motion": "snappy 150ms rotation straightening (rotate(0deg)) and diagonal marquee scroll",
+      "components": {
+        "button": "tilted thick-bordered sticker button that snaps straight and flips to acid lime on hover",
+        "card": "cut-out collage block with 3px border, hard shadow, and overlapping badge",
+        "nav": "diagonal marquee strip + stamped zine issue header"
+      },
+      "do": [
+        "layer overlapping elements with z-index",
+        "apply slight CSS rotations (-2deg to 3deg) to badges",
+        "use halftone or Xerox grain textures"
+      ],
+      "dont": [
+        "soft SaaS drop shadows",
+        "clean symmetrical corporate grids",
+        "muted pastel palettes"
+      ],
+      "css_tokens": {
+        "--bg": "#EFECE6",
+        "--surface": "#FFFFFF",
+        "--text": "#141414",
+        "--accent": "#FF007F",
+        "--radius": "0px",
+        "--border": "3px solid #141414",
+        "--shadow": "6px 6px 0 #141414",
+        "--font-heading": "'Syne', 'Anton', sans-serif",
+        "--font-body": "'Space Mono', monospace"
+      },
+      "example_snippet": "<div class=\"bg-white border-[3px] border-[#141414] shadow-[6px_6px_0_#141414] -rotate-1 p-5\"><span class=\"bg-[#CCFF00] text-[#141414] font-mono text-xs px-2 py-0.5 border border-[#141414]\">ISSUE #09</span></div>",
+      "references": [
+        "https://www.are.na",
+        "https://eyeondesign.aiga.org"
+      ]
+    }
+  ]
+}

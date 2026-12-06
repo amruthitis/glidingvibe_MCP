@@ -1,2 +1,3 @@
-def main() -> None:
-    print("Hello from glidingvibe-mcp!")
+from .server import main, mcp
+
+__all__ = ["main", "mcp"]

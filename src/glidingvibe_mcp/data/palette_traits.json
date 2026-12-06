@@ -1,0 +1,6302 @@
+{
+ "traits": [
+  "lightness",
+  "contrast",
+  "saturation",
+  "temperature",
+  "hue_spread",
+  "accent"
+ ],
+ "anchors": {
+  "lightness": [
+   35.7234,
+   78.0012
+  ],
+  "contrast": [
+   8.4471,
+   74.1081
+  ],
+  "saturation": [
+   20.7418,
+   59.4922
+  ],
+  "temperature": [
+   -0.2663,
+   0.752
+  ],
+  "hue_spread": [
+   0.0,
+   0.8396
+  ],
+  "accent": [
+   4.9812,
+   56.8894
+  ]
+ },
+ "palettes": {
+  "1": {
+   "raw": {
+    "lightness": 56.0937,
+    "contrast": 2.2431,
+    "saturation": 52.8926,
+    "temperature": 0.0878,
+    "hue_spread": 0.8457,
+    "accent": 33.2122
+   },
+   "traits": {
+    "lightness": 0.4818,
+    "contrast": 0.0,
+    "saturation": 0.8297,
+    "temperature": 0.3478,
+    "hue_spread": 1.0,
+    "accent": 0.5439
+   }
+  },
+  "2": {
+   "raw": {
+    "lightness": 46.7864,
+    "contrast": 52.3461,
+    "saturation": 49.2999,
+    "temperature": 0.252,
+    "hue_spread": 0.9568,
+    "accent": 58.6911
+   },
+   "traits": {
+    "lightness": 0.2617,
+    "contrast": 0.6686,
+    "saturation": 0.737,
+    "temperature": 0.5091,
+    "hue_spread": 1.0,
+    "accent": 1.0
+   }
+  },
+  "3": {
+   "raw": {
+    "lightness": 74.9607,
+    "contrast": 39.794,
+    "saturation": 46.0885,
+    "temperature": 0.8669,
+    "hue_spread": 0.0263,
+    "accent": 24.0051
+   },
+   "traits": {
+    "lightness": 0.9281,
+    "contrast": 0.4774,
+    "saturation": 0.6541,
+    "temperature": 1.0,
+    "hue_spread": 0.0313,
+    "accent": 0.3665
+   }
+  },
+  "4": {
+   "raw": {
+    "lightness": 47.3678,
+    "contrast": 44.6311,
+    "saturation": 39.2434,
+    "temperature": 0.2957,
+    "hue_spread": 0.5012,
+    "accent": 10.9435
+   },
+   "traits": {
+    "lightness": 0.2754,
+    "contrast": 0.5511,
+    "saturation": 0.4775,
+    "temperature": 0.5519,
+    "hue_spread": 0.5969,
+    "accent": 0.1149
+   }
+  },
+  "5": {
+   "raw": {
+    "lightness": 38.1209,
+    "contrast": 14.6868,
+    "saturation": 31.4491,
+    "temperature": -0.252,
+    "hue_spread": 0.3988,
+    "accent": 8.9281
+   },
+   "traits": {
+    "lightness": 0.0567,
+    "contrast": 0.095,
+    "saturation": 0.2763,
+    "temperature": 0.014,
+    "hue_spread": 0.475,
+    "accent": 0.076
+   }
+  },
+  "6": {
+   "raw": {
+    "lightness": 36.3561,
+    "contrast": 61.0758,
+    "saturation": 39.0391,
+    "temperature": 0.2548,
+    "hue_spread": 0.482,
+    "accent": 33.7265
+   },
+   "traits": {
+    "lightness": 0.015,
+    "contrast": 0.8015,
+    "saturation": 0.4722,
+    "temperature": 0.5118,
+    "hue_spread": 0.5742,
+    "accent": 0.5538
+   }
+  },
+  "7": {
+   "raw": {
+    "lightness": 72.0478,
+    "contrast": 16.4996,
+    "saturation": 45.2843,
+    "temperature": 0.4581,
+    "hue_spread": 0.0,
+    "accent": 69.5836
+   },
+   "traits": {
+    "lightness": 0.8592,
+    "contrast": 0.1226,
+    "saturation": 0.6333,
+    "temperature": 0.7114,
+    "hue_spread": 0.0,
+    "accent": 1.0
+   }
+  },
+  "8": {
+   "raw": {
+    "lightness": 65.3285,
+    "contrast": 16.1898,
+    "saturation": 34.8098,
+    "temperature": 0.3355,
+    "hue_spread": 0.5329,
+    "accent": 28.1434
+   },
+   "traits": {
+    "lightness": 0.7003,
+    "contrast": 0.1179,
+    "saturation": 0.363,
+    "temperature": 0.591,
+    "hue_spread": 0.6347,
+    "accent": 0.4462
+   }
+  },
+  "9": {
+   "raw": {
+    "lightness": 38.9967,
+    "contrast": 22.4506,
+    "saturation": 30.6639,
+    "temperature": -0.1617,
+    "hue_spread": 0.0317,
+    "accent": 9.0451
+   },
+   "traits": {
+    "lightness": 0.0774,
+    "contrast": 0.2133,
+    "saturation": 0.256,
+    "temperature": 0.1028,
+    "hue_spread": 0.0378,
+    "accent": 0.0783
+   }
+  },
+  "10": {
+   "raw": {
+    "lightness": 55.9739,
+    "contrast": 2.5193,
+    "saturation": 35.9952,
+    "temperature": 0.7393,
+    "hue_spread": 0.0548,
+    "accent": 25.7726
+   },
+   "traits": {
+    "lightness": 0.479,
+    "contrast": 0.0,
+    "saturation": 0.3936,
+    "temperature": 0.9876,
+    "hue_spread": 0.0652,
+    "accent": 0.4005
+   }
+  },
+  "11": {
+   "raw": {
+    "lightness": 78.175,
+    "contrast": 14.844,
+    "saturation": 16.5482,
+    "temperature": 0.2801,
+    "hue_spread": 0.0,
+    "accent": 21.8573
+   },
+   "traits": {
+    "lightness": 1.0,
+    "contrast": 0.0974,
+    "saturation": 0.0,
+    "temperature": 0.5366,
+    "hue_spread": 0.0,
+    "accent": 0.3251
+   }
+  },
+  "12": {
+   "raw": {
+    "lightness": 61.9089,
+    "contrast": 15.5489,
+    "saturation": 33.7951,
+    "temperature": 0.0668,
+    "hue_spread": 0.5342,
+    "accent": 0.0469
+   },
+   "traits": {
+    "lightness": 0.6194,
+    "contrast": 0.1082,
+    "saturation": 0.3369,
+    "temperature": 0.3271,
+    "hue_spread": 0.6363,
+    "accent": 0.0
+   }
+  },
+  "13": {
+   "raw": {
+    "lightness": 48.0232,
+    "contrast": 14.081,
+    "saturation": 43.8258,
+    "temperature": 0.685,
+    "hue_spread": 0.1504,
+    "accent": 28.5304
+   },
+   "traits": {
+    "lightness": 0.2909,
+    "contrast": 0.0858,
+    "saturation": 0.5957,
+    "temperature": 0.9342,
+    "hue_spread": 0.1791,
+    "accent": 0.4537
+   }
+  },
+  "14": {
+   "raw": {
+    "lightness": 78.1285,
+    "contrast": 27.1962,
+    "saturation": 44.7054,
+    "temperature": 0.7127,
+    "hue_spread": 0.2366,
+    "accent": 16.2719
+   },
+   "traits": {
+    "lightness": 1.0,
+    "contrast": 0.2855,
+    "saturation": 0.6184,
+    "temperature": 0.9614,
+    "hue_spread": 0.2818,
+    "accent": 0.2175
+   }
+  },
+  "15": {
+   "raw": {
+    "lightness": 63.4928,
+    "contrast": 19.8611,
+    "saturation": 37.9963,
+    "temperature": -0.4751,
+    "hue_spread": 0.3736,
+    "accent": 34.5164
+   },
+   "traits": {
+    "lightness": 0.6568,
+    "contrast": 0.1738,
+    "saturation": 0.4453,
+    "temperature": 0.0,
+    "hue_spread": 0.445,
+    "accent": 0.569
+   }
+  },
+  "16": {
+   "raw": {
+    "lightness": 56.186,
+    "contrast": 52.0562,
+    "saturation": 33.6059,
+    "temperature": 0.2312,
+    "hue_spread": 0.9032,
+    "accent": 30.9808
+   },
+   "traits": {
+    "lightness": 0.484,
+    "contrast": 0.6642,
+    "saturation": 0.332,
+    "temperature": 0.4886,
+    "hue_spread": 1.0,
+    "accent": 0.5009
+   }
+  },
+  "17": {
+   "raw": {
+    "lightness": 59.6635,
+    "contrast": 10.7774,
+    "saturation": 54.25,
+    "temperature": 0.1554,
+    "hue_spread": 0.7927,
+    "accent": 10.6902
+   },
+   "traits": {
+    "lightness": 0.5663,
+    "contrast": 0.0355,
+    "saturation": 0.8647,
+    "temperature": 0.4142,
+    "hue_spread": 0.9442,
+    "accent": 0.11
+   }
+  },
+  "18": {
+   "raw": {
+    "lightness": 47.2969,
+    "contrast": 54.3862,
+    "saturation": 24.2903,
+    "temperature": 0.153,
+    "hue_spread": 0.0,
+    "accent": 19.3642
+   },
+   "traits": {
+    "lightness": 0.2737,
+    "contrast": 0.6996,
+    "saturation": 0.0916,
+    "temperature": 0.4118,
+    "hue_spread": 0.0,
+    "accent": 0.2771
+   }
+  },
+  "19": {
+   "raw": {
+    "lightness": 50.6699,
+    "contrast": 45.275,
+    "saturation": 51.8146,
+    "temperature": 0.6833,
+    "hue_spread": 0.1647,
+    "accent": 31.2834
+   },
+   "traits": {
+    "lightness": 0.3535,
+    "contrast": 0.5609,
+    "saturation": 0.8019,
+    "temperature": 0.9326,
+    "hue_spread": 0.1962,
+    "accent": 0.5067
+   }
+  },
+  "20": {
+   "raw": {
+    "lightness": 71.8044,
+    "contrast": 10.5715,
+    "saturation": 26.335,
+    "temperature": -0.1532,
+    "hue_spread": 0.7596,
+    "accent": 3.7646
+   },
+   "traits": {
+    "lightness": 0.8534,
+    "contrast": 0.0324,
+    "saturation": 0.1443,
+    "temperature": 0.1111,
+    "hue_spread": 0.9048,
+    "accent": 0.0
+   }
+  },
+  "21": {
+   "raw": {
+    "lightness": 65.9731,
+    "contrast": 1.8418,
+    "saturation": 52.4036,
+    "temperature": 0.2189,
+    "hue_spread": 0.667,
+    "accent": 6.9975
+   },
+   "traits": {
+    "lightness": 0.7155,
+    "contrast": 0.0,
+    "saturation": 0.8171,
+    "temperature": 0.4765,
+    "hue_spread": 0.7944,
+    "accent": 0.0388
+   }
+  },
+  "22": {
+   "raw": {
+    "lightness": 61.7487,
+    "contrast": 66.4317,
+    "saturation": 69.4898,
+    "temperature": 0.0252,
+    "hue_spread": 0.9575,
+    "accent": 52.6153
+   },
+   "traits": {
+    "lightness": 0.6156,
+    "contrast": 0.8831,
+    "saturation": 1.0,
+    "temperature": 0.2863,
+    "hue_spread": 1.0,
+    "accent": 0.9177
+   }
+  },
+  "23": {
+   "raw": {
+    "lightness": 68.5855,
+    "contrast": 29.8878,
+    "saturation": 39.9715,
+    "temperature": 0.3801,
+    "hue_spread": 0.4733,
+    "accent": 12.2313
+   },
+   "traits": {
+    "lightness": 0.7773,
+    "contrast": 0.3265,
+    "saturation": 0.4962,
+    "temperature": 0.6348,
+    "hue_spread": 0.5637,
+    "accent": 0.1397
+   }
+  },
+  "24": {
+   "raw": {
+    "lightness": 37.4044,
+    "contrast": 7.1565,
+    "saturation": 30.2821,
+    "temperature": 0.5564,
+    "hue_spread": 0.2171,
+    "accent": 1.4431
+   },
+   "traits": {
+    "lightness": 0.0398,
+    "contrast": 0.0,
+    "saturation": 0.2462,
+    "temperature": 0.8079,
+    "hue_spread": 0.2586,
+    "accent": 0.0
+   }
+  },
+  "25": {
+   "raw": {
+    "lightness": 69.2119,
+    "contrast": 36.9268,
+    "saturation": 34.7901,
+    "temperature": 0.3124,
+    "hue_spread": 0.0,
+    "accent": 41.2287
+   },
+   "traits": {
+    "lightness": 0.7921,
+    "contrast": 0.4337,
+    "saturation": 0.3625,
+    "temperature": 0.5684,
+    "hue_spread": 0.0,
+    "accent": 0.6983
+   }
+  },
+  "26": {
+   "raw": {
+    "lightness": 55.4612,
+    "contrast": 36.791,
+    "saturation": 42.3665,
+    "temperature": 0.8394,
+    "hue_spread": 0.0003,
+    "accent": 30.0304
+   },
+   "traits": {
+    "lightness": 0.4669,
+    "contrast": 0.4317,
+    "saturation": 0.558,
+    "temperature": 1.0,
+    "hue_spread": 0.0003,
+    "accent": 0.4826
+   }
+  },
+  "27": {
+   "raw": {
+    "lightness": 54.097,
+    "contrast": 52.4987,
+    "saturation": 17.69,
+    "temperature": 0.1347,
+    "hue_spread": 0.0,
+    "accent": 17.7501
+   },
+   "traits": {
+    "lightness": 0.4346,
+    "contrast": 0.6709,
+    "saturation": 0.0,
+    "temperature": 0.3938,
+    "hue_spread": 0.0,
+    "accent": 0.246
+   }
+  },
+  "28": {
+   "raw": {
+    "lightness": 17.4517,
+    "contrast": 23.267,
+    "saturation": 32.7751,
+    "temperature": 0.2668,
+    "hue_spread": 0.5129,
+    "accent": 21.1984
+   },
+   "traits": {
+    "lightness": 0.0,
+    "contrast": 0.2257,
+    "saturation": 0.3105,
+    "temperature": 0.5235,
+    "hue_spread": 0.6109,
+    "accent": 0.3124
+   }
+  },
+  "29": {
+   "raw": {
+    "lightness": 62.2972,
+    "contrast": 14.345,
+    "saturation": 19.6811,
+    "temperature": -0.0044,
+    "hue_spread": 0.7802,
+    "accent": 5.4013
+   },
+   "traits": {
+    "lightness": 0.6286,
+    "contrast": 0.0898,
+    "saturation": 0.0,
+    "temperature": 0.2572,
+    "hue_spread": 0.9293,
+    "accent": 0.0081
+   }
+  },
+  "30": {
+   "raw": {
+    "lightness": 54.8051,
+    "contrast": 31.8959,
+    "saturation": 32.6937,
+    "temperature": 0.3658,
+    "hue_spread": 0.0,
+    "accent": 54.1483
+   },
+   "traits": {
+    "lightness": 0.4513,
+    "contrast": 0.3571,
+    "saturation": 0.3084,
+    "temperature": 0.6208,
+    "hue_spread": 0.0,
+    "accent": 0.9472
+   }
+  },
+  "31": {
+   "raw": {
+    "lightness": 73.3425,
+    "contrast": 43.0304,
+    "saturation": 56.6238,
+    "temperature": 0.8379,
+    "hue_spread": 0.0946,
+    "accent": 45.0757
+   },
+   "traits": {
+    "lightness": 0.8898,
+    "contrast": 0.5267,
+    "saturation": 0.926,
+    "temperature": 1.0,
+    "hue_spread": 0.1127,
+    "accent": 0.7724
+   }
+  },
+  "32": {
+   "raw": {
+    "lightness": 72.3774,
+    "contrast": 1.8601,
+    "saturation": 50.4448,
+    "temperature": 0.6504,
+    "hue_spread": 0.1418,
+    "accent": 34.023
+   },
+   "traits": {
+    "lightness": 0.867,
+    "contrast": 0.0,
+    "saturation": 0.7665,
+    "temperature": 0.9003,
+    "hue_spread": 0.1689,
+    "accent": 0.5595
+   }
+  },
+  "33": {
+   "raw": {
+    "lightness": 41.4557,
+    "contrast": 27.216,
+    "saturation": 33.453,
+    "temperature": 0.3896,
+    "hue_spread": 0.0,
+    "accent": 49.2761
+   },
+   "traits": {
+    "lightness": 0.1356,
+    "contrast": 0.2858,
+    "saturation": 0.328,
+    "temperature": 0.6442,
+    "hue_spread": 0.0,
+    "accent": 0.8533
+   }
+  },
+  "34": {
+   "raw": {
+    "lightness": 71.9982,
+    "contrast": 9.4942,
+    "saturation": 25.7277,
+    "temperature": 0.2965,
+    "hue_spread": 0.0,
+    "accent": 44.1579
+   },
+   "traits": {
+    "lightness": 0.858,
+    "contrast": 0.0159,
+    "saturation": 0.1287,
+    "temperature": 0.5527,
+    "hue_spread": 0.0,
+    "accent": 0.7547
+   }
+  },
+  "35": {
+   "raw": {
+    "lightness": 51.4153,
+    "contrast": 25.4032,
+    "saturation": 35.0228,
+    "temperature": 0.5546,
+    "hue_spread": 0.0,
+    "accent": 41.8926
+   },
+   "traits": {
+    "lightness": 0.3712,
+    "contrast": 0.2582,
+    "saturation": 0.3685,
+    "temperature": 0.8062,
+    "hue_spread": 0.0,
+    "accent": 0.7111
+   }
+  },
+  "36": {
+   "raw": {
+    "lightness": 76.2509,
+    "contrast": 18.024,
+    "saturation": 39.1067,
+    "temperature": 0.394,
+    "hue_spread": 0.2277,
+    "accent": 43.2033
+   },
+   "traits": {
+    "lightness": 0.9586,
+    "contrast": 0.1459,
+    "saturation": 0.4739,
+    "temperature": 0.6484,
+    "hue_spread": 0.2713,
+    "accent": 0.7363
+   }
+  },
+  "37": {
+   "raw": {
+    "lightness": 33.756,
+    "contrast": 17.4075,
+    "saturation": 51.4206,
+    "temperature": 0.3757,
+    "hue_spread": 0.2726,
+    "accent": 13.4108
+   },
+   "traits": {
+    "lightness": 0.0,
+    "contrast": 0.1365,
+    "saturation": 0.7917,
+    "temperature": 0.6305,
+    "hue_spread": 0.3247,
+    "accent": 0.1624
+   }
+  },
+  "38": {
+   "raw": {
+    "lightness": 35.6359,
+    "contrast": 14.2061,
+    "saturation": 41.6922,
+    "temperature": -0.4119,
+    "hue_spread": 0.5478,
+    "accent": 2.9799
+   },
+   "traits": {
+    "lightness": 0.0,
+    "contrast": 0.0877,
+    "saturation": 0.5407,
+    "temperature": 0.0,
+    "hue_spread": 0.6525,
+    "accent": 0.0
+   }
+  },
+  "39": {
+   "raw": {
+    "lightness": 39.8016,
+    "contrast": 8.9845,
+    "saturation": 56.752,
+    "temperature": -0.0517,
+    "hue_spread": 0.6177,
+    "accent": 36.8365
+   },
+   "traits": {
+    "lightness": 0.0965,
+    "contrast": 0.0082,
+    "saturation": 0.9293,
+    "temperature": 0.2107,
+    "hue_spread": 0.7358,
+    "accent": 0.6137
+   }
+  },
+  "40": {
+   "raw": {
+    "lightness": 62.8458,
+    "contrast": 19.2386,
+    "saturation": 61.3397,
+    "temperature": 0.8637,
+    "hue_spread": 0.0934,
+    "accent": 3.4324
+   },
+   "traits": {
+    "lightness": 0.6415,
+    "contrast": 0.1644,
+    "saturation": 1.0,
+    "temperature": 1.0,
+    "hue_spread": 0.1112,
+    "accent": 0.0
+   }
+  },
+  "41": {
+   "raw": {
+    "lightness": 65.9022,
+    "contrast": 22.3758,
+    "saturation": 25.6631,
+    "temperature": -0.0354,
+    "hue_spread": 0.4128,
+    "accent": 5.1084
+   },
+   "traits": {
+    "lightness": 0.7138,
+    "contrast": 0.2121,
+    "saturation": 0.127,
+    "temperature": 0.2268,
+    "hue_spread": 0.4917,
+    "accent": 0.0024
+   }
+  },
+  "42": {
+   "raw": {
+    "lightness": 53.8422,
+    "contrast": 44.6983,
+    "saturation": 53.2729,
+    "temperature": 0.2019,
+    "hue_spread": 0.689,
+    "accent": 20.1643
+   },
+   "traits": {
+    "lightness": 0.4286,
+    "contrast": 0.5521,
+    "saturation": 0.8395,
+    "temperature": 0.4598,
+    "hue_spread": 0.8206,
+    "accent": 0.2925
+   }
+  },
+  "43": {
+   "raw": {
+    "lightness": 66.508,
+    "contrast": 27.6768,
+    "saturation": 32.2738,
+    "temperature": 0.1936,
+    "hue_spread": 0.1064,
+    "accent": 11.4175
+   },
+   "traits": {
+    "lightness": 0.7281,
+    "contrast": 0.2929,
+    "saturation": 0.2976,
+    "temperature": 0.4516,
+    "hue_spread": 0.1267,
+    "accent": 0.124
+   }
+  },
+  "44": {
+   "raw": {
+    "lightness": 53.193,
+    "contrast": 0.2045,
+    "saturation": 34.5459,
+    "temperature": -0.664,
+    "hue_spread": 0.1958,
+    "accent": 7.1851
+   },
+   "traits": {
+    "lightness": 0.4132,
+    "contrast": 0.0,
+    "saturation": 0.3562,
+    "temperature": 0.0,
+    "hue_spread": 0.2332,
+    "accent": 0.0425
+   }
+  },
+  "45": {
+   "raw": {
+    "lightness": 90.3922,
+    "contrast": 4.5274,
+    "saturation": 49.7036,
+    "temperature": 0.6624,
+    "hue_spread": 0.066,
+    "accent": 57.2477
+   },
+   "traits": {
+    "lightness": 1.0,
+    "contrast": 0.0,
+    "saturation": 0.7474,
+    "temperature": 0.9121,
+    "hue_spread": 0.0787,
+    "accent": 1.0
+   }
+  },
+  "46": {
+   "raw": {
+    "lightness": 34.7127,
+    "contrast": 58.1704,
+    "saturation": 40.6343,
+    "temperature": 0.4825,
+    "hue_spread": 0.0,
+    "accent": 78.8836
+   },
+   "traits": {
+    "lightness": 0.0,
+    "contrast": 0.7573,
+    "saturation": 0.5133,
+    "temperature": 0.7354,
+    "hue_spread": 0.0,
+    "accent": 1.0
+   }
+  },
+  "47": {
+   "raw": {
+    "lightness": 61.0468,
+    "contrast": 20.5966,
+    "saturation": 32.8457,
+    "temperature": 0.4886,
+    "hue_spread": 0.0,
+    "accent": 45.1175
+   },
+   "traits": {
+    "lightness": 0.599,
+    "contrast": 0.185,
+    "saturation": 0.3124,
+    "temperature": 0.7414,
+    "hue_spread": 0.0,
+    "accent": 0.7732
+   }
+  },
+  "48": {
+   "raw": {
+    "lightness": 40.6241,
+    "contrast": 10.6294,
+    "saturation": 45.3973,
+    "temperature": -0.2459,
+    "hue_spread": 0.3909,
+    "accent": 14.1273
+   },
+   "traits": {
+    "lightness": 0.1159,
+    "contrast": 0.0332,
+    "saturation": 0.6363,
+    "temperature": 0.0201,
+    "hue_spread": 0.4656,
+    "accent": 0.1762
+   }
+  },
+  "49": {
+   "raw": {
+    "lightness": 62.8542,
+    "contrast": 38.7198,
+    "saturation": 33.8396,
+    "temperature": -0.6897,
+    "hue_spread": 0.0447,
+    "accent": 31.4484
+   },
+   "traits": {
+    "lightness": 0.6417,
+    "contrast": 0.461,
+    "saturation": 0.338,
+    "temperature": 0.0,
+    "hue_spread": 0.0533,
+    "accent": 0.5099
+   }
+  },
+  "50": {
+   "raw": {
+    "lightness": 52.8504,
+    "contrast": 65.4932,
+    "saturation": 30.7246,
+    "temperature": 0.2977,
+    "hue_spread": 0.466,
+    "accent": 6.4955
+   },
+   "traits": {
+    "lightness": 0.4051,
+    "contrast": 0.8688,
+    "saturation": 0.2576,
+    "temperature": 0.5539,
+    "hue_spread": 0.555,
+    "accent": 0.0292
+   }
+  },
+  "51": {
+   "raw": {
+    "lightness": 41.104,
+    "contrast": 4.7807,
+    "saturation": 52.7665,
+    "temperature": -0.0553,
+    "hue_spread": 0.5494,
+    "accent": 6.4053
+   },
+   "traits": {
+    "lightness": 0.1273,
+    "contrast": 0.0,
+    "saturation": 0.8264,
+    "temperature": 0.2073,
+    "hue_spread": 0.6544,
+    "accent": 0.0274
+   }
+  },
+  "52": {
+   "raw": {
+    "lightness": 49.4263,
+    "contrast": 87.5975,
+    "saturation": 11.4557,
+    "temperature": 0.2089,
+    "hue_spread": 0.0,
+    "accent": 20.5264
+   },
+   "traits": {
+    "lightness": 0.3241,
+    "contrast": 1.0,
+    "saturation": 0.0,
+    "temperature": 0.4667,
+    "hue_spread": 0.0,
+    "accent": 0.2995
+   }
+  },
+  "53": {
+   "raw": {
+    "lightness": 46.5316,
+    "contrast": 52.8557,
+    "saturation": 56.3089,
+    "temperature": 0.4765,
+    "hue_spread": 0.3609,
+    "accent": 44.6731
+   },
+   "traits": {
+    "lightness": 0.2556,
+    "contrast": 0.6763,
+    "saturation": 0.9179,
+    "temperature": 0.7295,
+    "hue_spread": 0.4299,
+    "accent": 0.7647
+   }
+  },
+  "54": {
+   "raw": {
+    "lightness": 65.8854,
+    "contrast": 24.6464,
+    "saturation": 34.4791,
+    "temperature": -0.4727,
+    "hue_spread": 0.0,
+    "accent": 41.5509
+   },
+   "traits": {
+    "lightness": 0.7134,
+    "contrast": 0.2467,
+    "saturation": 0.3545,
+    "temperature": 0.0,
+    "hue_spread": 0.0,
+    "accent": 0.7045
+   }
+  },
+  "55": {
+   "raw": {
+    "lightness": 79.3858,
+    "contrast": 41.2284,
+    "saturation": 21.9447,
+    "temperature": 0.3614,
+    "hue_spread": 0.0,
+    "accent": 43.8893
+   },
+   "traits": {
+    "lightness": 1.0,
+    "contrast": 0.4992,
+    "saturation": 0.031,
+    "temperature": 0.6165,
+    "hue_spread": 0.0,
+    "accent": 0.7496
+   }
+  },
+  "56": {
+   "raw": {
+    "lightness": 51.4191,
+    "contrast": 39.852,
+    "saturation": 26.7389,
+    "temperature": -0.2217,
+    "hue_spread": 0.0,
+    "accent": 32.9039
+   },
+   "traits": {
+    "lightness": 0.3713,
+    "contrast": 0.4783,
+    "saturation": 0.1548,
+    "temperature": 0.0438,
+    "hue_spread": 0.0,
+    "accent": 0.5379
+   }
+  },
+  "57": {
+   "raw": {
+    "lightness": 32.0104,
+    "contrast": 8.3253,
+    "saturation": 17.2266,
+    "temperature": 0.0517,
+    "hue_spread": 0.0,
+    "accent": 16.8232
+   },
+   "traits": {
+    "lightness": 0.0,
+    "contrast": 0.0,
+    "saturation": 0.0,
+    "temperature": 0.3123,
+    "hue_spread": 0.0,
+    "accent": 0.2281
+   }
+  },
+  "58": {
+   "raw": {
+    "lightness": 48.1437,
+    "contrast": 33.817,
+    "saturation": 43.7695,
+    "temperature": 0.2002,
+    "hue_spread": 0.6743,
+    "accent": 10.2708
+   },
+   "traits": {
+    "lightness": 0.2938,
+    "contrast": 0.3864,
+    "saturation": 0.5943,
+    "temperature": 0.4581,
+    "hue_spread": 0.8031,
+    "accent": 0.1019
+   }
+  },
+  "59": {
+   "raw": {
+    "lightness": 66.405,
+    "contrast": 1.6922,
+    "saturation": 51.177,
+    "temperature": 0.7581,
+    "hue_spread": 0.2355,
+    "accent": 6.7408
+   },
+   "traits": {
+    "lightness": 0.7257,
+    "contrast": 0.0,
+    "saturation": 0.7854,
+    "temperature": 1.0,
+    "hue_spread": 0.2805,
+    "accent": 0.0339
+   }
+  },
+  "60": {
+   "raw": {
+    "lightness": 57.7356,
+    "contrast": 74.2443,
+    "saturation": 27.0201,
+    "temperature": 0.125,
+    "hue_spread": 0.85,
+    "accent": 14.1315
+   },
+   "traits": {
+    "lightness": 0.5207,
+    "contrast": 1.0,
+    "saturation": 0.162,
+    "temperature": 0.3843,
+    "hue_spread": 1.0,
+    "accent": 0.1763
+   }
+  },
+  "61": {
+   "raw": {
+    "lightness": 49.7696,
+    "contrast": 62.7314,
+    "saturation": 49.5224,
+    "temperature": 0.3903,
+    "hue_spread": 0.5798,
+    "accent": 26.1549
+   },
+   "traits": {
+    "lightness": 0.3322,
+    "contrast": 0.8267,
+    "saturation": 0.7427,
+    "temperature": 0.6448,
+    "hue_spread": 0.6906,
+    "accent": 0.4079
+   }
+  },
+  "62": {
+   "raw": {
+    "lightness": 50.296,
+    "contrast": 89.337,
+    "saturation": 48.495,
+    "temperature": 0.4005,
+    "hue_spread": 0.0,
+    "accent": 94.605
+   },
+   "traits": {
+    "lightness": 0.3447,
+    "contrast": 1.0,
+    "saturation": 0.7162,
+    "temperature": 0.6549,
+    "hue_spread": 0.0,
+    "accent": 1.0
+   }
+  },
+  "63": {
+   "raw": {
+    "lightness": 44.0314,
+    "contrast": 21.8814,
+    "saturation": 28.7397,
+    "temperature": -0.2138,
+    "hue_spread": 0.8524,
+    "accent": 15.0935
+   },
+   "traits": {
+    "lightness": 0.1965,
+    "contrast": 0.2046,
+    "saturation": 0.2064,
+    "temperature": 0.0516,
+    "hue_spread": 1.0,
+    "accent": 0.1948
+   }
+  },
+  "64": {
+   "raw": {
+    "lightness": 48.333,
+    "contrast": 8.6732,
+    "saturation": 35.7549,
+    "temperature": -0.3106,
+    "hue_spread": 0.0395,
+    "accent": 4.4553
+   },
+   "traits": {
+    "lightness": 0.2983,
+    "contrast": 0.0034,
+    "saturation": 0.3874,
+    "temperature": 0.0,
+    "hue_spread": 0.047,
+    "accent": 0.0
+   }
+  },
+  "65": {
+   "raw": {
+    "lightness": 72.1645,
+    "contrast": 9.8512,
+    "saturation": 44.4628,
+    "temperature": 0.1735,
+    "hue_spread": 0.4677,
+    "accent": 32.4911
+   },
+   "traits": {
+    "lightness": 0.8619,
+    "contrast": 0.0214,
+    "saturation": 0.6121,
+    "temperature": 0.4319,
+    "hue_spread": 0.5571,
+    "accent": 0.53
+   }
+  },
+  "66": {
+   "raw": {
+    "lightness": 60.6325,
+    "contrast": 28.4932,
+    "saturation": 44.8617,
+    "temperature": 0.6803,
+    "hue_spread": 0.0169,
+    "accent": 34.0933
+   },
+   "traits": {
+    "lightness": 0.5892,
+    "contrast": 0.3053,
+    "saturation": 0.6224,
+    "temperature": 0.9297,
+    "hue_spread": 0.0201,
+    "accent": 0.5608
+   }
+  },
+  "67": {
+   "raw": {
+    "lightness": 36.8521,
+    "contrast": 32.4773,
+    "saturation": 25.4539,
+    "temperature": -0.5985,
+    "hue_spread": 0.004,
+    "accent": 10.999
+   },
+   "traits": {
+    "lightness": 0.0267,
+    "contrast": 0.366,
+    "saturation": 0.1216,
+    "temperature": 0.0,
+    "hue_spread": 0.0048,
+    "accent": 0.1159
+   }
+  },
+  "68": {
+   "raw": {
+    "lightness": 79.5407,
+    "contrast": 30.8476,
+    "saturation": 54.937,
+    "temperature": 0.5544,
+    "hue_spread": 0.0,
+    "accent": 81.721
+   },
+   "traits": {
+    "lightness": 1.0,
+    "contrast": 0.3412,
+    "saturation": 0.8824,
+    "temperature": 0.806,
+    "hue_spread": 0.0,
+    "accent": 1.0
+   }
+  },
+  "69": {
+   "raw": {
+    "lightness": 36.1875,
+    "contrast": 61.12,
+    "saturation": 3.2201,
+    "temperature": 0.0227,
+    "hue_spread": 0.0,
+    "accent": 4.0552
+   },
+   "traits": {
+    "lightness": 0.011,
+    "contrast": 0.8022,
+    "saturation": 0.0,
+    "temperature": 0.2838,
+    "hue_spread": 0.0,
+    "accent": 0.0
+   }
+  },
+  "70": {
+   "raw": {
+    "lightness": 45.6649,
+    "contrast": 18.7976,
+    "saturation": 40.041,
+    "temperature": 0.6912,
+    "hue_spread": 0.0654,
+    "accent": 36.1001
+   },
+   "traits": {
+    "lightness": 0.2351,
+    "contrast": 0.1576,
+    "saturation": 0.498,
+    "temperature": 0.9404,
+    "hue_spread": 0.0779,
+    "accent": 0.5995
+   }
+  },
+  "71": {
+   "raw": {
+    "lightness": 55.1522,
+    "contrast": 32.5902,
+    "saturation": 46.6005,
+    "temperature": 0.8199,
+    "hue_spread": 0.0517,
+    "accent": 26.3346
+   },
+   "traits": {
+    "lightness": 0.4596,
+    "contrast": 0.3677,
+    "saturation": 0.6673,
+    "temperature": 1.0,
+    "hue_spread": 0.0615,
+    "accent": 0.4114
+   }
+  },
+  "72": {
+   "raw": {
+    "lightness": 87.7195,
+    "contrast": 11.0109,
+    "saturation": 19.9172,
+    "temperature": 0.0045,
+    "hue_spread": 0.5834,
+    "accent": 3.6035
+   },
+   "traits": {
+    "lightness": 1.0,
+    "contrast": 0.039,
+    "saturation": 0.0,
+    "temperature": 0.266,
+    "hue_spread": 0.6949,
+    "accent": 0.0
+   }
+  },
+  "73": {
+   "raw": {
+    "lightness": 50.4021,
+    "contrast": 26.6728,
+    "saturation": 26.5284,
+    "temperature": 0.5048,
+    "hue_spread": 0.1063,
+    "accent": 1.6458
+   },
+   "traits": {
+    "lightness": 0.3472,
+    "contrast": 0.2776,
+    "saturation": 0.1493,
+    "temperature": 0.7573,
+    "hue_spread": 0.1266,
+    "accent": 0.0
+   }
+  },
+  "74": {
+   "raw": {
+    "lightness": 69.6986,
+    "contrast": 31.1284,
+    "saturation": 25.6618,
+    "temperature": -0.3907,
+    "hue_spread": 0.0534,
+    "accent": 16.3136
+   },
+   "traits": {
+    "lightness": 0.8036,
+    "contrast": 0.3454,
+    "saturation": 0.127,
+    "temperature": 0.0,
+    "hue_spread": 0.0636,
+    "accent": 0.2183
+   }
+  },
+  "75": {
+   "raw": {
+    "lightness": 56.1807,
+    "contrast": 52.0668,
+    "saturation": 20.5718,
+    "temperature": -0.4273,
+    "hue_spread": 0.1267,
+    "accent": 4.9127
+   },
+   "traits": {
+    "lightness": 0.4839,
+    "contrast": 0.6643,
+    "saturation": 0.0,
+    "temperature": 0.0,
+    "hue_spread": 0.151,
+    "accent": 0.0
+   }
+  },
+  "76": {
+   "raw": {
+    "lightness": 80.8026,
+    "contrast": 28.1102,
+    "saturation": 19.6668,
+    "temperature": 0.4054,
+    "hue_spread": 0.0,
+    "accent": 28.8382
+   },
+   "traits": {
+    "lightness": 1.0,
+    "contrast": 0.2995,
+    "saturation": 0.0,
+    "temperature": 0.6597,
+    "hue_spread": 0.0,
+    "accent": 0.4596
+   }
+  },
+  "77": {
+   "raw": {
+    "lightness": 42.5261,
+    "contrast": 23.4974,
+    "saturation": 43.29,
+    "temperature": 0.0655,
+    "hue_spread": 0.6422,
+    "accent": 32.6101
+   },
+   "traits": {
+    "lightness": 0.1609,
+    "contrast": 0.2292,
+    "saturation": 0.5819,
+    "temperature": 0.3259,
+    "hue_spread": 0.7649,
+    "accent": 0.5323
+   }
+  },
+  "78": {
+   "raw": {
+    "lightness": 75.7733,
+    "contrast": 4.1474,
+    "saturation": 35.5522,
+    "temperature": 0.219,
+    "hue_spread": 0.5564,
+    "accent": 6.4641
+   },
+   "traits": {
+    "lightness": 0.9473,
+    "contrast": 0.0,
+    "saturation": 0.3822,
+    "temperature": 0.4767,
+    "hue_spread": 0.6627,
+    "accent": 0.0286
+   }
+  },
+  "79": {
+   "raw": {
+    "lightness": 41.6098,
+    "contrast": 25.0492,
+    "saturation": 38.5964,
+    "temperature": 0.1419,
+    "hue_spread": 0.8258,
+    "accent": 9.5557
+   },
+   "traits": {
+    "lightness": 0.1392,
+    "contrast": 0.2528,
+    "saturation": 0.4608,
+    "temperature": 0.4009,
+    "hue_spread": 0.9836,
+    "accent": 0.0881
+   }
+  },
+  "80": {
+   "raw": {
+    "lightness": 73.4333,
+    "contrast": 39.5834,
+    "saturation": 27.7874,
+    "temperature": 0.1134,
+    "hue_spread": 0.6552,
+    "accent": 12.1369
+   },
+   "traits": {
+    "lightness": 0.892,
+    "contrast": 0.4742,
+    "saturation": 0.1818,
+    "temperature": 0.3729,
+    "hue_spread": 0.7804,
+    "accent": 0.1379
+   }
+  },
+  "81": {
+   "raw": {
+    "lightness": 70.3021,
+    "contrast": 7.1092,
+    "saturation": 31.3147,
+    "temperature": 0.5366,
+    "hue_spread": 0.0,
+    "accent": 52.134
+   },
+   "traits": {
+    "lightness": 0.8179,
+    "contrast": 0.0,
+    "saturation": 0.2728,
+    "temperature": 0.7885,
+    "hue_spread": 0.0,
+    "accent": 0.9084
+   }
+  },
+  "82": {
+   "raw": {
+    "lightness": 25.6695,
+    "contrast": 11.1315,
+    "saturation": 36.3032,
+    "temperature": 0.4275,
+    "hue_spread": 0.1808,
+    "accent": 4.6617
+   },
+   "traits": {
+    "lightness": 0.0,
+    "contrast": 0.0409,
+    "saturation": 0.4016,
+    "temperature": 0.6814,
+    "hue_spread": 0.2153,
+    "accent": 0.0
+   }
+  },
+  "83": {
+   "raw": {
+    "lightness": 54.0978,
+    "contrast": 47.9011,
+    "saturation": 23.8654,
+    "temperature": 0.0034,
+    "hue_spread": 0.9732,
+    "accent": 1.6744
+   },
+   "traits": {
+    "lightness": 0.4346,
+    "contrast": 0.6009,
+    "saturation": 0.0806,
+    "temperature": 0.2649,
+    "hue_spread": 1.0,
+    "accent": 0.0
+   }
+  },
+  "84": {
+   "raw": {
+    "lightness": 52.5048,
+    "contrast": 71.2474,
+    "saturation": 16.7134,
+    "temperature": 0.1625,
+    "hue_spread": 0.0,
+    "accent": 8.7328
+   },
+   "traits": {
+    "lightness": 0.3969,
+    "contrast": 0.9564,
+    "saturation": 0.0,
+    "temperature": 0.4211,
+    "hue_spread": 0.0,
+    "accent": 0.0723
+   }
+  },
+  "85": {
+   "raw": {
+    "lightness": 47.6295,
+    "contrast": 11.194,
+    "saturation": 51.6343,
+    "temperature": 0.0164,
+    "hue_spread": 0.9202,
+    "accent": 22.8433
+   },
+   "traits": {
+    "lightness": 0.2816,
+    "contrast": 0.0418,
+    "saturation": 0.7972,
+    "temperature": 0.2776,
+    "hue_spread": 1.0,
+    "accent": 0.3441
+   }
+  },
+  "86": {
+   "raw": {
+    "lightness": 60.058,
+    "contrast": 9.9886,
+    "saturation": 53.498,
+    "temperature": 0.2529,
+    "hue_spread": 0.4668,
+    "accent": 9.1862
+   },
+   "traits": {
+    "lightness": 0.5756,
+    "contrast": 0.0235,
+    "saturation": 0.8453,
+    "temperature": 0.5099,
+    "hue_spread": 0.556,
+    "accent": 0.081
+   }
+  },
+  "87": {
+   "raw": {
+    "lightness": 76.4057,
+    "contrast": 7.8813,
+    "saturation": 43.0943,
+    "temperature": 0.6116,
+    "hue_spread": 0.2651,
+    "accent": 33.0584
+   },
+   "traits": {
+    "lightness": 0.9623,
+    "contrast": 0.0,
+    "saturation": 0.5768,
+    "temperature": 0.8621,
+    "hue_spread": 0.3158,
+    "accent": 0.5409
+   }
+  },
+  "88": {
+   "raw": {
+    "lightness": 65.8114,
+    "contrast": 44.6342,
+    "saturation": 35.3218,
+    "temperature": -0.2081,
+    "hue_spread": 0.7859,
+    "accent": 28.484
+   },
+   "traits": {
+    "lightness": 0.7117,
+    "contrast": 0.5511,
+    "saturation": 0.3763,
+    "temperature": 0.0572,
+    "hue_spread": 0.936,
+    "accent": 0.4528
+   }
+  },
+  "89": {
+   "raw": {
+    "lightness": 51.5534,
+    "contrast": 42.8122,
+    "saturation": 50.8368,
+    "temperature": 0.2868,
+    "hue_spread": 0.6942,
+    "accent": 55.6173
+   },
+   "traits": {
+    "lightness": 0.3744,
+    "contrast": 0.5234,
+    "saturation": 0.7766,
+    "temperature": 0.5432,
+    "hue_spread": 0.8269,
+    "accent": 0.9755
+   }
+  },
+  "90": {
+   "raw": {
+    "lightness": 59.9603,
+    "contrast": 14.5815,
+    "saturation": 42.8946,
+    "temperature": 0.2871,
+    "hue_spread": 0.0883,
+    "accent": 9.8241
+   },
+   "traits": {
+    "lightness": 0.5733,
+    "contrast": 0.0934,
+    "saturation": 0.5717,
+    "temperature": 0.5435,
+    "hue_spread": 0.1052,
+    "accent": 0.0933
+   }
+  },
+  "91": {
+   "raw": {
+    "lightness": 43.8262,
+    "contrast": 21.471,
+    "saturation": 40.7018,
+    "temperature": 0.6927,
+    "hue_spread": 0.0652,
+    "accent": 39.0176
+   },
+   "traits": {
+    "lightness": 0.1917,
+    "contrast": 0.1984,
+    "saturation": 0.5151,
+    "temperature": 0.9418,
+    "hue_spread": 0.0776,
+    "accent": 0.6557
+   }
+  },
+  "92": {
+   "raw": {
+    "lightness": 61.9226,
+    "contrast": 16.7208,
+    "saturation": 50.4382,
+    "temperature": 0.1231,
+    "hue_spread": 0.81,
+    "accent": 9.6327
+   },
+   "traits": {
+    "lightness": 0.6197,
+    "contrast": 0.126,
+    "saturation": 0.7663,
+    "temperature": 0.3825,
+    "hue_spread": 0.9648,
+    "accent": 0.0896
+   }
+  },
+  "93": {
+   "raw": {
+    "lightness": 71.8837,
+    "contrast": 12.6497,
+    "saturation": 34.1255,
+    "temperature": 0.2602,
+    "hue_spread": 0.0,
+    "accent": 40.8438
+   },
+   "traits": {
+    "lightness": 0.8553,
+    "contrast": 0.064,
+    "saturation": 0.3454,
+    "temperature": 0.5171,
+    "hue_spread": 0.0,
+    "accent": 0.6909
+   }
+  },
+  "94": {
+   "raw": {
+    "lightness": 56.7811,
+    "contrast": 57.6318,
+    "saturation": 31.9467,
+    "temperature": 0.0541,
+    "hue_spread": 0.3722,
+    "accent": 8.9397
+   },
+   "traits": {
+    "lightness": 0.4981,
+    "contrast": 0.7491,
+    "saturation": 0.2892,
+    "temperature": 0.3147,
+    "hue_spread": 0.4434,
+    "accent": 0.0763
+   }
+  },
+  "95": {
+   "raw": {
+    "lightness": 19.6689,
+    "contrast": 23.1327,
+    "saturation": 36.6938,
+    "temperature": 0.2556,
+    "hue_spread": 0.3147,
+    "accent": 3.8807
+   },
+   "traits": {
+    "lightness": 0.0,
+    "contrast": 0.2237,
+    "saturation": 0.4117,
+    "temperature": 0.5126,
+    "hue_spread": 0.3749,
+    "accent": 0.0
+   }
+  },
+  "96": {
+   "raw": {
+    "lightness": 64.2023,
+    "contrast": 23.978,
+    "saturation": 52.6175,
+    "temperature": 0.8572,
+    "hue_spread": 0.0092,
+    "accent": 21.4752
+   },
+   "traits": {
+    "lightness": 0.6736,
+    "contrast": 0.2365,
+    "saturation": 0.8226,
+    "temperature": 1.0,
+    "hue_spread": 0.0109,
+    "accent": 0.3178
+   }
+  },
+  "97": {
+   "raw": {
+    "lightness": 65.5474,
+    "contrast": 29.5979,
+    "saturation": 40.9848,
+    "temperature": 0.6936,
+    "hue_spread": 0.0108,
+    "accent": 28.8394
+   },
+   "traits": {
+    "lightness": 0.7054,
+    "contrast": 0.3221,
+    "saturation": 0.5224,
+    "temperature": 0.9427,
+    "hue_spread": 0.0128,
+    "accent": 0.4596
+   }
+  },
+  "98": {
+   "raw": {
+    "lightness": 29.6162,
+    "contrast": 1.062,
+    "saturation": 33.2012,
+    "temperature": 0.2685,
+    "hue_spread": 0.491,
+    "accent": 20.3461
+   },
+   "traits": {
+    "lightness": 0.0,
+    "contrast": 0.0,
+    "saturation": 0.3215,
+    "temperature": 0.5252,
+    "hue_spread": 0.5848,
+    "accent": 0.296
+   }
+  },
+  "99": {
+   "raw": {
+    "lightness": 74.9149,
+    "contrast": 39.8856,
+    "saturation": 35.1862,
+    "temperature": -0.0386,
+    "hue_spread": 0.5264,
+    "accent": 2.2006
+   },
+   "traits": {
+    "lightness": 0.927,
+    "contrast": 0.4788,
+    "saturation": 0.3728,
+    "temperature": 0.2237,
+    "hue_spread": 0.627,
+    "accent": 0.0
+   }
+  },
+  "100": {
+   "raw": {
+    "lightness": 53.4203,
+    "contrast": 6.3966,
+    "saturation": 29.7205,
+    "temperature": 0.201,
+    "hue_spread": 0.7346,
+    "accent": 7.1583
+   },
+   "traits": {
+    "lightness": 0.4186,
+    "contrast": 0.0,
+    "saturation": 0.2317,
+    "temperature": 0.4589,
+    "hue_spread": 0.875,
+    "accent": 0.0419
+   }
+  },
+  "101": {
+   "raw": {
+    "lightness": 52.8748,
+    "contrast": 48.6839,
+    "saturation": 30.5393,
+    "temperature": -0.2289,
+    "hue_spread": 0.3395,
+    "accent": 25.2857
+   },
+   "traits": {
+    "lightness": 0.4057,
+    "contrast": 0.6128,
+    "saturation": 0.2528,
+    "temperature": 0.0367,
+    "hue_spread": 0.4043,
+    "accent": 0.3912
+   }
+  },
+  "102": {
+   "raw": {
+    "lightness": 70.0793,
+    "contrast": 31.0353,
+    "saturation": 43.8437,
+    "temperature": 0.8161,
+    "hue_spread": 0.023,
+    "accent": 32.7337
+   },
+   "traits": {
+    "lightness": 0.8126,
+    "contrast": 0.344,
+    "saturation": 0.5962,
+    "temperature": 1.0,
+    "hue_spread": 0.0274,
+    "accent": 0.5346
+   }
+  },
+  "103": {
+   "raw": {
+    "lightness": 38.6687,
+    "contrast": 37.1298,
+    "saturation": 41.4269,
+    "temperature": 0.4798,
+    "hue_spread": 0.28,
+    "accent": 14.9091
+   },
+   "traits": {
+    "lightness": 0.0697,
+    "contrast": 0.4368,
+    "saturation": 0.5338,
+    "temperature": 0.7327,
+    "hue_spread": 0.3335,
+    "accent": 0.1913
+   }
+  },
+  "104": {
+   "raw": {
+    "lightness": 65.9693,
+    "contrast": 54.5113,
+    "saturation": 38.844,
+    "temperature": 0.6389,
+    "hue_spread": 0.1729,
+    "accent": 34.2502
+   },
+   "traits": {
+    "lightness": 0.7154,
+    "contrast": 0.7015,
+    "saturation": 0.4671,
+    "temperature": 0.889,
+    "hue_spread": 0.206,
+    "accent": 0.5639
+   }
+  },
+  "105": {
+   "raw": {
+    "lightness": 67.5448,
+    "contrast": 19.3439,
+    "saturation": 20.718,
+    "temperature": 0.2099,
+    "hue_spread": 0.5335,
+    "accent": 5.6431
+   },
+   "traits": {
+    "lightness": 0.7527,
+    "contrast": 0.166,
+    "saturation": 0.0,
+    "temperature": 0.4677,
+    "hue_spread": 0.6355,
+    "accent": 0.0128
+   }
+  },
+  "106": {
+   "raw": {
+    "lightness": 25.0675,
+    "contrast": 33.93,
+    "saturation": 37.4831,
+    "temperature": -0.6701,
+    "hue_spread": 0.2362,
+    "accent": 5.4592
+   },
+   "traits": {
+    "lightness": 0.0,
+    "contrast": 0.3881,
+    "saturation": 0.432,
+    "temperature": 0.0,
+    "hue_spread": 0.2814,
+    "accent": 0.0092
+   }
+  },
+  "107": {
+   "raw": {
+    "lightness": 71.268,
+    "contrast": 36.1654,
+    "saturation": 53.3233,
+    "temperature": 0.6083,
+    "hue_spread": 0.003,
+    "accent": 72.3046
+   },
+   "traits": {
+    "lightness": 0.8407,
+    "contrast": 0.4221,
+    "saturation": 0.8408,
+    "temperature": 0.8589,
+    "hue_spread": 0.0035,
+    "accent": 1.0
+   }
+  },
+  "108": {
+   "raw": {
+    "lightness": 54.8554,
+    "contrast": 24.7913,
+    "saturation": 52.9663,
+    "temperature": 0.819,
+    "hue_spread": 0.0387,
+    "accent": 10.3193
+   },
+   "traits": {
+    "lightness": 0.4525,
+    "contrast": 0.2489,
+    "saturation": 0.8316,
+    "temperature": 1.0,
+    "hue_spread": 0.0461,
+    "accent": 0.1028
+   }
+  },
+  "109": {
+   "raw": {
+    "lightness": 64.0597,
+    "contrast": 61.5961,
+    "saturation": 24.0511,
+    "temperature": 0.4097,
+    "hue_spread": 0.0,
+    "accent": 20.0696
+   },
+   "traits": {
+    "lightness": 0.6702,
+    "contrast": 0.8094,
+    "saturation": 0.0854,
+    "temperature": 0.6639,
+    "hue_spread": 0.0,
+    "accent": 0.2907
+   }
+  },
+  "110": {
+   "raw": {
+    "lightness": 29.4408,
+    "contrast": 11.2581,
+    "saturation": 30.3286,
+    "temperature": 0.7484,
+    "hue_spread": 0.0128,
+    "accent": 13.3
+   },
+   "traits": {
+    "lightness": 0.0,
+    "contrast": 0.0428,
+    "saturation": 0.2474,
+    "temperature": 0.9965,
+    "hue_spread": 0.0153,
+    "accent": 0.1603
+   }
+  },
+  "111": {
+   "raw": {
+    "lightness": 87.7333,
+    "contrast": 14.2489,
+    "saturation": 42.2087,
+    "temperature": 0.6237,
+    "hue_spread": 0.0319,
+    "accent": 16.2455
+   },
+   "traits": {
+    "lightness": 1.0,
+    "contrast": 0.0884,
+    "saturation": 0.554,
+    "temperature": 0.874,
+    "hue_spread": 0.038,
+    "accent": 0.217
+   }
+  },
+  "112": {
+   "raw": {
+    "lightness": 36.2608,
+    "contrast": 61.2665,
+    "saturation": 28.5475,
+    "temperature": 0.4501,
+    "hue_spread": 0.0,
+    "accent": 54.7099
+   },
+   "traits": {
+    "lightness": 0.0127,
+    "contrast": 0.8044,
+    "saturation": 0.2014,
+    "temperature": 0.7036,
+    "hue_spread": 0.0,
+    "accent": 0.958
+   }
+  },
+  "113": {
+   "raw": {
+    "lightness": 55.9701,
+    "contrast": 64.3168,
+    "saturation": 22.3792,
+    "temperature": 0.5549,
+    "hue_spread": 0.0074,
+    "accent": 2.5989
+   },
+   "traits": {
+    "lightness": 0.4789,
+    "contrast": 0.8509,
+    "saturation": 0.0423,
+    "temperature": 0.8064,
+    "hue_spread": 0.0088,
+    "accent": 0.0
+   }
+  },
+  "114": {
+   "raw": {
+    "lightness": 60.2632,
+    "contrast": 36.4614,
+    "saturation": 60.421,
+    "temperature": 0.0011,
+    "hue_spread": 0.7214,
+    "accent": 40.4167
+   },
+   "traits": {
+    "lightness": 0.5804,
+    "contrast": 0.4267,
+    "saturation": 1.0,
+    "temperature": 0.2626,
+    "hue_spread": 0.8592,
+    "accent": 0.6827
+   }
+  },
+  "115": {
+   "raw": {
+    "lightness": 75.4116,
+    "contrast": 32.6299,
+    "saturation": 57.8631,
+    "temperature": 0.8769,
+    "hue_spread": 0.08,
+    "accent": 42.5873
+   },
+   "traits": {
+    "lightness": 0.9387,
+    "contrast": 0.3683,
+    "saturation": 0.958,
+    "temperature": 1.0,
+    "hue_spread": 0.0952,
+    "accent": 0.7245
+   }
+  },
+  "116": {
+   "raw": {
+    "lightness": 58.1697,
+    "contrast": 38.0941,
+    "saturation": 32.9905,
+    "temperature": -0.0938,
+    "hue_spread": 0.2158,
+    "accent": 30.1881
+   },
+   "traits": {
+    "lightness": 0.5309,
+    "contrast": 0.4515,
+    "saturation": 0.3161,
+    "temperature": 0.1694,
+    "hue_spread": 0.257,
+    "accent": 0.4856
+   }
+  },
+  "117": {
+   "raw": {
+    "lightness": 24.9607,
+    "contrast": 38.6664,
+    "saturation": 38.1814,
+    "temperature": 0.403,
+    "hue_spread": 0.0,
+    "accent": 73.9777
+   },
+   "traits": {
+    "lightness": 0.0,
+    "contrast": 0.4602,
+    "saturation": 0.45,
+    "temperature": 0.6573,
+    "hue_spread": 0.0,
+    "accent": 1.0
+   }
+  },
+  "118": {
+   "raw": {
+    "lightness": 50.0015,
+    "contrast": 52.3796,
+    "saturation": 43.5169,
+    "temperature": 0.7548,
+    "hue_spread": 0.0068,
+    "accent": 39.6764
+   },
+   "traits": {
+    "lightness": 0.3377,
+    "contrast": 0.6691,
+    "saturation": 0.5877,
+    "temperature": 1.0,
+    "hue_spread": 0.0081,
+    "accent": 0.6684
+   }
+  },
+  "119": {
+   "raw": {
+    "lightness": 49.411,
+    "contrast": 57.5952,
+    "saturation": 16.829,
+    "temperature": -0.4035,
+    "hue_spread": 0.0,
+    "accent": 6.2508
+   },
+   "traits": {
+    "lightness": 0.3238,
+    "contrast": 0.7485,
+    "saturation": 0.0,
+    "temperature": 0.0,
+    "hue_spread": 0.0,
+    "accent": 0.0245
+   }
+  },
+  "120": {
+   "raw": {
+    "lightness": 58.0369,
+    "contrast": 38.3597,
+    "saturation": 38.8321,
+    "temperature": 0.5631,
+    "hue_spread": 0.0021,
+    "accent": 41.8713
+   },
+   "traits": {
+    "lightness": 0.5278,
+    "contrast": 0.4556,
+    "saturation": 0.4668,
+    "temperature": 0.8145,
+    "hue_spread": 0.0025,
+    "accent": 0.7107
+   }
+  },
+  "121": {
+   "raw": {
+    "lightness": 47.5944,
+    "contrast": 36.3775,
+    "saturation": 30.8009,
+    "temperature": 0.7109,
+    "hue_spread": 0.0853,
+    "accent": 9.2665
+   },
+   "traits": {
+    "lightness": 0.2808,
+    "contrast": 0.4254,
+    "saturation": 0.2596,
+    "temperature": 0.9597,
+    "hue_spread": 0.1016,
+    "accent": 0.0826
+   }
+  },
+  "122": {
+   "raw": {
+    "lightness": 59.8896,
+    "contrast": 37.5189,
+    "saturation": 61.6492,
+    "temperature": 0.3958,
+    "hue_spread": 0.5772,
+    "accent": 20.2816
+   },
+   "traits": {
+    "lightness": 0.5716,
+    "contrast": 0.4428,
+    "saturation": 1.0,
+    "temperature": 0.6502,
+    "hue_spread": 0.6875,
+    "accent": 0.2948
+   }
+  },
+  "123": {
+   "raw": {
+    "lightness": 66.3706,
+    "contrast": 56.4828,
+    "saturation": 49.8625,
+    "temperature": 0.6642,
+    "hue_spread": 0.2331,
+    "accent": 42.6974
+   },
+   "traits": {
+    "lightness": 0.7249,
+    "contrast": 0.7316,
+    "saturation": 0.7515,
+    "temperature": 0.9138,
+    "hue_spread": 0.2777,
+    "accent": 0.7266
+   }
+  },
+  "124": {
+   "raw": {
+    "lightness": 57.2864,
+    "contrast": 46.009,
+    "saturation": 48.9449,
+    "temperature": 0.8454,
+    "hue_spread": 0.1268,
+    "accent": 21.6153
+   },
+   "traits": {
+    "lightness": 0.51,
+    "contrast": 0.5721,
+    "saturation": 0.7278,
+    "temperature": 1.0,
+    "hue_spread": 0.151,
+    "accent": 0.3205
+   }
+  },
+  "125": {
+   "raw": {
+    "lightness": 53.2031,
+    "contrast": 44.3427,
+    "saturation": 24.641,
+    "temperature": -0.2956,
+    "hue_spread": 0.1806,
+    "accent": 17.4683
+   },
+   "traits": {
+    "lightness": 0.4134,
+    "contrast": 0.5467,
+    "saturation": 0.1006,
+    "temperature": 0.0,
+    "hue_spread": 0.2151,
+    "accent": 0.2406
+   }
+  },
+  "126": {
+   "raw": {
+    "lightness": 63.4404,
+    "contrast": 57.0642,
+    "saturation": 44.6714,
+    "temperature": 0.2592,
+    "hue_spread": 0.6415,
+    "accent": 28.0255
+   },
+   "traits": {
+    "lightness": 0.6556,
+    "contrast": 0.7404,
+    "saturation": 0.6175,
+    "temperature": 0.5161,
+    "hue_spread": 0.7641,
+    "accent": 0.4439
+   }
+  },
+  "127": {
+   "raw": {
+    "lightness": 61.1154,
+    "contrast": 39.5331,
+    "saturation": 33.035,
+    "temperature": 0.1167,
+    "hue_spread": 0.8634,
+    "accent": 19.5782
+   },
+   "traits": {
+    "lightness": 0.6006,
+    "contrast": 0.4734,
+    "saturation": 0.3172,
+    "temperature": 0.3761,
+    "hue_spread": 1.0,
+    "accent": 0.2812
+   }
+  },
+  "128": {
+   "raw": {
+    "lightness": 69.2292,
+    "contrast": 26.7048,
+    "saturation": 30.9137,
+    "temperature": -0.0874,
+    "hue_spread": 0.6976,
+    "accent": 4.4133
+   },
+   "traits": {
+    "lightness": 0.7925,
+    "contrast": 0.2781,
+    "saturation": 0.2625,
+    "temperature": 0.1757,
+    "hue_spread": 0.8309,
+    "accent": 0.0
+   }
+  },
+  "129": {
+   "raw": {
+    "lightness": 73.2799,
+    "contrast": 28.3314,
+    "saturation": 54.4082,
+    "temperature": 0.4804,
+    "hue_spread": 0.6706,
+    "accent": 52.6011
+   },
+   "traits": {
+    "lightness": 0.8883,
+    "contrast": 0.3028,
+    "saturation": 0.8688,
+    "temperature": 0.7333,
+    "hue_spread": 0.7988,
+    "accent": 0.9174
+   }
+  },
+  "130": {
+   "raw": {
+    "lightness": 41.7568,
+    "contrast": 23.5706,
+    "saturation": 52.417,
+    "temperature": 0.4357,
+    "hue_spread": 0.3755,
+    "accent": 8.5111
+   },
+   "traits": {
+    "lightness": 0.1427,
+    "contrast": 0.2303,
+    "saturation": 0.8174,
+    "temperature": 0.6894,
+    "hue_spread": 0.4473,
+    "accent": 0.068
+   }
+  },
+  "131": {
+   "raw": {
+    "lightness": 55.0215,
+    "contrast": 4.4297,
+    "saturation": 59.8475,
+    "temperature": 0.408,
+    "hue_spread": 0.5505,
+    "accent": 14.4767
+   },
+   "traits": {
+    "lightness": 0.4565,
+    "contrast": 0.0,
+    "saturation": 1.0,
+    "temperature": 0.6622,
+    "hue_spread": 0.6557,
+    "accent": 0.1829
+   }
+  },
+  "132": {
+   "raw": {
+    "lightness": 77.5469,
+    "contrast": 27.6661,
+    "saturation": 44.5493,
+    "temperature": 0.7623,
+    "hue_spread": 0.0314,
+    "accent": 19.2485
+   },
+   "traits": {
+    "lightness": 0.9893,
+    "contrast": 0.2927,
+    "saturation": 0.6144,
+    "temperature": 1.0,
+    "hue_spread": 0.0374,
+    "accent": 0.2749
+   }
+  },
+  "133": {
+   "raw": {
+    "lightness": 53.5897,
+    "contrast": 35.4009,
+    "saturation": 50.8495,
+    "temperature": 0.4167,
+    "hue_spread": 0.4713,
+    "accent": 5.5468
+   },
+   "traits": {
+    "lightness": 0.4226,
+    "contrast": 0.4105,
+    "saturation": 0.777,
+    "temperature": 0.6707,
+    "hue_spread": 0.5614,
+    "accent": 0.0109
+   }
+  },
+  "134": {
+   "raw": {
+    "lightness": 48.6483,
+    "contrast": 42.1988,
+    "saturation": 42.1259,
+    "temperature": 0.0808,
+    "hue_spread": 0.1038,
+    "accent": 8.5211
+   },
+   "traits": {
+    "lightness": 0.3057,
+    "contrast": 0.514,
+    "saturation": 0.5518,
+    "temperature": 0.3409,
+    "hue_spread": 0.1237,
+    "accent": 0.0682
+   }
+  },
+  "135": {
+   "raw": {
+    "lightness": 69.3863,
+    "contrast": 47.7607,
+    "saturation": 24.8708,
+    "temperature": 0.0725,
+    "hue_spread": 0.6002,
+    "accent": 16.5634
+   },
+   "traits": {
+    "lightness": 0.7962,
+    "contrast": 0.5987,
+    "saturation": 0.1066,
+    "temperature": 0.3327,
+    "hue_spread": 0.7149,
+    "accent": 0.2231
+   }
+  },
+  "136": {
+   "raw": {
+    "lightness": 41.6993,
+    "contrast": 28.4474,
+    "saturation": 54.5927,
+    "temperature": 0.1247,
+    "hue_spread": 0.7709,
+    "accent": 20.0748
+   },
+   "traits": {
+    "lightness": 0.1413,
+    "contrast": 0.3046,
+    "saturation": 0.8736,
+    "temperature": 0.384,
+    "hue_spread": 0.9183,
+    "accent": 0.2908
+   }
+  },
+  "137": {
+   "raw": {
+    "lightness": 63.3661,
+    "contrast": 32.781,
+    "saturation": 40.3274,
+    "temperature": 0.59,
+    "hue_spread": 0.3967,
+    "accent": 22.6155
+   },
+   "traits": {
+    "lightness": 0.6538,
+    "contrast": 0.3706,
+    "saturation": 0.5054,
+    "temperature": 0.841,
+    "hue_spread": 0.4725,
+    "accent": 0.3397
+   }
+  },
+  "138": {
+   "raw": {
+    "lightness": 80.0707,
+    "contrast": 18.9563,
+    "saturation": 56.0097,
+    "temperature": 0.4229,
+    "hue_spread": 0.395,
+    "accent": 33.4765
+   },
+   "traits": {
+    "lightness": 1.0,
+    "contrast": 0.1601,
+    "saturation": 0.9101,
+    "temperature": 0.6769,
+    "hue_spread": 0.4705,
+    "accent": 0.549
+   }
+  },
+  "139": {
+   "raw": {
+    "lightness": 50.6778,
+    "contrast": 70.927,
+    "saturation": 14.2684,
+    "temperature": -0.2997,
+    "hue_spread": 0.0154,
+    "accent": 11.8613
+   },
+   "traits": {
+    "lightness": 0.3537,
+    "contrast": 0.9516,
+    "saturation": 0.0,
+    "temperature": 0.0,
+    "hue_spread": 0.0183,
+    "accent": 0.1325
+   }
+  },
+  "140": {
+   "raw": {
+    "lightness": 47.9123,
+    "contrast": 46.009,
+    "saturation": 35.4698,
+    "temperature": -0.0597,
+    "hue_spread": 0.8304,
+    "accent": 32.8678
+   },
+   "traits": {
+    "lightness": 0.2883,
+    "contrast": 0.5721,
+    "saturation": 0.3801,
+    "temperature": 0.2029,
+    "hue_spread": 0.9891,
+    "accent": 0.5372
+   }
+  },
+  "141": {
+   "raw": {
+    "lightness": 55.0067,
+    "contrast": 59.9954,
+    "saturation": 50.1206,
+    "temperature": 0.3398,
+    "hue_spread": 0.7502,
+    "accent": 44.9332
+   },
+   "traits": {
+    "lightness": 0.4561,
+    "contrast": 0.7851,
+    "saturation": 0.7582,
+    "temperature": 0.5953,
+    "hue_spread": 0.8936,
+    "accent": 0.7697
+   }
+  },
+  "142": {
+   "raw": {
+    "lightness": 59.9262,
+    "contrast": 26.3996,
+    "saturation": 41.4184,
+    "temperature": 0.4141,
+    "hue_spread": 0.6942,
+    "accent": 28.9348
+   },
+   "traits": {
+    "lightness": 0.5725,
+    "contrast": 0.2734,
+    "saturation": 0.5336,
+    "temperature": 0.6682,
+    "hue_spread": 0.8268,
+    "accent": 0.4615
+   }
+  },
+  "143": {
+   "raw": {
+    "lightness": 57.2574,
+    "contrast": 23.2532,
+    "saturation": 28.1312,
+    "temperature": -0.2837,
+    "hue_spread": 0.1882,
+    "accent": 32.1489
+   },
+   "traits": {
+    "lightness": 0.5093,
+    "contrast": 0.2255,
+    "saturation": 0.1907,
+    "temperature": 0.0,
+    "hue_spread": 0.2242,
+    "accent": 0.5234
+   }
+  },
+  "144": {
+   "raw": {
+    "lightness": 38.4548,
+    "contrast": 58.1704,
+    "saturation": 44.5765,
+    "temperature": 0.4707,
+    "hue_spread": 0.1227,
+    "accent": 53.2493
+   },
+   "traits": {
+    "lightness": 0.0646,
+    "contrast": 0.7573,
+    "saturation": 0.6151,
+    "temperature": 0.7238,
+    "hue_spread": 0.1462,
+    "accent": 0.9299
+   }
+  },
+  "145": {
+   "raw": {
+    "lightness": 38.5458,
+    "contrast": 64.3626,
+    "saturation": 43.7852,
+    "temperature": 0.4222,
+    "hue_spread": 0.5533,
+    "accent": 23.7575
+   },
+   "traits": {
+    "lightness": 0.0668,
+    "contrast": 0.8516,
+    "saturation": 0.5947,
+    "temperature": 0.6761,
+    "hue_spread": 0.6591,
+    "accent": 0.3617
+   }
+  },
+  "146": {
+   "raw": {
+    "lightness": 47.4545,
+    "contrast": 22.414,
+    "saturation": 38.9715,
+    "temperature": 0.4488,
+    "hue_spread": 0.1605,
+    "accent": 26.6955
+   },
+   "traits": {
+    "lightness": 0.2775,
+    "contrast": 0.2127,
+    "saturation": 0.4704,
+    "temperature": 0.7023,
+    "hue_spread": 0.1912,
+    "accent": 0.4183
+   }
+  },
+  "147": {
+   "raw": {
+    "lightness": 59.9837,
+    "contrast": 55.1049,
+    "saturation": 39.8142,
+    "temperature": 0.4728,
+    "hue_spread": 0.5672,
+    "accent": 19.5408
+   },
+   "traits": {
+    "lightness": 0.5738,
+    "contrast": 0.7106,
+    "saturation": 0.4922,
+    "temperature": 0.7259,
+    "hue_spread": 0.6756,
+    "accent": 0.2805
+   }
+  },
+  "148": {
+   "raw": {
+    "lightness": 69.4484,
+    "contrast": 23.5218,
+    "saturation": 59.6081,
+    "temperature": 0.3472,
+    "hue_spread": 0.4966,
+    "accent": 31.532
+   },
+   "traits": {
+    "lightness": 0.7977,
+    "contrast": 0.2296,
+    "saturation": 1.0,
+    "temperature": 0.6025,
+    "hue_spread": 0.5915,
+    "accent": 0.5115
+   }
+  },
+  "149": {
+   "raw": {
+    "lightness": 51.8527,
+    "contrast": 57.998,
+    "saturation": 51.4438,
+    "temperature": 0.5626,
+    "hue_spread": 0.0406,
+    "accent": 42.9484
+   },
+   "traits": {
+    "lightness": 0.3815,
+    "contrast": 0.7546,
+    "saturation": 0.7923,
+    "temperature": 0.814,
+    "hue_spread": 0.0484,
+    "accent": 0.7314
+   }
+  },
+  "150": {
+   "raw": {
+    "lightness": 80.297,
+    "contrast": 15.6634,
+    "saturation": 30.3986,
+    "temperature": 0.3941,
+    "hue_spread": 0.0852,
+    "accent": 43.8374
+   },
+   "traits": {
+    "lightness": 1.0,
+    "contrast": 0.1099,
+    "saturation": 0.2492,
+    "temperature": 0.6486,
+    "hue_spread": 0.1015,
+    "accent": 0.7486
+   }
+  },
+  "151": {
+   "raw": {
+    "lightness": 65.654,
+    "contrast": 62.4475,
+    "saturation": 42.4498,
+    "temperature": 0.2552,
+    "hue_spread": 0.659,
+    "accent": 54.2935
+   },
+   "traits": {
+    "lightness": 0.7079,
+    "contrast": 0.8224,
+    "saturation": 0.5602,
+    "temperature": 0.5121,
+    "hue_spread": 0.7849,
+    "accent": 0.95
+   }
+  },
+  "152": {
+   "raw": {
+    "lightness": 53.3974,
+    "contrast": 46.9734,
+    "saturation": 35.9141,
+    "temperature": 0.4902,
+    "hue_spread": 0.0004,
+    "accent": 29.2356
+   },
+   "traits": {
+    "lightness": 0.418,
+    "contrast": 0.5867,
+    "saturation": 0.3915,
+    "temperature": 0.743,
+    "hue_spread": 0.0005,
+    "accent": 0.4673
+   }
+  },
+  "153": {
+   "raw": {
+    "lightness": 72.7367,
+    "contrast": 11.2428,
+    "saturation": 62.6865,
+    "temperature": 0.7906,
+    "hue_spread": 0.2062,
+    "accent": 26.9143
+   },
+   "traits": {
+    "lightness": 0.8755,
+    "contrast": 0.0426,
+    "saturation": 1.0,
+    "temperature": 1.0,
+    "hue_spread": 0.2456,
+    "accent": 0.4225
+   }
+  },
+  "154": {
+   "raw": {
+    "lightness": 60.9176,
+    "contrast": 51.4702,
+    "saturation": 73.5105,
+    "temperature": 0.2415,
+    "hue_spread": 0.7346,
+    "accent": 33.4305
+   },
+   "traits": {
+    "lightness": 0.5959,
+    "contrast": 0.6552,
+    "saturation": 1.0,
+    "temperature": 0.4987,
+    "hue_spread": 0.875,
+    "accent": 0.5481
+   }
+  },
+  "155": {
+   "raw": {
+    "lightness": 38.7299,
+    "contrast": 50.9911,
+    "saturation": 53.1623,
+    "temperature": -0.0268,
+    "hue_spread": 0.8534,
+    "accent": 43.3413
+   },
+   "traits": {
+    "lightness": 0.0711,
+    "contrast": 0.6479,
+    "saturation": 0.8366,
+    "temperature": 0.2353,
+    "hue_spread": 1.0,
+    "accent": 0.739
+   }
+  },
+  "156": {
+   "raw": {
+    "lightness": 61.795,
+    "contrast": 47.5196,
+    "saturation": 44.593,
+    "temperature": 0.1114,
+    "hue_spread": 0.7751,
+    "accent": 25.9731
+   },
+   "traits": {
+    "lightness": 0.6167,
+    "contrast": 0.5951,
+    "saturation": 0.6155,
+    "temperature": 0.3709,
+    "hue_spread": 0.9233,
+    "accent": 0.4044
+   }
+  },
+  "157": {
+   "raw": {
+    "lightness": 51.8583,
+    "contrast": 47.274,
+    "saturation": 46.3953,
+    "temperature": 0.264,
+    "hue_spread": 0.6862,
+    "accent": 23.2696
+   },
+   "traits": {
+    "lightness": 0.3816,
+    "contrast": 0.5913,
+    "saturation": 0.662,
+    "temperature": 0.5208,
+    "hue_spread": 0.8173,
+    "accent": 0.3523
+   }
+  },
+  "158": {
+   "raw": {
+    "lightness": 74.3989,
+    "contrast": 35.4223,
+    "saturation": 64.8884,
+    "temperature": 0.7539,
+    "hue_spread": 0.1125,
+    "accent": 20.1585
+   },
+   "traits": {
+    "lightness": 0.9148,
+    "contrast": 0.4108,
+    "saturation": 1.0,
+    "temperature": 1.0,
+    "hue_spread": 0.134,
+    "accent": 0.2924
+   }
+  },
+  "159": {
+   "raw": {
+    "lightness": 70.5109,
+    "contrast": 16.0708,
+    "saturation": 35.2413,
+    "temperature": 0.0279,
+    "hue_spread": 0.8451,
+    "accent": 32.2908
+   },
+   "traits": {
+    "lightness": 0.8228,
+    "contrast": 0.1161,
+    "saturation": 0.3742,
+    "temperature": 0.2889,
+    "hue_spread": 1.0,
+    "accent": 0.5261
+   }
+  },
+  "160": {
+   "raw": {
+    "lightness": 49.8075,
+    "contrast": 30.1732,
+    "saturation": 33.1846,
+    "temperature": 0.4387,
+    "hue_spread": 0.0153,
+    "accent": 41.2855
+   },
+   "traits": {
+    "lightness": 0.3331,
+    "contrast": 0.3309,
+    "saturation": 0.3211,
+    "temperature": 0.6924,
+    "hue_spread": 0.0182,
+    "accent": 0.6994
+   }
+  },
+  "161": {
+   "raw": {
+    "lightness": 49.4087,
+    "contrast": 42.7771,
+    "saturation": 38.0322,
+    "temperature": 0.3136,
+    "hue_spread": 0.6503,
+    "accent": 1.1281
+   },
+   "traits": {
+    "lightness": 0.3237,
+    "contrast": 0.5228,
+    "saturation": 0.4462,
+    "temperature": 0.5696,
+    "hue_spread": 0.7746,
+    "accent": 0.0
+   }
+  },
+  "162": {
+   "raw": {
+    "lightness": 61.3469,
+    "contrast": 4.9668,
+    "saturation": 33.059,
+    "temperature": 0.3559,
+    "hue_spread": 0.4977,
+    "accent": 16.2455
+   },
+   "traits": {
+    "lightness": 0.6061,
+    "contrast": 0.0,
+    "saturation": 0.3179,
+    "temperature": 0.611,
+    "hue_spread": 0.5928,
+    "accent": 0.217
+   }
+  },
+  "163": {
+   "raw": {
+    "lightness": 72.2154,
+    "contrast": 47.3182,
+    "saturation": 49.0644,
+    "temperature": -0.0648,
+    "hue_spread": 0.4122,
+    "accent": 60.6167
+   },
+   "traits": {
+    "lightness": 0.8631,
+    "contrast": 0.592,
+    "saturation": 0.7309,
+    "temperature": 0.1979,
+    "hue_spread": 0.4909,
+    "accent": 1.0
+   }
+  },
+  "164": {
+   "raw": {
+    "lightness": 53.9381,
+    "contrast": 47.0008,
+    "saturation": 67.6606,
+    "temperature": 0.46,
+    "hue_spread": 0.447,
+    "accent": 19.4532
+   },
+   "traits": {
+    "lightness": 0.4308,
+    "contrast": 0.5872,
+    "saturation": 1.0,
+    "temperature": 0.7133,
+    "hue_spread": 0.5325,
+    "accent": 0.2788
+   }
+  },
+  "165": {
+   "raw": {
+    "lightness": 58.2793,
+    "contrast": 44.126,
+    "saturation": 30.6436,
+    "temperature": 0.4459,
+    "hue_spread": 0.0018,
+    "accent": 33.2967
+   },
+   "traits": {
+    "lightness": 0.5335,
+    "contrast": 0.5434,
+    "saturation": 0.2555,
+    "temperature": 0.6994,
+    "hue_spread": 0.0022,
+    "accent": 0.5455
+   }
+  },
+  "166": {
+   "raw": {
+    "lightness": 58.5005,
+    "contrast": 74.8455,
+    "saturation": 34.9396,
+    "temperature": 0.5084,
+    "hue_spread": 0.0979,
+    "accent": 31.4442
+   },
+   "traits": {
+    "lightness": 0.5387,
+    "contrast": 1.0,
+    "saturation": 0.3664,
+    "temperature": 0.7608,
+    "hue_spread": 0.1166,
+    "accent": 0.5098
+   }
+  },
+  "167": {
+   "raw": {
+    "lightness": 61.7273,
+    "contrast": 51.4366,
+    "saturation": 20.7861,
+    "temperature": -0.2316,
+    "hue_spread": 0.6365,
+    "accent": 9.2984
+   },
+   "traits": {
+    "lightness": 0.6151,
+    "contrast": 0.6547,
+    "saturation": 0.0011,
+    "temperature": 0.0341,
+    "hue_spread": 0.7581,
+    "accent": 0.0832
+   }
+  },
+  "168": {
+   "raw": {
+    "lightness": 54.8053,
+    "contrast": 61.8784,
+    "saturation": 44.9577,
+    "temperature": 0.1668,
+    "hue_spread": 0.843,
+    "accent": 50.0546
+   },
+   "traits": {
+    "lightness": 0.4513,
+    "contrast": 0.8137,
+    "saturation": 0.6249,
+    "temperature": 0.4254,
+    "hue_spread": 1.0,
+    "accent": 0.8683
+   }
+  },
+  "169": {
+   "raw": {
+    "lightness": 80.6505,
+    "contrast": 28.1102,
+    "saturation": 21.9662,
+    "temperature": 0.4328,
+    "hue_spread": 0.1961,
+    "accent": 18.1795
+   },
+   "traits": {
+    "lightness": 1.0,
+    "contrast": 0.2995,
+    "saturation": 0.0316,
+    "temperature": 0.6866,
+    "hue_spread": 0.2336,
+    "accent": 0.2543
+   }
+  },
+  "170": {
+   "raw": {
+    "lightness": 49.8283,
+    "contrast": 53.4417,
+    "saturation": 59.2685,
+    "temperature": 0.3988,
+    "hue_spread": 0.3348,
+    "accent": 32.0413
+   },
+   "traits": {
+    "lightness": 0.3336,
+    "contrast": 0.6853,
+    "saturation": 0.9942,
+    "temperature": 0.6532,
+    "hue_spread": 0.3988,
+    "accent": 0.5213
+   }
+  },
+  "171": {
+   "raw": {
+    "lightness": 61.1465,
+    "contrast": 50.1152,
+    "saturation": 44.7665,
+    "temperature": 0.5932,
+    "hue_spread": 0.0541,
+    "accent": 50.8185
+   },
+   "traits": {
+    "lightness": 0.6013,
+    "contrast": 0.6346,
+    "saturation": 0.62,
+    "temperature": 0.8441,
+    "hue_spread": 0.0644,
+    "accent": 0.883
+   }
+  },
+  "172": {
+   "raw": {
+    "lightness": 41.4394,
+    "contrast": 32.1813,
+    "saturation": 44.6031,
+    "temperature": -0.0582,
+    "hue_spread": 0.7351,
+    "accent": 6.4175
+   },
+   "traits": {
+    "lightness": 0.1352,
+    "contrast": 0.3615,
+    "saturation": 0.6158,
+    "temperature": 0.2044,
+    "hue_spread": 0.8756,
+    "accent": 0.0277
+   }
+  },
+  "173": {
+   "raw": {
+    "lightness": 69.0013,
+    "contrast": 63.5706,
+    "saturation": 46.4022,
+    "temperature": 0.5472,
+    "hue_spread": 0.3462,
+    "accent": 47.8878
+   },
+   "traits": {
+    "lightness": 0.7871,
+    "contrast": 0.8395,
+    "saturation": 0.6622,
+    "temperature": 0.7989,
+    "hue_spread": 0.4124,
+    "accent": 0.8266
+   }
+  },
+  "174": {
+   "raw": {
+    "lightness": 62.6215,
+    "contrast": 44.1733,
+    "saturation": 20.8301,
+    "temperature": 0.2958,
+    "hue_spread": 0.0111,
+    "accent": 8.6025
+   },
+   "traits": {
+    "lightness": 0.6362,
+    "contrast": 0.5441,
+    "saturation": 0.0023,
+    "temperature": 0.552,
+    "hue_spread": 0.0133,
+    "accent": 0.0698
+   }
+  },
+  "175": {
+   "raw": {
+    "lightness": 65.006,
+    "contrast": 38.9258,
+    "saturation": 37.1905,
+    "temperature": 0.2938,
+    "hue_spread": 0.6081,
+    "accent": 16.3412
+   },
+   "traits": {
+    "lightness": 0.6926,
+    "contrast": 0.4642,
+    "saturation": 0.4245,
+    "temperature": 0.55,
+    "hue_spread": 0.7243,
+    "accent": 0.2188
+   }
+  },
+  "176": {
+   "raw": {
+    "lightness": 82.8819,
+    "contrast": 11.0384,
+    "saturation": 23.8312,
+    "temperature": 0.0949,
+    "hue_spread": 0.7238,
+    "accent": 6.579
+   },
+   "traits": {
+    "lightness": 1.0,
+    "contrast": 0.0395,
+    "saturation": 0.0797,
+    "temperature": 0.3547,
+    "hue_spread": 0.8621,
+    "accent": 0.0308
+   }
+  },
+  "177": {
+   "raw": {
+    "lightness": 53.4081,
+    "contrast": 43.241,
+    "saturation": 33.0664,
+    "temperature": 0.421,
+    "hue_spread": 0.5499,
+    "accent": 18.1427
+   },
+   "traits": {
+    "lightness": 0.4183,
+    "contrast": 0.5299,
+    "saturation": 0.3181,
+    "temperature": 0.675,
+    "hue_spread": 0.655,
+    "accent": 0.2536
+   }
+  },
+  "178": {
+   "raw": {
+    "lightness": 72.6467,
+    "contrast": 31.4626,
+    "saturation": 24.9997,
+    "temperature": -0.1194,
+    "hue_spread": 0.4959,
+    "accent": 13.2284
+   },
+   "traits": {
+    "lightness": 0.8733,
+    "contrast": 0.3505,
+    "saturation": 0.1099,
+    "temperature": 0.1443,
+    "hue_spread": 0.5906,
+    "accent": 0.1589
+   }
+  },
+  "179": {
+   "raw": {
+    "lightness": 51.4056,
+    "contrast": 45.3239,
+    "saturation": 59.9085,
+    "temperature": 0.3861,
+    "hue_spread": 0.5083,
+    "accent": 28.8797
+   },
+   "traits": {
+    "lightness": 0.3709,
+    "contrast": 0.5616,
+    "saturation": 1.0,
+    "temperature": 0.6407,
+    "hue_spread": 0.6055,
+    "accent": 0.4604
+   }
+  },
+  "180": {
+   "raw": {
+    "lightness": 71.3054,
+    "contrast": 29.8878,
+    "saturation": 27.8639,
+    "temperature": 0.2261,
+    "hue_spread": 0.4733,
+    "accent": 27.3349
+   },
+   "traits": {
+    "lightness": 0.8416,
+    "contrast": 0.3265,
+    "saturation": 0.1838,
+    "temperature": 0.4836,
+    "hue_spread": 0.5637,
+    "accent": 0.4306
+   }
+  },
+  "181": {
+   "raw": {
+    "lightness": 29.5369,
+    "contrast": 20.3098,
+    "saturation": 45.2016,
+    "temperature": 0.1263,
+    "hue_spread": 0.1874,
+    "accent": 16.1512
+   },
+   "traits": {
+    "lightness": 0.0,
+    "contrast": 0.1807,
+    "saturation": 0.6312,
+    "temperature": 0.3856,
+    "hue_spread": 0.2232,
+    "accent": 0.2152
+   }
+  },
+  "182": {
+   "raw": {
+    "lightness": 28.2312,
+    "contrast": 49.2454,
+    "saturation": 34.6485,
+    "temperature": 0.3875,
+    "hue_spread": 0.5664,
+    "accent": 35.1638
+   },
+   "traits": {
+    "lightness": 0.0,
+    "contrast": 0.6213,
+    "saturation": 0.3589,
+    "temperature": 0.6421,
+    "hue_spread": 0.6747,
+    "accent": 0.5815
+   }
+  },
+  "183": {
+   "raw": {
+    "lightness": 38.0214,
+    "contrast": 22.977,
+    "saturation": 26.7452,
+    "temperature": 0.0141,
+    "hue_spread": 0.068,
+    "accent": 26.9551
+   },
+   "traits": {
+    "lightness": 0.0544,
+    "contrast": 0.2213,
+    "saturation": 0.1549,
+    "temperature": 0.2754,
+    "hue_spread": 0.0809,
+    "accent": 0.4233
+   }
+  },
+  "184": {
+   "raw": {
+    "lightness": 67.7709,
+    "contrast": 32.4117,
+    "saturation": 32.4964,
+    "temperature": 0.5341,
+    "hue_spread": 0.2156,
+    "accent": 30.5175
+   },
+   "traits": {
+    "lightness": 0.758,
+    "contrast": 0.365,
+    "saturation": 0.3033,
+    "temperature": 0.7861,
+    "hue_spread": 0.2567,
+    "accent": 0.492
+   }
+  },
+  "185": {
+   "raw": {
+    "lightness": 69.9077,
+    "contrast": 44.1093,
+    "saturation": 34.5223,
+    "temperature": 0.638,
+    "hue_spread": 0.1177,
+    "accent": 31.3232
+   },
+   "traits": {
+    "lightness": 0.8086,
+    "contrast": 0.5431,
+    "saturation": 0.3556,
+    "temperature": 0.8881,
+    "hue_spread": 0.1402,
+    "accent": 0.5075
+   }
+  },
+  "186": {
+   "raw": {
+    "lightness": 48.7256,
+    "contrast": 40.2121,
+    "saturation": 40.5437,
+    "temperature": 0.2623,
+    "hue_spread": 0.5956,
+    "accent": 13.5301
+   },
+   "traits": {
+    "lightness": 0.3075,
+    "contrast": 0.4838,
+    "saturation": 0.511,
+    "temperature": 0.5191,
+    "hue_spread": 0.7094,
+    "accent": 0.1647
+   }
+  },
+  "187": {
+   "raw": {
+    "lightness": 53.108,
+    "contrast": 36.0357,
+    "saturation": 28.8677,
+    "temperature": -0.3206,
+    "hue_spread": 0.1926,
+    "accent": 14.199
+   },
+   "traits": {
+    "lightness": 0.4112,
+    "contrast": 0.4202,
+    "saturation": 0.2097,
+    "temperature": 0.0,
+    "hue_spread": 0.2294,
+    "accent": 0.1776
+   }
+  },
+  "188": {
+   "raw": {
+    "lightness": 70.7403,
+    "contrast": 15.2743,
+    "saturation": 23.7886,
+    "temperature": -0.0353,
+    "hue_spread": 0.474,
+    "accent": 7.3368
+   },
+   "traits": {
+    "lightness": 0.8283,
+    "contrast": 0.104,
+    "saturation": 0.0786,
+    "temperature": 0.2269,
+    "hue_spread": 0.5645,
+    "accent": 0.0454
+   }
+  },
+  "189": {
+   "raw": {
+    "lightness": 61.7187,
+    "contrast": 73.8552,
+    "saturation": 40.4668,
+    "temperature": 0.1125,
+    "hue_spread": 0.3184,
+    "accent": 56.7909
+   },
+   "traits": {
+    "lightness": 0.6149,
+    "contrast": 0.9961,
+    "saturation": 0.509,
+    "temperature": 0.3721,
+    "hue_spread": 0.3793,
+    "accent": 0.9981
+   }
+  },
+  "190": {
+   "raw": {
+    "lightness": 49.4799,
+    "contrast": 79.9695,
+    "saturation": 32.7227,
+    "temperature": 0.5307,
+    "hue_spread": 0.0375,
+    "accent": 55.164
+   },
+   "traits": {
+    "lightness": 0.3254,
+    "contrast": 1.0,
+    "saturation": 0.3092,
+    "temperature": 0.7827,
+    "hue_spread": 0.0447,
+    "accent": 0.9668
+   }
+  },
+  "191": {
+   "raw": {
+    "lightness": 61.2675,
+    "contrast": 32.697,
+    "saturation": 42.3318,
+    "temperature": 0.0874,
+    "hue_spread": 0.9773,
+    "accent": 31.5349
+   },
+   "traits": {
+    "lightness": 0.6042,
+    "contrast": 0.3693,
+    "saturation": 0.5572,
+    "temperature": 0.3474,
+    "hue_spread": 1.0,
+    "accent": 0.5116
+   }
+  },
+  "192": {
+   "raw": {
+    "lightness": 51.2179,
+    "contrast": 58.0011,
+    "saturation": 28.0537,
+    "temperature": 0.4811,
+    "hue_spread": 0.0005,
+    "accent": 39.7036
+   },
+   "traits": {
+    "lightness": 0.3665,
+    "contrast": 0.7547,
+    "saturation": 0.1887,
+    "temperature": 0.734,
+    "hue_spread": 0.0005,
+    "accent": 0.6689
+   }
+  },
+  "193": {
+   "raw": {
+    "lightness": 70.6386,
+    "contrast": 38.4314,
+    "saturation": 43.5368,
+    "temperature": 0.3694,
+    "hue_spread": 0.5153,
+    "accent": 18.5485
+   },
+   "traits": {
+    "lightness": 0.8259,
+    "contrast": 0.4567,
+    "saturation": 0.5883,
+    "temperature": 0.6244,
+    "hue_spread": 0.6138,
+    "accent": 0.2614
+   }
+  },
+  "194": {
+   "raw": {
+    "lightness": 66.0095,
+    "contrast": 35.0378,
+    "saturation": 44.6966,
+    "temperature": 0.2594,
+    "hue_spread": 0.5727,
+    "accent": 56.0399
+   },
+   "traits": {
+    "lightness": 0.7164,
+    "contrast": 0.405,
+    "saturation": 0.6182,
+    "temperature": 0.5163,
+    "hue_spread": 0.6821,
+    "accent": 0.9836
+   }
+  },
+  "195": {
+   "raw": {
+    "lightness": 78.7111,
+    "contrast": 30.3273,
+    "saturation": 30.192,
+    "temperature": 0.428,
+    "hue_spread": 0.2408,
+    "accent": 33.9741
+   },
+   "traits": {
+    "lightness": 1.0,
+    "contrast": 0.3332,
+    "saturation": 0.2439,
+    "temperature": 0.6819,
+    "hue_spread": 0.2868,
+    "accent": 0.5585
+   }
+  },
+  "196": {
+   "raw": {
+    "lightness": 64.6006,
+    "contrast": 43.0915,
+    "saturation": 41.9412,
+    "temperature": -0.0708,
+    "hue_spread": 0.7517,
+    "accent": 26.5235
+   },
+   "traits": {
+    "lightness": 0.683,
+    "contrast": 0.5276,
+    "saturation": 0.5471,
+    "temperature": 0.192,
+    "hue_spread": 0.8953,
+    "accent": 0.415
+   }
+  },
+  "197": {
+   "raw": {
+    "lightness": 62.6642,
+    "contrast": 32.7489,
+    "saturation": 28.3275,
+    "temperature": 0.0241,
+    "hue_spread": 0.2386,
+    "accent": 29.2187
+   },
+   "traits": {
+    "lightness": 0.6372,
+    "contrast": 0.3701,
+    "saturation": 0.1958,
+    "temperature": 0.2852,
+    "hue_spread": 0.2842,
+    "accent": 0.4669
+   }
+  },
+  "198": {
+   "raw": {
+    "lightness": 64.5197,
+    "contrast": 42.9129,
+    "saturation": 61.393,
+    "temperature": 0.5895,
+    "hue_spread": 0.2679,
+    "accent": 42.1238
+   },
+   "traits": {
+    "lightness": 0.6811,
+    "contrast": 0.5249,
+    "saturation": 1.0,
+    "temperature": 0.8405,
+    "hue_spread": 0.319,
+    "accent": 0.7155
+   }
+  },
+  "199": {
+   "raw": {
+    "lightness": 40.9527,
+    "contrast": 18.9746,
+    "saturation": 35.8587,
+    "temperature": 0.2086,
+    "hue_spread": 0.5728,
+    "accent": 10.9853
+   },
+   "traits": {
+    "lightness": 0.1237,
+    "contrast": 0.1603,
+    "saturation": 0.3901,
+    "temperature": 0.4664,
+    "hue_spread": 0.6823,
+    "accent": 0.1157
+   }
+  },
+  "200": {
+   "raw": {
+    "lightness": 58.2116,
+    "contrast": 39.3347,
+    "saturation": 34.7371,
+    "temperature": 0.4506,
+    "hue_spread": 0.3193,
+    "accent": 31.848
+   },
+   "traits": {
+    "lightness": 0.5319,
+    "contrast": 0.4704,
+    "saturation": 0.3612,
+    "temperature": 0.7041,
+    "hue_spread": 0.3803,
+    "accent": 0.5176
+   }
+  },
+  "201": {
+   "raw": {
+    "lightness": 66.04,
+    "contrast": 26.7994,
+    "saturation": 42.154,
+    "temperature": 0.5603,
+    "hue_spread": 0.307,
+    "accent": 20.6226
+   },
+   "traits": {
+    "lightness": 0.7171,
+    "contrast": 0.2795,
+    "saturation": 0.5526,
+    "temperature": 0.8118,
+    "hue_spread": 0.3657,
+    "accent": 0.3013
+   }
+  },
+  "202": {
+   "raw": {
+    "lightness": 64.0411,
+    "contrast": 57.4151,
+    "saturation": 18.3332,
+    "temperature": -0.1227,
+    "hue_spread": 0.0052,
+    "accent": 15.5198
+   },
+   "traits": {
+    "lightness": 0.6698,
+    "contrast": 0.7458,
+    "saturation": 0.0,
+    "temperature": 0.1411,
+    "hue_spread": 0.0062,
+    "accent": 0.203
+   }
+  },
+  "203": {
+   "raw": {
+    "lightness": 68.7037,
+    "contrast": 58.5916,
+    "saturation": 30.3719,
+    "temperature": 0.6558,
+    "hue_spread": 0.0979,
+    "accent": 7.0005
+   },
+   "traits": {
+    "lightness": 0.7801,
+    "contrast": 0.7637,
+    "saturation": 0.2485,
+    "temperature": 0.9056,
+    "hue_spread": 0.1166,
+    "accent": 0.0389
+   }
+  },
+  "204": {
+   "raw": {
+    "lightness": 60.4603,
+    "contrast": 32.2698,
+    "saturation": 38.3487,
+    "temperature": 0.3742,
+    "hue_spread": 0.129,
+    "accent": 21.1685
+   },
+   "traits": {
+    "lightness": 0.5851,
+    "contrast": 0.3628,
+    "saturation": 0.4544,
+    "temperature": 0.6291,
+    "hue_spread": 0.1536,
+    "accent": 0.3118
+   }
+  },
+  "205": {
+   "raw": {
+    "lightness": 45.5543,
+    "contrast": 44.8051,
+    "saturation": 41.1305,
+    "temperature": 0.3976,
+    "hue_spread": 0.3081,
+    "accent": 6.0467
+   },
+   "traits": {
+    "lightness": 0.2325,
+    "contrast": 0.5537,
+    "saturation": 0.5262,
+    "temperature": 0.6521,
+    "hue_spread": 0.367,
+    "accent": 0.0205
+   }
+  },
+  "206": {
+   "raw": {
+    "lightness": 70.4789,
+    "contrast": 23.1128,
+    "saturation": 44.2761,
+    "temperature": 0.8277,
+    "hue_spread": 0.0603,
+    "accent": 19.6584
+   },
+   "traits": {
+    "lightness": 0.8221,
+    "contrast": 0.2234,
+    "saturation": 0.6073,
+    "temperature": 1.0,
+    "hue_spread": 0.0718,
+    "accent": 0.2828
+   }
+  },
+  "207": {
+   "raw": {
+    "lightness": 45.2623,
+    "contrast": 74.67,
+    "saturation": 14.6162,
+    "temperature": 0.2222,
+    "hue_spread": 0.0,
+    "accent": 26.3211
+   },
+   "traits": {
+    "lightness": 0.2256,
+    "contrast": 1.0,
+    "saturation": 0.0,
+    "temperature": 0.4797,
+    "hue_spread": 0.0,
+    "accent": 0.4111
+   }
+  },
+  "208": {
+   "raw": {
+    "lightness": 63.1306,
+    "contrast": 51.1925,
+    "saturation": 31.9167,
+    "temperature": -0.394,
+    "hue_spread": 0.4233,
+    "accent": 12.4439
+   },
+   "traits": {
+    "lightness": 0.6483,
+    "contrast": 0.651,
+    "saturation": 0.2884,
+    "temperature": 0.0,
+    "hue_spread": 0.5042,
+    "accent": 0.1438
+   }
+  },
+  "209": {
+   "raw": {
+    "lightness": 76.0087,
+    "contrast": 16.1273,
+    "saturation": 41.0343,
+    "temperature": 0.4085,
+    "hue_spread": 0.6696,
+    "accent": 56.4169
+   },
+   "traits": {
+    "lightness": 0.9529,
+    "contrast": 0.117,
+    "saturation": 0.5237,
+    "temperature": 0.6627,
+    "hue_spread": 0.7975,
+    "accent": 0.9909
+   }
+  },
+  "210": {
+   "raw": {
+    "lightness": 70.8171,
+    "contrast": 56.3897,
+    "saturation": 48.8018,
+    "temperature": 0.7217,
+    "hue_spread": 0.0319,
+    "accent": 44.2884
+   },
+   "traits": {
+    "lightness": 0.8301,
+    "contrast": 0.7302,
+    "saturation": 0.7241,
+    "temperature": 0.9703,
+    "hue_spread": 0.038,
+    "accent": 0.7572
+   }
+  },
+  "211": {
+   "raw": {
+    "lightness": 46.8925,
+    "contrast": 63.5554,
+    "saturation": 40.9426,
+    "temperature": 0.4386,
+    "hue_spread": 0.6595,
+    "accent": 32.0872
+   },
+   "traits": {
+    "lightness": 0.2642,
+    "contrast": 0.8393,
+    "saturation": 0.5213,
+    "temperature": 0.6922,
+    "hue_spread": 0.7855,
+    "accent": 0.5222
+   }
+  },
+  "212": {
+   "raw": {
+    "lightness": 52.8562,
+    "contrast": 30.6126,
+    "saturation": 40.1146,
+    "temperature": 0.458,
+    "hue_spread": 0.638,
+    "accent": 29.4798
+   },
+   "traits": {
+    "lightness": 0.4052,
+    "contrast": 0.3376,
+    "saturation": 0.4999,
+    "temperature": 0.7114,
+    "hue_spread": 0.7599,
+    "accent": 0.472
+   }
+  },
+  "213": {
+   "raw": {
+    "lightness": 82.1841,
+    "contrast": 14.3633,
+    "saturation": 47.5433,
+    "temperature": 0.4283,
+    "hue_spread": 0.6676,
+    "accent": 62.8984
+   },
+   "traits": {
+    "lightness": 1.0,
+    "contrast": 0.0901,
+    "saturation": 0.6916,
+    "temperature": 0.6821,
+    "hue_spread": 0.7952,
+    "accent": 1.0
+   }
+  },
+  "214": {
+   "raw": {
+    "lightness": 55.6507,
+    "contrast": 54.1039,
+    "saturation": 34.2771,
+    "temperature": 0.2951,
+    "hue_spread": 0.4841,
+    "accent": 13.3706
+   },
+   "traits": {
+    "lightness": 0.4713,
+    "contrast": 0.6953,
+    "saturation": 0.3493,
+    "temperature": 0.5514,
+    "hue_spread": 0.5766,
+    "accent": 0.1616
+   }
+  },
+  "215": {
+   "raw": {
+    "lightness": 59.1842,
+    "contrast": 38.3185,
+    "saturation": 50.7491,
+    "temperature": 0.1032,
+    "hue_spread": 0.6241,
+    "accent": 5.6605
+   },
+   "traits": {
+    "lightness": 0.5549,
+    "contrast": 0.4549,
+    "saturation": 0.7744,
+    "temperature": 0.3629,
+    "hue_spread": 0.7434,
+    "accent": 0.0131
+   }
+  },
+  "216": {
+   "raw": {
+    "lightness": 40.0692,
+    "contrast": 52.1431,
+    "saturation": 40.3719,
+    "temperature": 0.2803,
+    "hue_spread": 0.4342,
+    "accent": 62.5269
+   },
+   "traits": {
+    "lightness": 0.1028,
+    "contrast": 0.6655,
+    "saturation": 0.5066,
+    "temperature": 0.5368,
+    "hue_spread": 0.5171,
+    "accent": 1.0
+   }
+  },
+  "217": {
+   "raw": {
+    "lightness": 48.1229,
+    "contrast": 41.265,
+    "saturation": 39.5991,
+    "temperature": 0.5533,
+    "hue_spread": 0.3686,
+    "accent": 8.3438
+   },
+   "traits": {
+    "lightness": 0.2933,
+    "contrast": 0.4998,
+    "saturation": 0.4866,
+    "temperature": 0.8049,
+    "hue_spread": 0.4391,
+    "accent": 0.0648
+   }
+  },
+  "218": {
+   "raw": {
+    "lightness": 52.254,
+    "contrast": 38.114,
+    "saturation": 21.6772,
+    "temperature": -0.4608,
+    "hue_spread": 0.0588,
+    "accent": 24.9848
+   },
+   "traits": {
+    "lightness": 0.391,
+    "contrast": 0.4518,
+    "saturation": 0.0241,
+    "temperature": 0.0,
+    "hue_spread": 0.07,
+    "accent": 0.3854
+   }
+  },
+  "219": {
+   "raw": {
+    "lightness": 47.5491,
+    "contrast": 29.9077,
+    "saturation": 47.3375,
+    "temperature": 0.1792,
+    "hue_spread": 0.455,
+    "accent": 52.0785
+   },
+   "traits": {
+    "lightness": 0.2797,
+    "contrast": 0.3268,
+    "saturation": 0.6863,
+    "temperature": 0.4375,
+    "hue_spread": 0.5419,
+    "accent": 0.9073
+   }
+  },
+  "220": {
+   "raw": {
+    "lightness": 55.1807,
+    "contrast": 30.0221,
+    "saturation": 44.3177,
+    "temperature": 0.4496,
+    "hue_spread": 0.2237,
+    "accent": 25.8293
+   },
+   "traits": {
+    "lightness": 0.4602,
+    "contrast": 0.3286,
+    "saturation": 0.6084,
+    "temperature": 0.703,
+    "hue_spread": 0.2664,
+    "accent": 0.4016
+   }
+  },
+  "221": {
+   "raw": {
+    "lightness": 40.3621,
+    "contrast": 71.1177,
+    "saturation": 20.2701,
+    "temperature": 0.2399,
+    "hue_spread": 0.0,
+    "accent": 53.5485
+   },
+   "traits": {
+    "lightness": 0.1097,
+    "contrast": 0.9545,
+    "saturation": 0.0,
+    "temperature": 0.4971,
+    "hue_spread": 0.0,
+    "accent": 0.9356
+   }
+  },
+  "222": {
+   "raw": {
+    "lightness": 67.9042,
+    "contrast": 21.6297,
+    "saturation": 67.4037,
+    "temperature": 0.9716,
+    "hue_spread": 0.0148,
+    "accent": 16.8627
+   },
+   "traits": {
+    "lightness": 0.7612,
+    "contrast": 0.2008,
+    "saturation": 1.0,
+    "temperature": 1.0,
+    "hue_spread": 0.0176,
+    "accent": 0.2289
+   }
+  },
+  "223": {
+   "raw": {
+    "lightness": 73.609,
+    "contrast": 21.146,
+    "saturation": 21.6716,
+    "temperature": 0.3342,
+    "hue_spread": 0.3862,
+    "accent": 17.6425
+   },
+   "traits": {
+    "lightness": 0.8961,
+    "contrast": 0.1934,
+    "saturation": 0.024,
+    "temperature": 0.5897,
+    "hue_spread": 0.46,
+    "accent": 0.2439
+   }
+  },
+  "224": {
+   "raw": {
+    "lightness": 48.6071,
+    "contrast": 28.3574,
+    "saturation": 29.9913,
+    "temperature": 0.2293,
+    "hue_spread": 0.003,
+    "accent": 34.2752
+   },
+   "traits": {
+    "lightness": 0.3047,
+    "contrast": 0.3032,
+    "saturation": 0.2387,
+    "temperature": 0.4867,
+    "hue_spread": 0.0036,
+    "accent": 0.5643
+   }
+  },
+  "225": {
+   "raw": {
+    "lightness": 35.522,
+    "contrast": 16.3287,
+    "saturation": 44.6956,
+    "temperature": 0.1706,
+    "hue_spread": 0.6974,
+    "accent": 45.7119
+   },
+   "traits": {
+    "lightness": 0.0,
+    "contrast": 0.12,
+    "saturation": 0.6182,
+    "temperature": 0.4291,
+    "hue_spread": 0.8307,
+    "accent": 0.7847
+   }
+  },
+  "226": {
+   "raw": {
+    "lightness": 48.7989,
+    "contrast": 50.3197,
+    "saturation": 39.6355,
+    "temperature": 0.2804,
+    "hue_spread": 0.4081,
+    "accent": 22.3309
+   },
+   "traits": {
+    "lightness": 0.3093,
+    "contrast": 0.6377,
+    "saturation": 0.4876,
+    "temperature": 0.5369,
+    "hue_spread": 0.4861,
+    "accent": 0.3342
+   }
+  },
+  "227": {
+   "raw": {
+    "lightness": 72.2026,
+    "contrast": 28.455,
+    "saturation": 24.0623,
+    "temperature": -0.274,
+    "hue_spread": 0.7456,
+    "accent": 18.3363
+   },
+   "traits": {
+    "lightness": 0.8628,
+    "contrast": 0.3047,
+    "saturation": 0.0857,
+    "temperature": 0.0,
+    "hue_spread": 0.8881,
+    "accent": 0.2573
+   }
+  },
+  "228": {
+   "raw": {
+    "lightness": 70.1055,
+    "contrast": 56.144,
+    "saturation": 31.2346,
+    "temperature": 0.495,
+    "hue_spread": 0.1523,
+    "accent": 37.1018
+   },
+   "traits": {
+    "lightness": 0.8132,
+    "contrast": 0.7264,
+    "saturation": 0.2708,
+    "temperature": 0.7477,
+    "hue_spread": 0.1814,
+    "accent": 0.6188
+   }
+  },
+  "229": {
+   "raw": {
+    "lightness": 56.4675,
+    "contrast": 57.9446,
+    "saturation": 23.9277,
+    "temperature": 0.328,
+    "hue_spread": 0.0,
+    "accent": 50.1809
+   },
+   "traits": {
+    "lightness": 0.4907,
+    "contrast": 0.7538,
+    "saturation": 0.0822,
+    "temperature": 0.5836,
+    "hue_spread": 0.0,
+    "accent": 0.8708
+   }
+  },
+  "230": {
+   "raw": {
+    "lightness": 77.0565,
+    "contrast": 18.3688,
+    "saturation": 34.0291,
+    "temperature": 0.2599,
+    "hue_spread": 0.4288,
+    "accent": 32.81
+   },
+   "traits": {
+    "lightness": 0.9777,
+    "contrast": 0.1511,
+    "saturation": 0.3429,
+    "temperature": 0.5168,
+    "hue_spread": 0.5108,
+    "accent": 0.5361
+   }
+  },
+  "231": {
+   "raw": {
+    "lightness": 53.8476,
+    "contrast": 45.9815,
+    "saturation": 29.1613,
+    "temperature": 0.1678,
+    "hue_spread": 0.4531,
+    "accent": 14.2092
+   },
+   "traits": {
+    "lightness": 0.4287,
+    "contrast": 0.5716,
+    "saturation": 0.2173,
+    "temperature": 0.4263,
+    "hue_spread": 0.5397,
+    "accent": 0.1778
+   }
+  },
+  "232": {
+   "raw": {
+    "lightness": 42.653,
+    "contrast": 72.0287,
+    "saturation": 45.3768,
+    "temperature": 0.461,
+    "hue_spread": 0.4776,
+    "accent": 44.6902
+   },
+   "traits": {
+    "lightness": 0.1639,
+    "contrast": 0.9683,
+    "saturation": 0.6357,
+    "temperature": 0.7143,
+    "hue_spread": 0.5689,
+    "accent": 0.765
+   }
+  },
+  "233": {
+   "raw": {
+    "lightness": 41.8265,
+    "contrast": 26.4714,
+    "saturation": 37.4323,
+    "temperature": 0.3784,
+    "hue_spread": 0.5911,
+    "accent": 27.8052
+   },
+   "traits": {
+    "lightness": 0.1444,
+    "contrast": 0.2745,
+    "saturation": 0.4307,
+    "temperature": 0.6331,
+    "hue_spread": 0.704,
+    "accent": 0.4397
+   }
+  },
+  "234": {
+   "raw": {
+    "lightness": 67.6031,
+    "contrast": 46.4637,
+    "saturation": 30.518,
+    "temperature": 0.4075,
+    "hue_spread": 0.617,
+    "accent": 23.3538
+   },
+   "traits": {
+    "lightness": 0.7541,
+    "contrast": 0.579,
+    "saturation": 0.2523,
+    "temperature": 0.6617,
+    "hue_spread": 0.7349,
+    "accent": 0.3539
+   }
+  },
+  "235": {
+   "raw": {
+    "lightness": 76.6339,
+    "contrast": 14.2519,
+    "saturation": 38.8031,
+    "temperature": 0.5668,
+    "hue_spread": 0.0084,
+    "accent": 59.7636
+   },
+   "traits": {
+    "lightness": 0.9677,
+    "contrast": 0.0884,
+    "saturation": 0.4661,
+    "temperature": 0.8182,
+    "hue_spread": 0.01,
+    "accent": 1.0
+   }
+  },
+  "236": {
+   "raw": {
+    "lightness": 43.8081,
+    "contrast": 32.4865,
+    "saturation": 40.1939,
+    "temperature": 0.1835,
+    "hue_spread": 0.5393,
+    "accent": 24.8619
+   },
+   "traits": {
+    "lightness": 0.1912,
+    "contrast": 0.3661,
+    "saturation": 0.502,
+    "temperature": 0.4418,
+    "hue_spread": 0.6424,
+    "accent": 0.383
+   }
+  },
+  "237": {
+   "raw": {
+    "lightness": 45.7562,
+    "contrast": 40.3845,
+    "saturation": 38.7746,
+    "temperature": 0.4623,
+    "hue_spread": 0.5072,
+    "accent": 25.7918
+   },
+   "traits": {
+    "lightness": 0.2373,
+    "contrast": 0.4864,
+    "saturation": 0.4654,
+    "temperature": 0.7156,
+    "hue_spread": 0.6041,
+    "accent": 0.4009
+   }
+  },
+  "238": {
+   "raw": {
+    "lightness": 52.1996,
+    "contrast": 53.0434,
+    "saturation": 25.042,
+    "temperature": 0.3266,
+    "hue_spread": 0.2694,
+    "accent": 17.1045
+   },
+   "traits": {
+    "lightness": 0.3897,
+    "contrast": 0.6792,
+    "saturation": 0.111,
+    "temperature": 0.5823,
+    "hue_spread": 0.3209,
+    "accent": 0.2336
+   }
+  },
+  "239": {
+   "raw": {
+    "lightness": 72.6589,
+    "contrast": 16.1807,
+    "saturation": 24.796,
+    "temperature": 0.3568,
+    "hue_spread": 0.0,
+    "accent": 37.5344
+   },
+   "traits": {
+    "lightness": 0.8736,
+    "contrast": 0.1178,
+    "saturation": 0.1046,
+    "temperature": 0.612,
+    "hue_spread": 0.0,
+    "accent": 0.6271
+   }
+  },
+  "240": {
+   "raw": {
+    "lightness": 73.6329,
+    "contrast": 39.9924,
+    "saturation": 59.484,
+    "temperature": 0.3104,
+    "hue_spread": 0.6548,
+    "accent": 54.4703
+   },
+   "traits": {
+    "lightness": 0.8967,
+    "contrast": 0.4804,
+    "saturation": 0.9998,
+    "temperature": 0.5663,
+    "hue_spread": 0.78,
+    "accent": 0.9534
+   }
+  },
+  "241": {
+   "raw": {
+    "lightness": 65.3716,
+    "contrast": 49.7398,
+    "saturation": 39.6284,
+    "temperature": 0.5539,
+    "hue_spread": 0.0684,
+    "accent": 52.711
+   },
+   "traits": {
+    "lightness": 0.7013,
+    "contrast": 0.6289,
+    "saturation": 0.4874,
+    "temperature": 0.8055,
+    "hue_spread": 0.0815,
+    "accent": 0.9195
+   }
+  },
+  "242": {
+   "raw": {
+    "lightness": 40.5138,
+    "contrast": 61.6236,
+    "saturation": 36.5096,
+    "temperature": 0.3969,
+    "hue_spread": 0.4601,
+    "accent": 27.1029
+   },
+   "traits": {
+    "lightness": 0.1133,
+    "contrast": 0.8099,
+    "saturation": 0.4069,
+    "temperature": 0.6514,
+    "hue_spread": 0.548,
+    "accent": 0.4262
+   }
+  },
+  "243": {
+   "raw": {
+    "lightness": 53.7236,
+    "contrast": 57.7493,
+    "saturation": 30.5495,
+    "temperature": 0.4698,
+    "hue_spread": 0.0485,
+    "accent": 36.7221
+   },
+   "traits": {
+    "lightness": 0.4258,
+    "contrast": 0.7509,
+    "saturation": 0.2531,
+    "temperature": 0.7229,
+    "hue_spread": 0.0578,
+    "accent": 0.6115
+   }
+  },
+  "244": {
+   "raw": {
+    "lightness": 52.6471,
+    "contrast": 22.0844,
+    "saturation": 31.3146,
+    "temperature": 0.0619,
+    "hue_spread": 0.9202,
+    "accent": 42.3217
+   },
+   "traits": {
+    "lightness": 0.4003,
+    "contrast": 0.2077,
+    "saturation": 0.2728,
+    "temperature": 0.3223,
+    "hue_spread": 1.0,
+    "accent": 0.7194
+   }
+  },
+  "245": {
+   "raw": {
+    "lightness": 36.2036,
+    "contrast": 37.026,
+    "saturation": 32.8355,
+    "temperature": 0.1919,
+    "hue_spread": 0.834,
+    "accent": 30.8448
+   },
+   "traits": {
+    "lightness": 0.0114,
+    "contrast": 0.4352,
+    "saturation": 0.3121,
+    "temperature": 0.4501,
+    "hue_spread": 0.9934,
+    "accent": 0.4983
+   }
+  },
+  "246": {
+   "raw": {
+    "lightness": 74.8901,
+    "contrast": 50.7652,
+    "saturation": 38.1243,
+    "temperature": 0.7196,
+    "hue_spread": 0.1234,
+    "accent": 26.6689
+   },
+   "traits": {
+    "lightness": 0.9264,
+    "contrast": 0.6445,
+    "saturation": 0.4486,
+    "temperature": 0.9683,
+    "hue_spread": 0.147,
+    "accent": 0.4178
+   }
+  },
+  "247": {
+   "raw": {
+    "lightness": 56.6274,
+    "contrast": 60.8179,
+    "saturation": 61.5008,
+    "temperature": 0.1174,
+    "hue_spread": 0.7883,
+    "accent": 37.2997
+   },
+   "traits": {
+    "lightness": 0.4944,
+    "contrast": 0.7976,
+    "saturation": 1.0,
+    "temperature": 0.3768,
+    "hue_spread": 0.9389,
+    "accent": 0.6226
+   }
+  },
+  "248": {
+   "raw": {
+    "lightness": 59.0002,
+    "contrast": 39.1165,
+    "saturation": 36.9533,
+    "temperature": 0.3779,
+    "hue_spread": 0.3576,
+    "accent": 26.4202
+   },
+   "traits": {
+    "lightness": 0.5506,
+    "contrast": 0.4671,
+    "saturation": 0.4184,
+    "temperature": 0.6327,
+    "hue_spread": 0.426,
+    "accent": 0.413
+   }
+  },
+  "249": {
+   "raw": {
+    "lightness": 55.8556,
+    "contrast": 43.6439,
+    "saturation": 32.3236,
+    "temperature": 0.4842,
+    "hue_spread": 0.0667,
+    "accent": 39.4463
+   },
+   "traits": {
+    "lightness": 0.4762,
+    "contrast": 0.536,
+    "saturation": 0.2989,
+    "temperature": 0.7371,
+    "hue_spread": 0.0794,
+    "accent": 0.664
+   }
+  },
+  "250": {
+   "raw": {
+    "lightness": 71.3466,
+    "contrast": 28.5786,
+    "saturation": 48.0141,
+    "temperature": 0.2655,
+    "hue_spread": 0.4278,
+    "accent": 41.5236
+   },
+   "traits": {
+    "lightness": 0.8426,
+    "contrast": 0.3066,
+    "saturation": 0.7038,
+    "temperature": 0.5223,
+    "hue_spread": 0.5096,
+    "accent": 0.704
+   }
+  },
+  "251": {
+   "raw": {
+    "lightness": 50.8545,
+    "contrast": 67.1168,
+    "saturation": 50.3812,
+    "temperature": 0.3211,
+    "hue_spread": 0.4232,
+    "accent": 60.5551
+   },
+   "traits": {
+    "lightness": 0.3579,
+    "contrast": 0.8935,
+    "saturation": 0.7649,
+    "temperature": 0.5769,
+    "hue_spread": 0.5041,
+    "accent": 1.0
+   }
+  },
+  "252": {
+   "raw": {
+    "lightness": 57.678,
+    "contrast": 13.1044,
+    "saturation": 53.0532,
+    "temperature": 0.5076,
+    "hue_spread": 0.5057,
+    "accent": 10.2068
+   },
+   "traits": {
+    "lightness": 0.5193,
+    "contrast": 0.0709,
+    "saturation": 0.8338,
+    "temperature": 0.76,
+    "hue_spread": 0.6024,
+    "accent": 0.1007
+   }
+  },
+  "253": {
+   "raw": {
+    "lightness": 52.0703,
+    "contrast": 74.2519,
+    "saturation": 46.4804,
+    "temperature": 0.4108,
+    "hue_spread": 0.3534,
+    "accent": 42.4627
+   },
+   "traits": {
+    "lightness": 0.3867,
+    "contrast": 1.0,
+    "saturation": 0.6642,
+    "temperature": 0.6649,
+    "hue_spread": 0.4209,
+    "accent": 0.7221
+   }
+  },
+  "254": {
+   "raw": {
+    "lightness": 73.0758,
+    "contrast": 41.0117,
+    "saturation": 28.6541,
+    "temperature": 0.4926,
+    "hue_spread": 0.3048,
+    "accent": 17.6343
+   },
+   "traits": {
+    "lightness": 0.8835,
+    "contrast": 0.496,
+    "saturation": 0.2042,
+    "temperature": 0.7453,
+    "hue_spread": 0.363,
+    "accent": 0.2438
+   }
+  },
+  "255": {
+   "raw": {
+    "lightness": 52.8359,
+    "contrast": 71.4626,
+    "saturation": 34.3299,
+    "temperature": 0.3215,
+    "hue_spread": 0.4652,
+    "accent": 31.6815
+   },
+   "traits": {
+    "lightness": 0.4048,
+    "contrast": 0.9597,
+    "saturation": 0.3507,
+    "temperature": 0.5773,
+    "hue_spread": 0.5541,
+    "accent": 0.5144
+   }
+  },
+  "256": {
+   "raw": {
+    "lightness": 49.4781,
+    "contrast": 69.3599,
+    "saturation": 41.8486,
+    "temperature": 0.3942,
+    "hue_spread": 0.39,
+    "accent": 50.9699
+   },
+   "traits": {
+    "lightness": 0.3253,
+    "contrast": 0.9277,
+    "saturation": 0.5447,
+    "temperature": 0.6486,
+    "hue_spread": 0.4645,
+    "accent": 0.886
+   }
+  },
+  "257": {
+   "raw": {
+    "lightness": 56.0662,
+    "contrast": 34.9996,
+    "saturation": 63.7498,
+    "temperature": 0.2069,
+    "hue_spread": 0.5775,
+    "accent": 30.7648
+   },
+   "traits": {
+    "lightness": 0.4812,
+    "contrast": 0.4044,
+    "saturation": 1.0,
+    "temperature": 0.4647,
+    "hue_spread": 0.6879,
+    "accent": 0.4967
+   }
+  },
+  "258": {
+   "raw": {
+    "lightness": 50.5688,
+    "contrast": 47.6646,
+    "saturation": 41.5096,
+    "temperature": 0.4164,
+    "hue_spread": 0.5605,
+    "accent": 4.8693
+   },
+   "traits": {
+    "lightness": 0.3511,
+    "contrast": 0.5973,
+    "saturation": 0.5359,
+    "temperature": 0.6705,
+    "hue_spread": 0.6677,
+    "accent": 0.0
+   }
+  },
+  "259": {
+   "raw": {
+    "lightness": 62.2118,
+    "contrast": 57.3465,
+    "saturation": 38.9319,
+    "temperature": -0.1835,
+    "hue_spread": 0.5329,
+    "accent": 52.5274
+   },
+   "traits": {
+    "lightness": 0.6265,
+    "contrast": 0.7447,
+    "saturation": 0.4694,
+    "temperature": 0.0813,
+    "hue_spread": 0.6348,
+    "accent": 0.916
+   }
+  },
+  "260": {
+   "raw": {
+    "lightness": 69.7772,
+    "contrast": 21.5259,
+    "saturation": 34.5814,
+    "temperature": 0.2498,
+    "hue_spread": 0.6001,
+    "accent": 19.098
+   },
+   "traits": {
+    "lightness": 0.8055,
+    "contrast": 0.1992,
+    "saturation": 0.3571,
+    "temperature": 0.5069,
+    "hue_spread": 0.7148,
+    "accent": 0.272
+   }
+  },
+  "261": {
+   "raw": {
+    "lightness": 69.1405,
+    "contrast": 56.9909,
+    "saturation": 31.0652,
+    "temperature": 0.2435,
+    "hue_spread": 0.6987,
+    "accent": 34.1931
+   },
+   "traits": {
+    "lightness": 0.7904,
+    "contrast": 0.7393,
+    "saturation": 0.2664,
+    "temperature": 0.5007,
+    "hue_spread": 0.8323,
+    "accent": 0.5628
+   }
+  },
+  "262": {
+   "raw": {
+    "lightness": 62.7237,
+    "contrast": 40.1328,
+    "saturation": 44.3831,
+    "temperature": 0.6111,
+    "hue_spread": 0.2374,
+    "accent": 20.2826
+   },
+   "traits": {
+    "lightness": 0.6386,
+    "contrast": 0.4826,
+    "saturation": 0.6101,
+    "temperature": 0.8617,
+    "hue_spread": 0.2828,
+    "accent": 0.2948
+   }
+  },
+  "263": {
+   "raw": {
+    "lightness": 59.3488,
+    "contrast": 57.4151,
+    "saturation": 30.4852,
+    "temperature": 0.4059,
+    "hue_spread": 0.3559,
+    "accent": 35.1354
+   },
+   "traits": {
+    "lightness": 0.5588,
+    "contrast": 0.7458,
+    "saturation": 0.2514,
+    "temperature": 0.6602,
+    "hue_spread": 0.4239,
+    "accent": 0.5809
+   }
+  },
+  "264": {
+   "raw": {
+    "lightness": 66.059,
+    "contrast": 28.5191,
+    "saturation": 38.9162,
+    "temperature": 0.1915,
+    "hue_spread": 0.6771,
+    "accent": 53.6605
+   },
+   "traits": {
+    "lightness": 0.7175,
+    "contrast": 0.3057,
+    "saturation": 0.469,
+    "temperature": 0.4496,
+    "hue_spread": 0.8065,
+    "accent": 0.9378
+   }
+  },
+  "265": {
+   "raw": {
+    "lightness": 55.4276,
+    "contrast": 81.2482,
+    "saturation": 51.6091,
+    "temperature": 0.4905,
+    "hue_spread": 0.5012,
+    "accent": 50.4887
+   },
+   "traits": {
+    "lightness": 0.4661,
+    "contrast": 1.0,
+    "saturation": 0.7966,
+    "temperature": 0.7432,
+    "hue_spread": 0.597,
+    "accent": 0.8767
+   }
+  },
+  "266": {
+   "raw": {
+    "lightness": 63.1262,
+    "contrast": 35.9899,
+    "saturation": 48.8151,
+    "temperature": 0.3114,
+    "hue_spread": 0.4115,
+    "accent": 50.6777
+   },
+   "traits": {
+    "lightness": 0.6482,
+    "contrast": 0.4195,
+    "saturation": 0.7245,
+    "temperature": 0.5673,
+    "hue_spread": 0.4902,
+    "accent": 0.8803
+   }
+  },
+  "267": {
+   "raw": {
+    "lightness": 62.9572,
+    "contrast": 38.3185,
+    "saturation": 59.4967,
+    "temperature": 0.1002,
+    "hue_spread": 0.7766,
+    "accent": 25.5318
+   },
+   "traits": {
+    "lightness": 0.6442,
+    "contrast": 0.4549,
+    "saturation": 1.0,
+    "temperature": 0.36,
+    "hue_spread": 0.9251,
+    "accent": 0.3959
+   }
+  },
+  "268": {
+   "raw": {
+    "lightness": 56.4141,
+    "contrast": 68.8746,
+    "saturation": 24.274,
+    "temperature": 0.2672,
+    "hue_spread": 0.0,
+    "accent": 45.0893
+   },
+   "traits": {
+    "lightness": 0.4894,
+    "contrast": 0.9203,
+    "saturation": 0.0912,
+    "temperature": 0.524,
+    "hue_spread": 0.0,
+    "accent": 0.7727
+   }
+  },
+  "269": {
+   "raw": {
+    "lightness": 35.8858,
+    "contrast": 49.4362,
+    "saturation": 35.6069,
+    "temperature": 0.4339,
+    "hue_spread": 0.2457,
+    "accent": 29.9788
+   },
+   "traits": {
+    "lightness": 0.0038,
+    "contrast": 0.6243,
+    "saturation": 0.3836,
+    "temperature": 0.6876,
+    "hue_spread": 0.2926,
+    "accent": 0.4816
+   }
+  },
+  "270": {
+   "raw": {
+    "lightness": 59.8375,
+    "contrast": 47.7607,
+    "saturation": 36.2605,
+    "temperature": 0.4712,
+    "hue_spread": 0.2482,
+    "accent": 31.1127
+   },
+   "traits": {
+    "lightness": 0.5704,
+    "contrast": 0.5987,
+    "saturation": 0.4005,
+    "temperature": 0.7243,
+    "hue_spread": 0.2956,
+    "accent": 0.5034
+   }
+  },
+  "271": {
+   "raw": {
+    "lightness": 47.8634,
+    "contrast": 62.1317,
+    "saturation": 34.0956,
+    "temperature": -0.0736,
+    "hue_spread": 0.7162,
+    "accent": 36.5888
+   },
+   "traits": {
+    "lightness": 0.2871,
+    "contrast": 0.8176,
+    "saturation": 0.3446,
+    "temperature": 0.1893,
+    "hue_spread": 0.8531,
+    "accent": 0.6089
+   }
+  },
+  "272": {
+   "raw": {
+    "lightness": 78.3471,
+    "contrast": 31.0597,
+    "saturation": 37.1619,
+    "temperature": 0.3054,
+    "hue_spread": 0.6969,
+    "accent": 57.2189
+   },
+   "traits": {
+    "lightness": 1.0,
+    "contrast": 0.3444,
+    "saturation": 0.4237,
+    "temperature": 0.5615,
+    "hue_spread": 0.8301,
+    "accent": 1.0
+   }
+  },
+  "273": {
+   "raw": {
+    "lightness": 59.4099,
+    "contrast": 55.8221,
+    "saturation": 26.0833,
+    "temperature": 0.4034,
+    "hue_spread": 0.0495,
+    "accent": 26.9878
+   },
+   "traits": {
+    "lightness": 0.5603,
+    "contrast": 0.7215,
+    "saturation": 0.1378,
+    "temperature": 0.6577,
+    "hue_spread": 0.059,
+    "accent": 0.424
+   }
+  },
+  "274": {
+   "raw": {
+    "lightness": 55.1358,
+    "contrast": 6.006,
+    "saturation": 41.7687,
+    "temperature": 0.1272,
+    "hue_spread": 0.6863,
+    "accent": 49.8507
+   },
+   "traits": {
+    "lightness": 0.4592,
+    "contrast": 0.0,
+    "saturation": 0.5426,
+    "temperature": 0.3864,
+    "hue_spread": 0.8174,
+    "accent": 0.8644
+   }
+  },
+  "275": {
+   "raw": {
+    "lightness": 47.0493,
+    "contrast": 43.1052,
+    "saturation": 35.4187,
+    "temperature": 0.6475,
+    "hue_spread": 0.1065,
+    "accent": 26.6477
+   },
+   "traits": {
+    "lightness": 0.2679,
+    "contrast": 0.5278,
+    "saturation": 0.3788,
+    "temperature": 0.8974,
+    "hue_spread": 0.1268,
+    "accent": 0.4174
+   }
+  },
+  "276": {
+   "raw": {
+    "lightness": 60.404,
+    "contrast": 82.501,
+    "saturation": 30.1026,
+    "temperature": 0.4204,
+    "hue_spread": 0.2725,
+    "accent": 26.9718
+   },
+   "traits": {
+    "lightness": 0.5838,
+    "contrast": 1.0,
+    "saturation": 0.2416,
+    "temperature": 0.6744,
+    "hue_spread": 0.3246,
+    "accent": 0.4236
+   }
+  },
+  "277": {
+   "raw": {
+    "lightness": 42.6963,
+    "contrast": 56.4279,
+    "saturation": 45.4839,
+    "temperature": 0.3713,
+    "hue_spread": 0.3945,
+    "accent": 9.81
+   },
+   "traits": {
+    "lightness": 0.1649,
+    "contrast": 0.7307,
+    "saturation": 0.6385,
+    "temperature": 0.6262,
+    "hue_spread": 0.4699,
+    "accent": 0.093
+   }
+  },
+  "278": {
+   "raw": {
+    "lightness": 57.5303,
+    "contrast": 53.8476,
+    "saturation": 47.1902,
+    "temperature": 0.3783,
+    "hue_spread": 0.2813,
+    "accent": 19.6242
+   },
+   "traits": {
+    "lightness": 0.5158,
+    "contrast": 0.6914,
+    "saturation": 0.6825,
+    "temperature": 0.6331,
+    "hue_spread": 0.335,
+    "accent": 0.2821
+   }
+  },
+  "279": {
+   "raw": {
+    "lightness": 55.7137,
+    "contrast": 54.374,
+    "saturation": 32.5856,
+    "temperature": 0.4433,
+    "hue_spread": 0.5108,
+    "accent": 34.0073
+   },
+   "traits": {
+    "lightness": 0.4728,
+    "contrast": 0.6995,
+    "saturation": 0.3056,
+    "temperature": 0.6969,
+    "hue_spread": 0.6084,
+    "accent": 0.5592
+   }
+  },
+  "280": {
+   "raw": {
+    "lightness": 48.3082,
+    "contrast": 30.3456,
+    "saturation": 32.9192,
+    "temperature": 0.4389,
+    "hue_spread": 0.2686,
+    "accent": 35.5678
+   },
+   "traits": {
+    "lightness": 0.2977,
+    "contrast": 0.3335,
+    "saturation": 0.3143,
+    "temperature": 0.6926,
+    "hue_spread": 0.3199,
+    "accent": 0.5892
+   }
+  },
+  "281": {
+   "raw": {
+    "lightness": 67.3663,
+    "contrast": 52.8252,
+    "saturation": 39.5582,
+    "temperature": -0.2214,
+    "hue_spread": 0.3301,
+    "accent": 20.9284
+   },
+   "traits": {
+    "lightness": 0.7485,
+    "contrast": 0.6759,
+    "saturation": 0.4856,
+    "temperature": 0.0441,
+    "hue_spread": 0.3932,
+    "accent": 0.3072
+   }
+  },
+  "282": {
+   "raw": {
+    "lightness": 65.753,
+    "contrast": 24.7379,
+    "saturation": 38.0435,
+    "temperature": 0.4033,
+    "hue_spread": 0.5554,
+    "accent": 28.7354
+   },
+   "traits": {
+    "lightness": 0.7103,
+    "contrast": 0.2481,
+    "saturation": 0.4465,
+    "temperature": 0.6576,
+    "hue_spread": 0.6615,
+    "accent": 0.4576
+   }
+  },
+  "283": {
+   "raw": {
+    "lightness": 52.1431,
+    "contrast": 43.5172,
+    "saturation": 35.7266,
+    "temperature": 0.3285,
+    "hue_spread": 0.632,
+    "accent": 12.58
+   },
+   "traits": {
+    "lightness": 0.3884,
+    "contrast": 0.5341,
+    "saturation": 0.3867,
+    "temperature": 0.5842,
+    "hue_spread": 0.7528,
+    "accent": 0.1464
+   }
+  },
+  "284": {
+   "raw": {
+    "lightness": 60.1835,
+    "contrast": 61.3855,
+    "saturation": 58.2561,
+    "temperature": 0.1801,
+    "hue_spread": 0.5526,
+    "accent": 41.626
+   },
+   "traits": {
+    "lightness": 0.5786,
+    "contrast": 0.8062,
+    "saturation": 0.9681,
+    "temperature": 0.4384,
+    "hue_spread": 0.6582,
+    "accent": 0.706
+   }
+  },
+  "285": {
+   "raw": {
+    "lightness": 63.7285,
+    "contrast": 38.8251,
+    "saturation": 41.8938,
+    "temperature": 0.5277,
+    "hue_spread": 0.4115,
+    "accent": 49.684
+   },
+   "traits": {
+    "lightness": 0.6624,
+    "contrast": 0.4626,
+    "saturation": 0.5459,
+    "temperature": 0.7798,
+    "hue_spread": 0.4902,
+    "accent": 0.8612
+   }
+  },
+  "286": {
+   "raw": {
+    "lightness": 51.9661,
+    "contrast": 48.3467,
+    "saturation": 53.1118,
+    "temperature": 0.1921,
+    "hue_spread": 0.8836,
+    "accent": 36.6901
+   },
+   "traits": {
+    "lightness": 0.3842,
+    "contrast": 0.6077,
+    "saturation": 0.8353,
+    "temperature": 0.4502,
+    "hue_spread": 1.0,
+    "accent": 0.6109
+   }
+  },
+  "287": {
+   "raw": {
+    "lightness": 75.0294,
+    "contrast": 14.963,
+    "saturation": 35.9896,
+    "temperature": 0.1386,
+    "hue_spread": 0.8345,
+    "accent": 18.4391
+   },
+   "traits": {
+    "lightness": 0.9297,
+    "contrast": 0.0992,
+    "saturation": 0.3935,
+    "temperature": 0.3976,
+    "hue_spread": 0.9939,
+    "accent": 0.2593
+   }
+  },
+  "288": {
+   "raw": {
+    "lightness": 37.1466,
+    "contrast": 67.332,
+    "saturation": 34.12,
+    "temperature": 0.5058,
+    "hue_spread": 0.1717,
+    "accent": 59.3674
+   },
+   "traits": {
+    "lightness": 0.0337,
+    "contrast": 0.8968,
+    "saturation": 0.3452,
+    "temperature": 0.7582,
+    "hue_spread": 0.2045,
+    "accent": 1.0
+   }
+  },
+  "289": {
+   "raw": {
+    "lightness": 53.0102,
+    "contrast": 84.5533,
+    "saturation": 49.6772,
+    "temperature": 0.1784,
+    "hue_spread": 0.8873,
+    "accent": 38.2003
+   },
+   "traits": {
+    "lightness": 0.4089,
+    "contrast": 1.0,
+    "saturation": 0.7467,
+    "temperature": 0.4367,
+    "hue_spread": 1.0,
+    "accent": 0.64
+   }
+  },
+  "290": {
+   "raw": {
+    "lightness": 60.8068,
+    "contrast": 61.767,
+    "saturation": 26.4874,
+    "temperature": 0.3672,
+    "hue_spread": 0.3219,
+    "accent": 10.1314
+   },
+   "traits": {
+    "lightness": 0.5933,
+    "contrast": 0.812,
+    "saturation": 0.1483,
+    "temperature": 0.6221,
+    "hue_spread": 0.3835,
+    "accent": 0.0992
+   }
+  },
+  "291": {
+   "raw": {
+    "lightness": 75.5726,
+    "contrast": 16.083,
+    "saturation": 42.1004,
+    "temperature": -0.0929,
+    "hue_spread": 0.1867,
+    "accent": 27.3325
+   },
+   "traits": {
+    "lightness": 0.9426,
+    "contrast": 0.1163,
+    "saturation": 0.5512,
+    "temperature": 0.1703,
+    "hue_spread": 0.2224,
+    "accent": 0.4306
+   }
+  },
+  "292": {
+   "raw": {
+    "lightness": 78.6446,
+    "contrast": 25.1743,
+    "saturation": 30.9749,
+    "temperature": 0.7306,
+    "hue_spread": 0.0135,
+    "accent": 10.4124
+   },
+   "traits": {
+    "lightness": 1.0,
+    "contrast": 0.2548,
+    "saturation": 0.2641,
+    "temperature": 0.979,
+    "hue_spread": 0.0161,
+    "accent": 0.1046
+   }
+  },
+  "293": {
+   "raw": {
+    "lightness": 64.0497,
+    "contrast": 30.1991,
+    "saturation": 31.6543,
+    "temperature": 0.1423,
+    "hue_spread": 0.2901,
+    "accent": 35.249
+   },
+   "traits": {
+    "lightness": 0.67,
+    "contrast": 0.3313,
+    "saturation": 0.2816,
+    "temperature": 0.4013,
+    "hue_spread": 0.3456,
+    "accent": 0.5831
+   }
+  },
+  "294": {
+   "raw": {
+    "lightness": 72.4929,
+    "contrast": 47.7607,
+    "saturation": 32.2838,
+    "temperature": 0.2985,
+    "hue_spread": 0.5599,
+    "accent": 29.6519
+   },
+   "traits": {
+    "lightness": 0.8697,
+    "contrast": 0.5987,
+    "saturation": 0.2979,
+    "temperature": 0.5547,
+    "hue_spread": 0.6669,
+    "accent": 0.4753
+   }
+  },
+  "295": {
+   "raw": {
+    "lightness": 57.0935,
+    "contrast": 86.862,
+    "saturation": 58.6594,
+    "temperature": 0.1212,
+    "hue_spread": 0.8423,
+    "accent": 49.5175
+   },
+   "traits": {
+    "lightness": 0.5055,
+    "contrast": 1.0,
+    "saturation": 0.9785,
+    "temperature": 0.3806,
+    "hue_spread": 1.0,
+    "accent": 0.858
+   }
+  },
+  "296": {
+   "raw": {
+    "lightness": 57.3964,
+    "contrast": 65.3773,
+    "saturation": 22.8296,
+    "temperature": 0.4362,
+    "hue_spread": 0.0338,
+    "accent": 14.1382
+   },
+   "traits": {
+    "lightness": 0.5126,
+    "contrast": 0.867,
+    "saturation": 0.0539,
+    "temperature": 0.6899,
+    "hue_spread": 0.0402,
+    "accent": 0.1764
+   }
+  },
+  "297": {
+   "raw": {
+    "lightness": 48.9826,
+    "contrast": 42.8122,
+    "saturation": 46.5814,
+    "temperature": 0.5067,
+    "hue_spread": 0.5188,
+    "accent": 42.7522
+   },
+   "traits": {
+    "lightness": 0.3136,
+    "contrast": 0.5234,
+    "saturation": 0.6668,
+    "temperature": 0.7592,
+    "hue_spread": 0.618,
+    "accent": 0.7276
+   }
+  },
+  "298": {
+   "raw": {
+    "lightness": 53.1109,
+    "contrast": 87.0283,
+    "saturation": 54.1919,
+    "temperature": 0.6816,
+    "hue_spread": 0.0727,
+    "accent": 33.2864
+   },
+   "traits": {
+    "lightness": 0.4113,
+    "contrast": 1.0,
+    "saturation": 0.8632,
+    "temperature": 0.9309,
+    "hue_spread": 0.0865,
+    "accent": 0.5453
+   }
+  },
+  "299": {
+   "raw": {
+    "lightness": 55.5505,
+    "contrast": 32.9549,
+    "saturation": 44.8644,
+    "temperature": 0.2814,
+    "hue_spread": 0.6886,
+    "accent": 16.9839
+   },
+   "traits": {
+    "lightness": 0.469,
+    "contrast": 0.3732,
+    "saturation": 0.6225,
+    "temperature": 0.5379,
+    "hue_spread": 0.8202,
+    "accent": 0.2312
+   }
+  },
+  "300": {
+   "raw": {
+    "lightness": 77.7649,
+    "contrast": 18.3688,
+    "saturation": 39.0369,
+    "temperature": 0.3105,
+    "hue_spread": 0.5808,
+    "accent": 22.4874
+   },
+   "traits": {
+    "lightness": 0.9944,
+    "contrast": 0.1511,
+    "saturation": 0.4721,
+    "temperature": 0.5665,
+    "hue_spread": 0.6918,
+    "accent": 0.3373
+   }
+  },
+  "301": {
+   "raw": {
+    "lightness": 62.903,
+    "contrast": 35.9899,
+    "saturation": 44.4971,
+    "temperature": 0.4423,
+    "hue_spread": 0.4396,
+    "accent": 56.4351
+   },
+   "traits": {
+    "lightness": 0.6429,
+    "contrast": 0.4195,
+    "saturation": 0.613,
+    "temperature": 0.6959,
+    "hue_spread": 0.5236,
+    "accent": 0.9912
+   }
+  },
+  "302": {
+   "raw": {
+    "lightness": 70.9277,
+    "contrast": 45.6428,
+    "saturation": 31.5423,
+    "temperature": 0.0395,
+    "hue_spread": 0.5847,
+    "accent": 30.6407
+   },
+   "traits": {
+    "lightness": 0.8327,
+    "contrast": 0.5665,
+    "saturation": 0.2787,
+    "temperature": 0.3003,
+    "hue_spread": 0.6964,
+    "accent": 0.4943
+   }
+  },
+  "303": {
+   "raw": {
+    "lightness": 61.5923,
+    "contrast": 72.9259,
+    "saturation": 32.5319,
+    "temperature": 0.4348,
+    "hue_spread": 0.08,
+    "accent": 62.1664
+   },
+   "traits": {
+    "lightness": 0.6119,
+    "contrast": 0.982,
+    "saturation": 0.3043,
+    "temperature": 0.6886,
+    "hue_spread": 0.0952,
+    "accent": 1.0
+   }
+  },
+  "304": {
+   "raw": {
+    "lightness": 55.3311,
+    "contrast": 50.5776,
+    "saturation": 42.8801,
+    "temperature": 0.4315,
+    "hue_spread": 0.3975,
+    "accent": 16.4993
+   },
+   "traits": {
+    "lightness": 0.4638,
+    "contrast": 0.6416,
+    "saturation": 0.5713,
+    "temperature": 0.6853,
+    "hue_spread": 0.4734,
+    "accent": 0.2219
+   }
+  },
+  "305": {
+   "raw": {
+    "lightness": 81.2314,
+    "contrast": 16.8856,
+    "saturation": 51.3471,
+    "temperature": 0.617,
+    "hue_spread": 0.1962,
+    "accent": 50.838
+   },
+   "traits": {
+    "lightness": 1.0,
+    "contrast": 0.1285,
+    "saturation": 0.7898,
+    "temperature": 0.8675,
+    "hue_spread": 0.2337,
+    "accent": 0.8834
+   }
+  },
+  "306": {
+   "raw": {
+    "lightness": 71.8482,
+    "contrast": 39.1562,
+    "saturation": 49.7112,
+    "temperature": -0.0835,
+    "hue_spread": 0.2153,
+    "accent": 38.155
+   },
+   "traits": {
+    "lightness": 0.8545,
+    "contrast": 0.4677,
+    "saturation": 0.7476,
+    "temperature": 0.1795,
+    "hue_spread": 0.2565,
+    "accent": 0.6391
+   }
+  },
+  "307": {
+   "raw": {
+    "lightness": 47.1977,
+    "contrast": 55.0195,
+    "saturation": 42.584,
+    "temperature": 0.1196,
+    "hue_spread": 0.169,
+    "accent": 43.4484
+   },
+   "traits": {
+    "lightness": 0.2714,
+    "contrast": 0.7093,
+    "saturation": 0.5637,
+    "temperature": 0.379,
+    "hue_spread": 0.2013,
+    "accent": 0.7411
+   }
+  },
+  "308": {
+   "raw": {
+    "lightness": 64.316,
+    "contrast": 32.4666,
+    "saturation": 45.1907,
+    "temperature": 0.5287,
+    "hue_spread": 0.4071,
+    "accent": 32.4107
+   },
+   "traits": {
+    "lightness": 0.6763,
+    "contrast": 0.3658,
+    "saturation": 0.6309,
+    "temperature": 0.7807,
+    "hue_spread": 0.485,
+    "accent": 0.5284
+   }
+  },
+  "309": {
+   "raw": {
+    "lightness": 51.0388,
+    "contrast": 43.7095,
+    "saturation": 42.4322,
+    "temperature": 0.2256,
+    "hue_spread": 0.776,
+    "accent": 26.5358
+   },
+   "traits": {
+    "lightness": 0.3623,
+    "contrast": 0.537,
+    "saturation": 0.5597,
+    "temperature": 0.4831,
+    "hue_spread": 0.9243,
+    "accent": 0.4152
+   }
+  },
+  "310": {
+   "raw": {
+    "lightness": 60.5215,
+    "contrast": 74.4244,
+    "saturation": 28.284,
+    "temperature": 0.5679,
+    "hue_spread": 0.0359,
+    "accent": 18.1279
+   },
+   "traits": {
+    "lightness": 0.5866,
+    "contrast": 1.0,
+    "saturation": 0.1946,
+    "temperature": 0.8192,
+    "hue_spread": 0.0428,
+    "accent": 0.2533
+   }
+  },
+  "311": {
+   "raw": {
+    "lightness": 69.7238,
+    "contrast": 42.9557,
+    "saturation": 47.6355,
+    "temperature": 0.6608,
+    "hue_spread": 0.1625,
+    "accent": 19.9524
+   },
+   "traits": {
+    "lightness": 0.8042,
+    "contrast": 0.5256,
+    "saturation": 0.694,
+    "temperature": 0.9105,
+    "hue_spread": 0.1935,
+    "accent": 0.2884
+   }
+  },
+  "312": {
+   "raw": {
+    "lightness": 53.2021,
+    "contrast": 37.6501,
+    "saturation": 46.7426,
+    "temperature": 0.2036,
+    "hue_spread": 0.6592,
+    "accent": 42.5373
+   },
+   "traits": {
+    "lightness": 0.4134,
+    "contrast": 0.4448,
+    "saturation": 0.671,
+    "temperature": 0.4615,
+    "hue_spread": 0.7852,
+    "accent": 0.7235
+   }
+  },
+  "313": {
+   "raw": {
+    "lightness": 46.9062,
+    "contrast": 89.337,
+    "saturation": 53.0906,
+    "temperature": 0.3982,
+    "hue_spread": 0.3637,
+    "accent": 56.9425
+   },
+   "traits": {
+    "lightness": 0.2645,
+    "contrast": 1.0,
+    "saturation": 0.8348,
+    "temperature": 0.6526,
+    "hue_spread": 0.4332,
+    "accent": 1.0
+   }
+  },
+  "314": {
+   "raw": {
+    "lightness": 36.7807,
+    "contrast": 47.1473,
+    "saturation": 40.8988,
+    "temperature": 0.1875,
+    "hue_spread": 0.2867,
+    "accent": 9.2104
+   },
+   "traits": {
+    "lightness": 0.025,
+    "contrast": 0.5894,
+    "saturation": 0.5202,
+    "temperature": 0.4456,
+    "hue_spread": 0.3415,
+    "accent": 0.0815
+   }
+  },
+  "315": {
+   "raw": {
+    "lightness": 71.5553,
+    "contrast": 40.9796,
+    "saturation": 45.791,
+    "temperature": 0.6623,
+    "hue_spread": 0.2231,
+    "accent": 15.4543
+   },
+   "traits": {
+    "lightness": 0.8475,
+    "contrast": 0.4955,
+    "saturation": 0.6464,
+    "temperature": 0.912,
+    "hue_spread": 0.2658,
+    "accent": 0.2018
+   }
+  },
+  "316": {
+   "raw": {
+    "lightness": 35.0507,
+    "contrast": 28.4474,
+    "saturation": 47.0223,
+    "temperature": -0.0169,
+    "hue_spread": 0.6761,
+    "accent": 5.4196
+   },
+   "traits": {
+    "lightness": 0.0,
+    "contrast": 0.3046,
+    "saturation": 0.6782,
+    "temperature": 0.245,
+    "hue_spread": 0.8054,
+    "accent": 0.0084
+   }
+  },
+  "317": {
+   "raw": {
+    "lightness": 83.579,
+    "contrast": 20.4654,
+    "saturation": 36.6872,
+    "temperature": 0.486,
+    "hue_spread": 0.2167,
+    "accent": 55.5203
+   },
+   "traits": {
+    "lightness": 1.0,
+    "contrast": 0.183,
+    "saturation": 0.4115,
+    "temperature": 0.7388,
+    "hue_spread": 0.2582,
+    "accent": 0.9736
+   }
+  },
+  "318": {
+   "raw": {
+    "lightness": 31.4038,
+    "contrast": 30.6264,
+    "saturation": 21.3221,
+    "temperature": -0.0285,
+    "hue_spread": 0.3895,
+    "accent": 20.1259
+   },
+   "traits": {
+    "lightness": 0.0,
+    "contrast": 0.3378,
+    "saturation": 0.015,
+    "temperature": 0.2336,
+    "hue_spread": 0.464,
+    "accent": 0.2918
+   }
+  },
+  "319": {
+   "raw": {
+    "lightness": 65.7095,
+    "contrast": 43.8865,
+    "saturation": 65.5313,
+    "temperature": 0.758,
+    "hue_spread": 0.1302,
+    "accent": 31.9257
+   },
+   "traits": {
+    "lightness": 0.7093,
+    "contrast": 0.5397,
+    "saturation": 1.0,
+    "temperature": 1.0,
+    "hue_spread": 0.1551,
+    "accent": 0.5191
+   }
+  },
+  "320": {
+   "raw": {
+    "lightness": 74.839,
+    "contrast": 35.5856,
+    "saturation": 31.9119,
+    "temperature": 0.4096,
+    "hue_spread": 0.1723,
+    "accent": 19.5887
+   },
+   "traits": {
+    "lightness": 0.9252,
+    "contrast": 0.4133,
+    "saturation": 0.2883,
+    "temperature": 0.6638,
+    "hue_spread": 0.2052,
+    "accent": 0.2814
+   }
+  },
+  "321": {
+   "raw": {
+    "lightness": 61.4031,
+    "contrast": 74.4244,
+    "saturation": 15.8822,
+    "temperature": 0.0989,
+    "hue_spread": 0.8788,
+    "accent": 7.7823
+   },
+   "traits": {
+    "lightness": 0.6074,
+    "contrast": 1.0,
+    "saturation": 0.0,
+    "temperature": 0.3587,
+    "hue_spread": 1.0,
+    "accent": 0.054
+   }
+  },
+  "322": {
+   "raw": {
+    "lightness": 45.8587,
+    "contrast": 13.1228,
+    "saturation": 60.2987,
+    "temperature": 0.4089,
+    "hue_spread": 0.2511,
+    "accent": 35.3662
+   },
+   "traits": {
+    "lightness": 0.2397,
+    "contrast": 0.0712,
+    "saturation": 1.0,
+    "temperature": 0.6631,
+    "hue_spread": 0.2991,
+    "accent": 0.5854
+   }
+  },
+  "323": {
+   "raw": {
+    "lightness": 47.6768,
+    "contrast": 77.9019,
+    "saturation": 37.5694,
+    "temperature": 0.66,
+    "hue_spread": 0.0899,
+    "accent": 29.4055
+   },
+   "traits": {
+    "lightness": 0.2827,
+    "contrast": 1.0,
+    "saturation": 0.4343,
+    "temperature": 0.9097,
+    "hue_spread": 0.1071,
+    "accent": 0.4705
+   }
+  },
+  "324": {
+   "raw": {
+    "lightness": 55.3407,
+    "contrast": 37.8882,
+    "saturation": 33.0881,
+    "temperature": -0.0224,
+    "hue_spread": 0.3346,
+    "accent": 35.5729
+   },
+   "traits": {
+    "lightness": 0.464,
+    "contrast": 0.4484,
+    "saturation": 0.3186,
+    "temperature": 0.2396,
+    "hue_spread": 0.3986,
+    "accent": 0.5893
+   }
+  },
+  "325": {
+   "raw": {
+    "lightness": 59.7684,
+    "contrast": 74.8455,
+    "saturation": 42.9666,
+    "temperature": 0.5808,
+    "hue_spread": 0.1291,
+    "accent": 27.1846
+   },
+   "traits": {
+    "lightness": 0.5687,
+    "contrast": 1.0,
+    "saturation": 0.5735,
+    "temperature": 0.8319,
+    "hue_spread": 0.1538,
+    "accent": 0.4277
+   }
+  },
+  "326": {
+   "raw": {
+    "lightness": 76.5595,
+    "contrast": 34.1283,
+    "saturation": 54.6658,
+    "temperature": 0.5954,
+    "hue_spread": 0.1445,
+    "accent": 32.6545
+   },
+   "traits": {
+    "lightness": 0.9659,
+    "contrast": 0.3911,
+    "saturation": 0.8754,
+    "temperature": 0.8462,
+    "hue_spread": 0.1721,
+    "accent": 0.5331
+   }
+  },
+  "327": {
+   "raw": {
+    "lightness": 66.4626,
+    "contrast": 17.1267,
+    "saturation": 33.3606,
+    "temperature": 0.5413,
+    "hue_spread": 0.1119,
+    "accent": 32.9739
+   },
+   "traits": {
+    "lightness": 0.7271,
+    "contrast": 0.1322,
+    "saturation": 0.3256,
+    "temperature": 0.7931,
+    "hue_spread": 0.1332,
+    "accent": 0.5393
+   }
+  },
+  "328": {
+   "raw": {
+    "lightness": 47.2351,
+    "contrast": 45.5619,
+    "saturation": 45.5693,
+    "temperature": 0.4808,
+    "hue_spread": 0.4112,
+    "accent": 22.3531
+   },
+   "traits": {
+    "lightness": 0.2723,
+    "contrast": 0.5652,
+    "saturation": 0.6407,
+    "temperature": 0.7337,
+    "hue_spread": 0.4898,
+    "accent": 0.3347
+   }
+  },
+  "329": {
+   "raw": {
+    "lightness": 49.8524,
+    "contrast": 63.4089,
+    "saturation": 27.5174,
+    "temperature": 0.2264,
+    "hue_spread": 0.3443,
+    "accent": 36.0071
+   },
+   "traits": {
+    "lightness": 0.3342,
+    "contrast": 0.8371,
+    "saturation": 0.1749,
+    "temperature": 0.4838,
+    "hue_spread": 0.41,
+    "accent": 0.5977
+   }
+  },
+  "330": {
+   "raw": {
+    "lightness": 72.332,
+    "contrast": 33.5409,
+    "saturation": 22.4194,
+    "temperature": -0.2296,
+    "hue_spread": 0.5218,
+    "accent": 15.199
+   },
+   "traits": {
+    "lightness": 0.8659,
+    "contrast": 0.3822,
+    "saturation": 0.0433,
+    "temperature": 0.0361,
+    "hue_spread": 0.6215,
+    "accent": 0.1968
+   }
+  },
+  "331": {
+   "raw": {
+    "lightness": 35.1949,
+    "contrast": 45.539,
+    "saturation": 42.3506,
+    "temperature": -0.1314,
+    "hue_spread": 0.1063,
+    "accent": 20.3356
+   },
+   "traits": {
+    "lightness": 0.0,
+    "contrast": 0.5649,
+    "saturation": 0.5576,
+    "temperature": 0.1325,
+    "hue_spread": 0.1267,
+    "accent": 0.2958
+   }
+  },
+  "332": {
+   "raw": {
+    "lightness": 40.8988,
+    "contrast": 51.4824,
+    "saturation": 40.1918,
+    "temperature": 0.3086,
+    "hue_spread": 0.6192,
+    "accent": 37.0456
+   },
+   "traits": {
+    "lightness": 0.1224,
+    "contrast": 0.6554,
+    "saturation": 0.5019,
+    "temperature": 0.5646,
+    "hue_spread": 0.7376,
+    "accent": 0.6177
+   }
+  },
+  "333": {
+   "raw": {
+    "lightness": 65.4002,
+    "contrast": 49.1615,
+    "saturation": 53.3519,
+    "temperature": 0.2016,
+    "hue_spread": 0.6624,
+    "accent": 33.3006
+   },
+   "traits": {
+    "lightness": 0.7019,
+    "contrast": 0.6201,
+    "saturation": 0.8415,
+    "temperature": 0.4595,
+    "hue_spread": 0.789,
+    "accent": 0.5456
+   }
+  },
+  "334": {
+   "raw": {
+    "lightness": 65.7458,
+    "contrast": 46.096,
+    "saturation": 38.3759,
+    "temperature": 0.2166,
+    "hue_spread": 0.4654,
+    "accent": 15.9407
+   },
+   "traits": {
+    "lightness": 0.7101,
+    "contrast": 0.5734,
+    "saturation": 0.4551,
+    "temperature": 0.4743,
+    "hue_spread": 0.5543,
+    "accent": 0.2111
+   }
+  },
+  "335": {
+   "raw": {
+    "lightness": 40.6146,
+    "contrast": 45.1118,
+    "saturation": 44.9369,
+    "temperature": 0.2877,
+    "hue_spread": 0.4043,
+    "accent": 44.9448
+   },
+   "traits": {
+    "lightness": 0.1157,
+    "contrast": 0.5584,
+    "saturation": 0.6244,
+    "temperature": 0.5441,
+    "hue_spread": 0.4815,
+    "accent": 0.7699
+   }
+  },
+  "336": {
+   "raw": {
+    "lightness": 56.6514,
+    "contrast": 63.6225,
+    "saturation": 33.6357,
+    "temperature": 0.5966,
+    "hue_spread": 0.1538,
+    "accent": 18.8945
+   },
+   "traits": {
+    "lightness": 0.495,
+    "contrast": 0.8403,
+    "saturation": 0.3327,
+    "temperature": 0.8474,
+    "hue_spread": 0.1832,
+    "accent": 0.268
+   }
+  },
+  "337": {
+   "raw": {
+    "lightness": 34.3851,
+    "contrast": 60.8911,
+    "saturation": 18.1797,
+    "temperature": 0.2359,
+    "hue_spread": 0.0138,
+    "accent": 10.2679
+   },
+   "traits": {
+    "lightness": 0.0,
+    "contrast": 0.7987,
+    "saturation": 0.0,
+    "temperature": 0.4932,
+    "hue_spread": 0.0164,
+    "accent": 0.1018
+   }
+  },
+  "338": {
+   "raw": {
+    "lightness": 54.1295,
+    "contrast": 50.5287,
+    "saturation": 45.8255,
+    "temperature": 0.3364,
+    "hue_spread": 0.557,
+    "accent": 46.4052
+   },
+   "traits": {
+    "lightness": 0.4354,
+    "contrast": 0.6409,
+    "saturation": 0.6473,
+    "temperature": 0.5919,
+    "hue_spread": 0.6635,
+    "accent": 0.798
+   }
+  },
+  "339": {
+   "raw": {
+    "lightness": 59.2546,
+    "contrast": 48.0613,
+    "saturation": 34.9159,
+    "temperature": 0.2718,
+    "hue_spread": 0.4956,
+    "accent": 46.1104
+   },
+   "traits": {
+    "lightness": 0.5566,
+    "contrast": 0.6033,
+    "saturation": 0.3658,
+    "temperature": 0.5285,
+    "hue_spread": 0.5903,
+    "accent": 0.7923
+   }
+  },
+  "340": {
+   "raw": {
+    "lightness": 51.6304,
+    "contrast": 71.1177,
+    "saturation": 33.2257,
+    "temperature": 0.0888,
+    "hue_spread": 0.6262,
+    "accent": 61.2414
+   },
+   "traits": {
+    "lightness": 0.3763,
+    "contrast": 0.9545,
+    "saturation": 0.3222,
+    "temperature": 0.3487,
+    "hue_spread": 0.7459,
+    "accent": 1.0
+   }
+  },
+  "341": {
+   "raw": {
+    "lightness": 52.3419,
+    "contrast": 59.4079,
+    "saturation": 29.068,
+    "temperature": 0.2109,
+    "hue_spread": 0.363,
+    "accent": 35.7792
+   },
+   "traits": {
+    "lightness": 0.3931,
+    "contrast": 0.7761,
+    "saturation": 0.2149,
+    "temperature": 0.4686,
+    "hue_spread": 0.4324,
+    "accent": 0.5933
+   }
+  },
+  "342": {
+   "raw": {
+    "lightness": 57.8004,
+    "contrast": 63.0121,
+    "saturation": 33.8591,
+    "temperature": 0.6247,
+    "hue_spread": 0.1045,
+    "accent": 27.5516
+   },
+   "traits": {
+    "lightness": 0.5222,
+    "contrast": 0.831,
+    "saturation": 0.3385,
+    "temperature": 0.8751,
+    "hue_spread": 0.1245,
+    "accent": 0.4348
+   }
+  },
+  "343": {
+   "raw": {
+    "lightness": 50.3544,
+    "contrast": 54.8196,
+    "saturation": 32.8106,
+    "temperature": 0.3438,
+    "hue_spread": 0.5293,
+    "accent": 32.0349
+   },
+   "traits": {
+    "lightness": 0.3461,
+    "contrast": 0.7062,
+    "saturation": 0.3114,
+    "temperature": 0.5991,
+    "hue_spread": 0.6304,
+    "accent": 0.5212
+   }
+  },
+  "344": {
+   "raw": {
+    "lightness": 42.5898,
+    "contrast": 77.9019,
+    "saturation": 32.1111,
+    "temperature": 0.0176,
+    "hue_spread": 0.5245,
+    "accent": 18.6347
+   },
+   "traits": {
+    "lightness": 0.1624,
+    "contrast": 1.0,
+    "saturation": 0.2934,
+    "temperature": 0.2789,
+    "hue_spread": 0.6247,
+    "accent": 0.263
+   }
+  },
+  "345": {
+   "raw": {
+    "lightness": 57.9332,
+    "contrast": 56.4401,
+    "saturation": 33.3036,
+    "temperature": -0.1054,
+    "hue_spread": 0.8185,
+    "accent": 19.7079
+   },
+   "traits": {
+    "lightness": 0.5253,
+    "contrast": 0.7309,
+    "saturation": 0.3242,
+    "temperature": 0.158,
+    "hue_spread": 0.9749,
+    "accent": 0.2837
+   }
+  },
+  "346": {
+   "raw": {
+    "lightness": 65.8873,
+    "contrast": 39.324,
+    "saturation": 35.1198,
+    "temperature": 0.2456,
+    "hue_spread": 0.6033,
+    "accent": 36.6401
+   },
+   "traits": {
+    "lightness": 0.7135,
+    "contrast": 0.4702,
+    "saturation": 0.371,
+    "temperature": 0.5028,
+    "hue_spread": 0.7186,
+    "accent": 0.6099
+   }
+  },
+  "347": {
+   "raw": {
+    "lightness": 56.8444,
+    "contrast": 30.1762,
+    "saturation": 38.7847,
+    "temperature": -0.1679,
+    "hue_spread": 0.8154,
+    "accent": 13.4936
+   },
+   "traits": {
+    "lightness": 0.4996,
+    "contrast": 0.3309,
+    "saturation": 0.4656,
+    "temperature": 0.0967,
+    "hue_spread": 0.9713,
+    "accent": 0.164
+   }
+  },
+  "348": {
+   "raw": {
+    "lightness": 40.1793,
+    "contrast": 59.6445,
+    "saturation": 26.9534,
+    "temperature": 0.1819,
+    "hue_spread": 0.6044,
+    "accent": 12.6555
+   },
+   "traits": {
+    "lightness": 0.1054,
+    "contrast": 0.7797,
+    "saturation": 0.1603,
+    "temperature": 0.4402,
+    "hue_spread": 0.7199,
+    "accent": 0.1478
+   }
+  }
+ }
+}

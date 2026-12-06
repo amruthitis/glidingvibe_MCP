@@ -1,13 +1,15 @@
 [project]
 name = "glidingvibe-mcp"
 version = "0.1.0"
-description = "Add your description here"
+description = "MCP server that gives coding agents distinctive UI styles and Sanzo Wada color palettes"
 readme = "README.md"
 authors = [
     { name = "amruthitis", email = "amruthteki@gmail.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "fastmcp>=4.2.7",
+]
 
 [project.scripts]
 glidingvibe-mcp = "glidingvibe_mcp:main"
@@ -15,3 +17,8 @@ glidingvibe-mcp = "glidingvibe_mcp:main"
 [build-system]
 requires = ["uv_build>=0.12.24,<0.13.0"]
 build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
