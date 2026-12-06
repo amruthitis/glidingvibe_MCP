@@ -293,6 +293,49 @@ def suggest(
     }
 
 
+def get_palette(palette_id: int) -> dict:
+    cat = catalog()
+    if palette_id not in cat.palettes:
+        raise InputError(f"Unknown palette_id {palette_id}. Valid ids are 1 to {max(cat.palettes)}.")
+    colors = [_color_out(c) for c in cat.palettes[palette_id]]
+    return {
+        "id": palette_id,
+        "size": len(colors),
+        "colors": colors,
+        "traits": {k: round(v, 2) for k, v in cat.traits[palette_id].items()},
+        "ansi": ansi_swatch([c["hex"] for c in colors]),
+        "credit": CREDIT,
+    }
+
+
+_HEX_INPUT_RE = re.compile(r"#?(?:[0-9a-fA-F]{3}|[0-9a-fA-F]{6})")
+AAA_TEXT = 7.0
+
+
+def _parse_hex(name: str, value: str) -> RGB:
+    if not isinstance(value, str) or not _HEX_INPUT_RE.fullmatch(value.strip()):
+        raise InputError(f"{name} must be a hex color like '#1a2b3c' or '#abc', got {value!r}.")
+    return hex_to_rgb(value.strip())
+
+
+def check_contrast(foreground: str, background: str) -> dict:
+    fg, bg = _parse_hex("foreground", foreground), _parse_hex("background", background)
+    ratio = contrast_ratio(fg, bg)
+    return {
+        "foreground": rgb_to_hex(fg),
+        "background": rgb_to_hex(bg),
+        "ratio": round(ratio, 2),
+        "aa_text": ratio >= AA_TEXT,
+        "aa_large_text": ratio >= AA_UI,
+        "aa_ui": ratio >= AA_UI,
+        "aaa_text": ratio >= AAA_TEXT,
+        "notes": (
+            f"WCAG 2.x: body text needs {AA_TEXT}:1 (AA) or {AAA_TEXT}:1 (AAA); large text "
+            f"(24px, or 18.66px bold) and UI parts like borders and icons need {AA_UI}:1."
+        ),
+    }
+
+
 # -------------------------------------------------------------------------- roles
 
 

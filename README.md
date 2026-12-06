@@ -12,6 +12,9 @@ palettes against a style or a described vibe, and returns WCAG-checked CSS.
 | `get_style(style_id)` | the full style: typography, layout, components, do/dont, css_tokens |
 | `suggest_palettes(style_id?, traits?, count=4, exclude=[])` | diverse, ranked palettes with hex swatches, traits and a reason each fits |
 | `apply_palette(palette_id, style_id?, mode?)` | background/surface/text/accent roles, AA contrast results, a `:root` CSS block |
+| `get_palette(palette_id)` | one palette by id: colors, traits, swatch |
+| `check_contrast(foreground, background)` | WCAG ratio with AA text, AA large/UI and AAA pass/fail for any two hex colors |
+| `describe_traits()` | the six traits and the vibe-to-traits guide |
 
 The agent turns a vibe ("calm, earthy, premium") into numeric trait targets; the server
 only scores numbers and is deterministic.

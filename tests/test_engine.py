@@ -125,5 +125,39 @@ def test_mcp_tools_registered():
             return names, res.data
 
     names, data = asyncio.run(run())
-    assert names == {"list_styles", "get_style", "suggest_palettes", "apply_palette"}
+    assert names == {
+        "list_styles",
+        "get_style",
+        "suggest_palettes",
+        "apply_palette",
+        "get_palette",
+        "check_contrast",
+        "describe_traits",
+    }
     assert len(data["palettes"]) == 2 and "credit" in data
+
+
+def test_get_palette():
+    p = engine.get_palette(118)
+    assert p["id"] == 118
+    assert [c["id"] for c in p["colors"]] == CAT.palettes[118]
+    assert set(p["traits"]) == set(CAT.trait_names)
+    for bad in (0, 9999):
+        with pytest.raises(engine.InputError):
+            engine.get_palette(bad)
+
+
+def test_check_contrast():
+    r = engine.check_contrast("#000", "ffffff")
+    assert r["ratio"] == 21.0 and r["aa_text"] and r["aaa_text"]
+    assert r["foreground"] == "#000000"
+    grey = engine.check_contrast("#777777", "#ffffff")  # about 4.48:1
+    assert not grey["aa_text"] and grey["aa_large_text"] and grey["aa_ui"]
+    same = engine.check_contrast("#abc", "#aabbcc")
+    assert same["ratio"] == 1.0 and not same["aa_ui"]
+
+
+@pytest.mark.parametrize("bad", ["red", "#12345", "#ggg", "", "#1234567"])
+def test_check_contrast_bad_hex(bad):
+    with pytest.raises(engine.InputError):
+        engine.check_contrast(bad, "#fff")

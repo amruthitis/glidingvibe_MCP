@@ -44,6 +44,8 @@ glidingvibe helps you build frontends that do not look generic. Workflow:
 2. suggest_palettes with the style_id and/or traits. Show the user the swatches.
 3. Refine on feedback: resend the returned targets with nudged values and exclude the ids shown.
 4. apply_palette on the chosen id to get WCAG-checked roles and CSS custom properties.
+5. check_contrast any further color pairs you introduce (hover states, badges, charts).
+get_palette fetches a palette by id; describe_traits repeats the trait guide below.
 Follow the style's do/dont lists, typography and layout, not just its colors.
 
 {TRAIT_GUIDE}
@@ -147,6 +149,40 @@ def apply_palette(
     --accent-2.. for unused palette colors. Paste it in and build on the variables.
     """
     return _call(engine.apply, palette_id, style_id, mode)
+
+
+@mcp.tool(annotations=READ_ONLY)
+def get_palette(
+    palette_id: Annotated[int, Field(description="A Wada palette id (1 to 348).")],
+) -> dict:
+    """Get one palette by id: its colors (id, name, hex), traits and an `ansi` swatch.
+
+    Use it to show or recall a palette the user names by number, without searching.
+    """
+    return _call(engine.get_palette, palette_id)
+
+
+@mcp.tool(annotations=READ_ONLY)
+def check_contrast(
+    foreground: Annotated[str, Field(description="Text or icon color as hex, e.g. '#222' or '#1a2b3c'.")],
+    background: Annotated[str, Field(description="The color behind it, as hex.")],
+) -> dict:
+    """Check the WCAG contrast ratio of any two colors.
+
+    Returns the ratio and pass/fail for AA body text (4.5:1), AA large text and UI
+    parts (3:1) and AAA body text (7:1). Use it on colors you pick or tweak yourself
+    beyond what apply_palette returned, such as hover states, badges or chart colors.
+    """
+    return _call(engine.check_contrast, foreground, background)
+
+
+@mcp.tool(annotations=READ_ONLY)
+def describe_traits() -> dict:
+    """Explain the six palette traits and how to turn a vibe into trait targets.
+
+    Call it before suggest_palettes if you are unsure what values to send.
+    """
+    return {"traits": list(engine.catalog().trait_names), "guide": TRAIT_GUIDE}
 
 
 def main() -> None:

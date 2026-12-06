@@ -1,6 +1,6 @@
 [project]
 name = "glidingvibe-mcp"
-version = "0.1.0"
+version = "1.0.0"
 description = "MCP server that gives coding agents distinctive UI styles and Sanzo Wada color palettes"
 readme = "README.md"
 authors = [
